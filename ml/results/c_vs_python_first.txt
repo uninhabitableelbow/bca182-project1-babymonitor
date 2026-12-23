@@ -1,0 +1,7 @@
+sizeof cry_state_t 23568 cry_confirm_t 12
+clips 60 (+3 extreme signals: zeros, full-scale DC, full-scale noise), windows 1066, of them p>0.5: 115
+largest |p_C - p_Python| = 0.000252 ; largest level difference = 0.0001 dB ; confirmation state differences = 0
+   text	   data	    bss	    dec	    hex	filename
+  18532	      0	      0	  18532	   4864	C:\Users\ADMINI~1\AppData\Local\Temp\tmpta_gw5sf/m4.o
+
+ESTIMATE only (not measured on the board): 17392 float ops per frame, 138880 multiply-adds per inference; at 5-12 cycles/op and 168 MHz: frame 0.52-1.34 ms, inference 4.1-9.9 ms
