@@ -1,0 +1,363 @@
+[4684445] > stats reset
+[4684446] statistics cleared
+[4686515] > status
+[4686515] Baby monitor p1-1.0  up 4686 s  boot 9  last reset: reset pin / ST-LINK
+[4686515] state NORMAL  alarm=none  muted=0  faults=0x00  injected=0x00
+[4686515] cry none  p=0.034  windows=9151
+[4686516] model: trained model from ml/export
+[4686516] mic ok  level -64.7 dBFS  floor -65.4 dBFS  L/R corr -0.96
+[4686516] AHT ok 31.20 C 75.9 %RH | AP3216C ok 8.8 lux prox 6 | IMU ok tilt 1.4 deg moved 0
+[4686516] clock 2026-12-23 14:52:36 UTC (LSE, set)
+[4686516] flash ok  events waiting 0  lost 0
+[4686516] network: online  ip 192.168.1.27  rssi -71
+[4686516] mqtt: connects 1  sent 1086  errors 0  commands 60  rejected 0
+[4688565] > tasks
+[4688566] task         prio state    stack_free    cpu%
+[4688566] console        22 run          2440 B   0.02
+[4688566] IDLE            0 ready         428 B 942.50
+[4688566] alarm          38 blocked      1832 B   3.62
+[4688566] imu            45 blocked      1744 B 218.74
+[4688566] env            26 blocked      1556 B  20.15
+[4688566] audio          47 blocked      1136 B  14.52
+[4688566] tcpip          40 blocked      1528 B   0.53
+[4688567] logger         20 blocked      1968 B   0.04
+[4688567] cry            30 blocked      1892 B  64.96
+[4688567] net            18 blocked      2556 B   2.15
+[4688567] wifi_handle    32 blocked      1732 B   0.32
+[4688567] Tmr Svc         2 blocked       888 B   0.00
+[4688567] wifi_xfer      40 susp         1748 B   2.94
+[4688567] (cpu% since the previous 'tasks'; the first time: since the start)
+[4690626] > mem
+[4690626] flash 193808 B of 1048576
+[4690626] SRAM .data 572 + .bss 115320 = 115892 B of 131072 (rest: main stack and newlib heap)
+[4690626] CCM  FreeRTOS heap 53248 B: free 6392 B, minimum ever 6392 B
+[4690626] classifier state 23568 B
+[4881241] key RIGHT: test alarm
+[4881241] TESTEVT id=9-155 t_ms=4881241 type=test value=1.00
+[4895641] key RIGHT: test alarm
+[4895657] TESTEVT id=9-156 t_ms=4895641 type=test value=1.00
+[4896341] key UP: acknowledged 1 alarm(s)
+[4896341] EVT id=9-157 t_ms=4896341 type=ack_local value=1.00
+[4913161] key DOWN: sound muted for 5 min
+[4913161] EVT id=9-158 t_ms=4913161 type=mute value=300.00
+[4927161] key DOWN: sound on
+[4927161] EVT id=9-159 t_ms=4927161 type=mute value=0.00
+[4965001] key LEFT: status page
+[4984559] > status
+[4984559] Baby monitor p1-1.0  up 4984 s  boot 9  last reset: reset pin / ST-LINK
+[4984559] state NORMAL  alarm=none  muted=0  faults=0x00  injected=0x00
+[4984559] cry none  p=0.046  windows=9733
+[4984559] model: trained model from ml/export
+[4984560] mic ok  level -60.5 dBFS  floor -65.9 dBFS  L/R corr -0.96
+[4984560] AHT ok 31.03 C 76.1 %RH | AP3216C ok 8.8 lux prox 0 | IMU ok tilt 1.4 deg moved 0
+[4984560] clock 2026-12-23 14:57:34 UTC (LSE, set)
+[4984560] flash ok  events waiting 0  lost 0
+[4984560] network: online  ip 192.168.1.27  rssi -80
+[4984560] mqtt: connects 1  sent 1149  errors 0  commands 60  rejected 0
+[4986638] > stats
+[4986638] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[4986638] audio         32006     9441      0     32005     31995     32015         11
+[4986638] imu           20000    15108      0     19999     19629     20369        372
+[4986638] alarm         20000    15108      0     19999     19375     20623        627
+[4986649] env         1000000      302      0    999999    983057   1016941      16946
+[4986649] telemetry   5000000       59      0   4999805   4974999   5018037      29000
+[4986650] cry_frame  n=128 of 8852  median 823  p95 831  max 1997 us
+[4986650] cry_window n=128 of 590  median 16967  p95 18167  max 22038 us
+[4986651] cry_lag    n=128 of 590  median 17348  p95 18547  max 22748 us
+[4986651] audio_wake n=128 of 9442  median 5  p95 6  max 7 us
+[4986651] audio buffer: fewest free blocks 33 of 34 (32 ms each)
+[4986651] audio blocks 155803  LOST 0  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[5284470] > status
+[5284470] Baby monitor p1-1.0  up 5284 s  boot 9  last reset: reset pin / ST-LINK
+[5284470] state NORMAL  alarm=none  muted=0  faults=0x00  injected=0x00
+[5284470] cry none  p=0.043  windows=10319
+[5284470] model: trained model from ml/export
+[5284470] mic ok  level -63.6 dBFS  floor -63.5 dBFS  L/R corr -0.96
+[5284470] AHT ok 30.84 C 76.8 %RH | AP3216C ok 8.4 lux prox 0 | IMU ok tilt 1.4 deg moved 0
+[5284472] clock 2026-12-23 15:02:34 UTC (LSE, set)
+[5284472] flash ok  events waiting 0  lost 0
+[5284472] network: online  ip 192.168.1.27  rssi -72
+[5284472] mqtt: connects 1  sent 1209  errors 0  commands 60  rejected 0
+[5286500] > stats
+[5286500] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[5286500] audio         32006    18810      0     32005     31993     32017         11
+[5286500] imu           20000    30101      0     19999     19629     20369        374
+[5286500] alarm         20000    30101      0     19999     19375     20623        627
+[5286500] env         1000000      601      0    999999    983057   1016941      16946
+[5286500] telemetry   5000000      119      0   4999919   4974999   5023613      29000
+[5286501] cry_frame  n=128 of 17635  median 823  p95 830  max 1953 us
+[5286501] cry_window n=128 of 1176  median 16965  p95 16996  max 17359 us
+[5286505] cry_lag    n=128 of 1176  median 17347  p95 17378  max 17741 us
+[5286506] audio_wake n=128 of 18811  median 5  p95 6  max 7 us
+[5286506] audio buffer: fewest free blocks 33 of 34 (32 ms each)
+[5286506] audio blocks 165172  LOST 0  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[5584514] > status
+[5584514] Baby monitor p1-1.0  up 5584 s  boot 9  last reset: reset pin / ST-LINK
+[5584514] state NORMAL  alarm=none  muted=0  faults=0x00  injected=0x00
+[5584514] cry none  p=0.041  windows=10905
+[5584514] model: trained model from ml/export
+[5584514] mic ok  level -63.3 dBFS  floor -65.5 dBFS  L/R corr -0.96
+[5584514] AHT ok 30.68 C 76.8 %RH | AP3216C ok 8.1 lux prox 0 | IMU ok tilt 1.4 deg moved 0
+[5584514] clock 2026-12-23 15:07:34 UTC (LSE, set)
+[5584514] flash ok  events waiting 0  lost 0
+[5584514] network: online  ip 192.168.1.27  rssi -71
+[5584514] mqtt: connects 1  sent 1269  errors 0  commands 60  rejected 0
+[5586559] > stats
+[5586559] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[5586559] audio         32006    28185      0     32005     31993     32017         11
+[5586559] imu           20000    45104      0     19999     19629     20370        374
+[5586559] alarm         20000    45104      0     19999     19251     20747        675
+[5586559] env         1000000      901      0    999999    983057   1016941      16946
+[5586559] telemetry   5000000      179      0   4999912   4974999   5028999      29000
+[5586560] cry_frame  n=128 of 26424  median 823  p95 830  max 1216 us
+[5586560] cry_window n=128 of 1762  median 16967  p95 17004  max 19186 us
+[5586561] cry_lag    n=128 of 1762  median 17347  p95 17384  max 19614 us
+[5586561] audio_wake n=128 of 28186  median 5  p95 6  max 6 us
+[5586561] audio buffer: fewest free blocks 33 of 34 (32 ms each)
+[5586561] audio blocks 174547  LOST 0  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[5884495] > status
+[5884495] Baby monitor p1-1.0  up 5884 s  boot 9  last reset: reset pin / ST-LINK
+[5884495] state NORMAL  alarm=none  muted=0  faults=0x00  injected=0x00
+[5884495] cry none  p=0.074  windows=11490
+[5884495] model: trained model from ml/export
+[5884495] mic ok  level -61.9 dBFS  floor -65.0 dBFS  L/R corr -0.97
+[5884495] AHT ok 30.78 C 76.5 %RH | AP3216C ok 8.4 lux prox 0 | IMU ok tilt 1.4 deg moved 0
+[5884496] clock 2026-12-23 15:12:34 UTC (LSE, set)
+[5884496] flash ok  events waiting 0  lost 0
+[5884496] network: online  ip 192.168.1.27  rssi -72
+[5884496] mqtt: connects 1  sent 1329  errors 0  commands 60  rejected 0
+[5886598] > stats
+[5886598] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[5886598] audio         32006    37559      0     32005     31993     32017         12
+[5886598] imu           20000    60106      0     19999     19629     20370        374
+[5886598] alarm         20000    60106      0     19999     15477     24522       4527
+[5886598] env         1000000     1201      0    999999    983057   1016941      16946
+[5886599] telemetry   5000000      239      0   4999959   4970697   5028999      29000
+[5886600] cry_frame  n=128 of 35214  median 823  p95 830  max 1559 us
+[5886601] cry_window n=128 of 2347  median 16967  p95 17401  max 18340 us
+[5886601] cry_lag    n=128 of 2347  median 17348  p95 17782  max 18722 us
+[5886605] audio_wake n=128 of 37561  median 5  p95 6  max 7 us
+[5886605] audio buffer: fewest free blocks 33 of 34 (32 ms each)
+[5886605] audio blocks 183922  LOST 0  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[5975681] EVT id=9-160 t_ms=5975681 type=moved value=1.00
+[6184488] > status
+[6184488] Baby monitor p1-1.0  up 6184 s  boot 9  last reset: reset pin / ST-LINK
+[6184488] state NORMAL  alarm=none  muted=0  faults=0x00  injected=0x00
+[6184488] cry none  p=0.019  windows=12076
+[6184488] model: trained model from ml/export
+[6184488] mic ok  level -65.1 dBFS  floor -65.2 dBFS  L/R corr -0.95
+[6184488] AHT ok 30.86 C 76.3 %RH | AP3216C ok 8.4 lux prox 0 | IMU ok tilt 1.4 deg moved 0
+[6184488] clock 2026-12-23 15:17:34 UTC (LSE, set)
+[6184488] flash ok  events waiting 0  lost 0
+[6184489] network: online  ip 192.168.1.27  rssi -71
+[6184489] mqtt: connects 1  sent 1390  errors 0  commands 60  rejected 0
+[6186536] > stats
+[6186536] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[6186536] audio         32006    46931      0     32005     31993     32017         12
+[6186536] imu           20000    75103      0     19999     19629     20370        374
+[6186536] alarm         20000    75103      0     19999     15477     24522       4527
+[6186536] env         1000000     1501      0    999999    982725   1017273      17277
+[6186536] telemetry   5000000      299      0   4999960   4970697   5028999      29000
+[6186537] cry_frame  n=128 of 43999  median 823  p95 831  max 1208 us
+[6186537] cry_window n=128 of 2933  median 16967  p95 16999  max 17390 us
+[6186538] cry_lag    n=128 of 2933  median 17348  p95 17381  max 17771 us
+[6186538] audio_wake n=128 of 46932  median 5  p95 6  max 7 us
+[6186538] audio buffer: fewest free blocks 33 of 34 (32 ms each)
+[6186538] audio blocks 193293  LOST 0  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[6484598] > status
+[6484598] Baby monitor p1-1.0  up 6484 s  boot 9  last reset: reset pin / ST-LINK
+[6484598] state NORMAL  alarm=none  muted=0  faults=0x00  injected=0x00
+[6484598] cry none  p=0.019  windows=12662
+[6484598] model: trained model from ml/export
+[6484599] mic ok  level -64.6 dBFS  floor -64.9 dBFS  L/R corr -0.96
+[6484599] AHT ok 30.77 C 76.1 %RH | AP3216C ok 9.1 lux prox 0 | IMU ok tilt 1.4 deg moved 0
+[6484599] clock 2026-12-23 15:22:34 UTC (LSE, set)
+[6484599] flash ok  events waiting 0  lost 0
+[6484599] network: online  ip 192.168.1.27  rssi -72
+[6484600] mqtt: connects 1  sent 1450  errors 0  commands 60  rejected 0
+[6486627] > stats
+[6486627] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[6486627] audio         32006    56307      0     32005     31993     32017         12
+[6486627] imu           20000    90108      0     19999     19629     20370        374
+[6486627] alarm         20000    90108      0     19999     15477     24522       4527
+[6486627] env         1000000     1801      0    999999    982725   1017273      17277
+[6486627] telemetry   5000000      359      0   4999970   4970697   5028999      29000
+[6486628] cry_frame  n=128 of 52789  median 823  p95 830  max 858 us
+[6486628] cry_window n=128 of 3519  median 16967  p95 18222  max 25335 us
+[6486629] cry_lag    n=128 of 3519  median 17349  p95 18603  max 25717 us
+[6486629] audio_wake n=128 of 56308  median 5  p95 6  max 8 us
+[6486629] audio buffer: fewest free blocks 33 of 34 (32 ms each)
+[6486629] audio blocks 202669  LOST 0  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[6784471] > status
+[6784471] Baby monitor p1-1.0  up 6784 s  boot 9  last reset: reset pin / ST-LINK
+[6784471] state NORMAL  alarm=none  muted=0  faults=0x00  injected=0x00
+[6784471] cry none  p=0.019  windows=13248
+[6784471] model: trained model from ml/export
+[6784471] mic ok  level -62.7 dBFS  floor -64.4 dBFS  L/R corr -0.97
+[6784471] AHT ok 30.83 C 75.9 %RH | AP3216C ok 8.4 lux prox 0 | IMU ok tilt 1.4 deg moved 0
+[6784471] clock 2026-12-23 15:27:34 UTC (LSE, set)
+[6784472] flash ok  events waiting 0  lost 0
+[6784472] network: online  ip 192.168.1.27  rssi -67
+[6784472] mqtt: connects 1  sent 1510  errors 0  commands 60  rejected 0
+[6786534] > stats
+[6786534] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[6786534] audio         32006    65677      0     32005     31993     32017         12
+[6786534] imu           20000   105103      0     19999     19629     20370        374
+[6786534] alarm         20000   105103      0     19999     15477     24522       4527
+[6786534] env         1000000     2101      0    999999    982725   1017273      17277
+[6786534] telemetry   5000000      419      0   4999974   4970697   5028999      29000
+[6786535] cry_frame  n=128 of 61573  median 823  p95 830  max 854 us
+[6786535] cry_window n=128 of 4105  median 16967  p95 16977  max 17033 us
+[6786535] cry_lag    n=128 of 4105  median 17348  p95 17357  max 17415 us
+[6786536] audio_wake n=128 of 65678  median 5  p95 6  max 7 us
+[6786536] audio buffer: fewest free blocks 33 of 34 (32 ms each)
+[6786536] audio blocks 212039  LOST 0  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[7084516] > status
+[7084516] Baby monitor p1-1.0  up 7084 s  boot 9  last reset: reset pin / ST-LINK
+[7084516] state NORMAL  alarm=none  muted=0  faults=0x00  injected=0x00
+[7084516] cry none  p=0.049  windows=13834
+[7084516] model: trained model from ml/export
+[7084516] mic ok  level -62.3 dBFS  floor -64.2 dBFS  L/R corr -0.96
+[7084517] AHT ok 30.69 C 76.1 %RH | AP3216C ok 8.4 lux prox 6 | IMU ok tilt 1.4 deg moved 0
+[7084517] clock 2026-12-23 15:32:34 UTC (LSE, set)
+[7084517] flash ok  events waiting 0  lost 0
+[7084517] network: online  ip 192.168.1.27  rssi -73
+[7084517] mqtt: connects 1  sent 1570  errors 0  commands 60  rejected 0
+[7086577] > stats
+[7086577] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[7086577] audio         32006    75052      0     32005     31993     32017         12
+[7086577] imu           20000   120105      0     19999     19629     20370        374
+[7086578] alarm         20000   120105      0     19999     15477     24522       4527
+[7086578] env         1000000     2401      0    999999    982725   1017273      17277
+[7086578] telemetry   5000000      479      0   4999975   4970697   5028999      29000
+[7086578] cry_frame  n=128 of 70362  median 823  p95 836  max 4276 us
+[7086579] cry_window n=128 of 4691  median 16967  p95 17003  max 19328 us
+[7086579] cry_lag    n=128 of 4691  median 17348  p95 17387  max 19755 us
+[7086579] audio_wake n=128 of 75053  median 5  p95 6  max 7 us
+[7086579] audio buffer: fewest free blocks 33 of 34 (32 ms each)
+[7086580] audio blocks 221414  LOST 0  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[7384530] > status
+[7384530] Baby monitor p1-1.0  up 7384 s  boot 9  last reset: reset pin / ST-LINK
+[7384530] state NORMAL  alarm=none  muted=0  faults=0x00  injected=0x00
+[7384530] cry none  p=0.023  windows=14420
+[7384530] model: trained model from ml/export
+[7384530] mic ok  level -63.9 dBFS  floor -64.1 dBFS  L/R corr -0.96
+[7384530] AHT ok 30.90 C 76.0 %RH | AP3216C ok 8.8 lux prox 0 | IMU ok tilt 1.4 deg moved 0
+[7384530] clock 2026-12-23 15:37:34 UTC (LSE, set)
+[7384530] flash ok  events waiting 0  lost 0
+[7384530] network: online  ip 192.168.1.27  rssi -69
+[7384530] mqtt: connects 1  sent 1630  errors 0  commands 60  rejected 0
+[7386575] > stats
+[7386575] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[7386575] audio         32006    84425      0     32005     31993     32017         12
+[7386575] imu           20000   135105      0     19999     19629     20370        374
+[7386575] alarm         20000   135105      0     19999     15477     24522       4527
+[7386575] env         1000000     2701      0    999999    982725   1017273      17277
+[7386576] telemetry   5000000      539      0   4999988   4970697   5028999      29000
+[7386576] cry_frame  n=128 of 79149  median 823  p95 4270  max 4277 us
+[7386576] cry_window n=128 of 5277  median 16967  p95 17660  max 18214 us
+[7386577] cry_lag    n=128 of 5277  median 17348  p95 18041  max 18596 us
+[7386577] audio_wake n=128 of 84426  median 5  p95 6  max 7 us
+[7386577] audio buffer: fewest free blocks 33 of 34 (32 ms each)
+[7386577] audio blocks 230787  LOST 0  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[7684461] > status
+[7684461] Baby monitor p1-1.0  up 7684 s  boot 9  last reset: reset pin / ST-LINK
+[7684461] state NORMAL  alarm=none  muted=0  faults=0x00  injected=0x00
+[7684461] cry none  p=0.015  windows=15005
+[7684461] model: trained model from ml/export
+[7684461] mic ok  level -64.3 dBFS  floor -64.8 dBFS  L/R corr -0.97
+[7684461] AHT ok 30.91 C 75.6 %RH | AP3216C ok 8.8 lux prox 5 | IMU ok tilt 1.3 deg moved 0
+[7684461] clock 2026-12-23 15:42:34 UTC (LSE, set)
+[7684461] flash ok  events waiting 0  lost 0
+[7684461] network: online  ip 192.168.1.27  rssi -71
+[7684461] mqtt: connects 1  sent 1690  errors 0  commands 60  rejected 0
+[7686491] > stats
+[7686491] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[7686491] audio         32006    93796      0     32005     31993     32017         12
+[7686491] imu           20000   150101      0     19999     19629     20370        374
+[7686491] alarm         20000   150101      0     19999     15477     24522       4527
+[7686491] env         1000000     3001      0    999999    982725   1017273      17277
+[7686491] telemetry   5000000      599      0   4999981   4970697   5028999      29000
+[7686492] cry_frame  n=128 of 87935  median 823  p95 4270  max 4301 us
+[7686492] cry_window n=128 of 5862  median 16967  p95 17003  max 17365 us
+[7686492] cry_lag    n=128 of 5862  median 17349  p95 17383  max 17750 us
+[7686493] audio_wake n=128 of 93797  median 5  p95 6  max 6 us
+[7686493] audio buffer: fewest free blocks 33 of 34 (32 ms each)
+[7686493] audio blocks 240158  LOST 0  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[7933121] EVT id=9-161 t_ms=7933121 type=moved value=1.00
+[7984480] > status
+[7984480] Baby monitor p1-1.0  up 7984 s  boot 9  last reset: reset pin / ST-LINK
+[7984480] state NORMAL  alarm=none  muted=0  faults=0x00  injected=0x00
+[7984481] cry none  p=0.019  windows=15591
+[7984481] model: trained model from ml/export
+[7984481] mic ok  level -64.7 dBFS  floor -64.8 dBFS  L/R corr -0.97
+[7984481] AHT ok 30.93 C 75.4 %RH | AP3216C ok 8.4 lux prox 1 | IMU ok tilt 1.4 deg moved 0
+[7984481] clock 2026-12-23 15:47:34 UTC (LSE, set)
+[7984481] flash ok  events waiting 0  lost 0
+[7984481] network: online  ip 192.168.1.27  rssi -70
+[7984481] mqtt: connects 1  sent 1751  errors 0  commands 60  rejected 0
+[7986517] > stats
+[7986517] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[7986517] audio         32006   103170      0     32005     31993     32017         12
+[7986517] imu           20000   165102      0     19999     19629     20370        375
+[7986517] alarm         20000   165102      0     19999     15477     24522       4527
+[7986517] env         1000000     3301      0    999999    982725   1017273      17277
+[7986517] telemetry   5000000      659      0   4999999   4970697   5028999      29000
+[7986518] cry_frame  n=128 of 96723  median 824  p95 4275  max 4277 us
+[7986518] cry_window n=128 of 6448  median 16967  p95 17774  max 22325 us
+[7986519] cry_lag    n=128 of 6448  median 17349  p95 18155  max 23980 us
+[7986519] audio_wake n=128 of 103171  median 5  p95 6  max 7 us
+[7986519] audio buffer: fewest free blocks 33 of 34 (32 ms each)
+[7986519] audio blocks 249532  LOST 0  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[7992761] EVT id=9-162 t_ms=7992761 type=moved value=1.00
+[8041481] EVT id=9-163 t_ms=8041481 type=moved value=1.00
+[8284505] > status
+[8284505] Baby monitor p1-1.0  up 8284 s  boot 9  last reset: reset pin / ST-LINK
+[8284505] state NORMAL  alarm=none  muted=0  faults=0x00  injected=0x00
+[8284505] cry none  p=0.019  windows=16177
+[8284505] model: trained model from ml/export
+[8284505] mic ok  level -65.3 dBFS  floor -65.5 dBFS  L/R corr -0.96
+[8284505] AHT ok 31.03 C 75.0 %RH | AP3216C ok 8.8 lux prox 7 | IMU ok tilt 1.3 deg moved 0
+[8284506] clock 2026-12-23 15:52:34 UTC (LSE, set)
+[8284506] flash ok  events waiting 0  lost 0
+[8284506] network: online  ip 192.168.1.27  rssi -68
+[8284506] mqtt: connects 1  sent 1813  errors 0  commands 60  rejected 0
+[8286585] > stats
+[8286585] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[8286585] audio         32006   112545      0     32005     31993     32017         12
+[8286585] imu           20000   180106      0     19999     19629     20370        375
+[8286585] alarm         20000   180106      0     19999     15477     24522       4527
+[8286585] env         1000000     3601      0    999999    982725   1017273      17277
+[8286585] telemetry   5000000      719      0   4999999   4970697   5028999      29000
+[8286586] cry_frame  n=128 of 105512  median 824  p95 4274  max 4277 us
+[8286586] cry_window n=128 of 7034  median 16967  p95 17007  max 17841 us
+[8286587] cry_lag    n=128 of 7034  median 17349  p95 17500  max 18225 us
+[8286587] audio_wake n=128 of 112546  median 5  p95 6  max 7 us
+[8286587] audio buffer: fewest free blocks 33 of 34 (32 ms each)
+[8286587] audio blocks 258907  LOST 0  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[8289677] > tasks
+[8289678] task         prio state    stack_free    cpu%
+[8289678] console        22 run          2440 B   0.00
+[8289678] IDLE            0 ready         428 B  74.17
+[8289678] imu            45 blocked      1744 B  17.22
+[8289678] net            18 blocked      2556 B   0.17
+[8289678] tcpip          40 blocked      1528 B   0.04
+[8289678] audio          47 blocked      1136 B   1.14
+[8289678] cry            30 blocked      1892 B   5.10
+[8289678] logger         20 blocked      1968 B   0.00
+[8289678] env            26 blocked      1556 B   1.58
+[8289679] alarm          38 blocked      1832 B   0.28
+[8289679] wifi_xfer      40 susp         1748 B   0.26
+[8289679] wifi_handle    32 blocked      1732 B   0.03
+[8289679] Tmr Svc         2 blocked       888 B   0.00
+[8289679] (cpu% since the previous 'tasks'; the first time: since the start)
+[8291725] > mem
+[8291725] flash 193808 B of 1048576
+[8291725] SRAM .data 572 + .bss 115320 = 115892 B of 131072 (rest: main stack and newlib heap)
+[8291725] CCM  FreeRTOS heap 53248 B: free 6392 B, minimum ever 6392 B
+[8291725] classifier state 23568 B
+[8293737] > sensors on
+[8294730] SENS utc=2026-12-23 15:52:45 set=1 temp=31.01 rh=75.0 lux=8.4 prox=0 tilt=1.3 moved=0
+[8295648] SENS utc=2026-12-23 15:52:46 set=1 temp=31.01 rh=75.0 lux=9.1 prox=2 tilt=1.4 moved=0
+[8296731] SENS utc=2026-12-23 15:52:47 set=1 temp=31.02 rh=75.1 lux=8.8 prox=0 tilt=1.4 moved=0
+[8296825] > sensors off

@@ -152,6 +152,20 @@ Results per clip: `ml/results/playback_trials.csv`. Board log: `docs/evidence/p1
 
 Logs: `docs/evidence/`.
 
+### Long run (1 hour, 23 December 2026, 22:52 to 23:52)
+| Check | Result |
+|---|---|
+| Time | 3,614 s, no restart; the board had then run for 2 h 18 min |
+| Sound | 112,545 blocks in the hour, 0 lost |
+| Task periods | 0 late for audio, imu, alarm, env and telemetry |
+| Sensor read errors | 0 |
+| Connection | 1 connection for the whole time, 0 errors; longest gap between readings on the server 6.1 s |
+| Memory | free heap 6,392 B at the start and at the end |
+| Cry detector time | median 17.0 ms, longest 17.8 ms in the last 128 results |
+| False cry alarms | 0 in this hour. Before the run there was 1 at 22:42 in the same room, cause unknown |
+
+The keys were pressed in this hour for the light test. The board also reported `moved` 4 times; nobody wrote down why. Log: `docs/evidence/p1-longrun-20261223.log`.
+
 ### Keys and sensors, changed by hand
 | Action | What the board recorded |
 |---|---|
@@ -213,7 +227,6 @@ Data: `docs/evidence/p1-alerts-run*` and `p1-phone-freeze.log`.
 | Test | State |
 |---|---|
 | Red (crying), amber and purple lights seen by a person | NOT DONE YET |
-| Long run | NOT DONE YET |
 | Check against a reference thermometer | NOT DONE YET; the sensor is near warm parts of the board |
 
 ## 9. Limits and safety
