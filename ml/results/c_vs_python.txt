@@ -1,0 +1,10 @@
+C:\xampp\htdocs\bca182-project1-babymonitor\ml\export_c.py:28: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  arr("cry_fc_w", m.fc.weight.detach().numpy()); o.append("static const float cry_fc_b = %.9ef;" % float(m.fc.bias))
+sizeof cry_state_t 23568 cry_confirm_t 12
+clips 150 (+3 extreme signals: zeros, full-scale DC, full-scale noise), windows 2462, of them p>0.5: 240
+largest |p_C - p_Python| = 0.000168 ; largest level difference = 0.0001 dB ; confirmation state differences = 0
+   text	   data	    bss	    dec	    hex	filename
+  18532	      0	      0	  18532	   4864	C:\Users\ADMINI~1\AppData\Local\Temp\tmp6ly20fp_/m4.o
+
+ESTIMATE only (not measured on the board): 17392 float ops per frame, 138880 multiply-adds per inference; at 5-12 cycles/op and 168 MHz: frame 0.52-1.34 ms, inference 4.1-9.9 ms
