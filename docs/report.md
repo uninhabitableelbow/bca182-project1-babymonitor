@@ -165,6 +165,19 @@ Logs: `docs/evidence/`.
 
 Log: `docs/evidence/p1-keys-sensors-20261223.log`.
 
+Light colours seen by a person in a second round of key presses:
+
+| State | Set in the program | Seen |
+|---|---|---|
+| Normal | dim green | green |
+| Test alarm (RIGHT) | white | blue or cyan |
+| Acknowledge (UP) | green | brighter green |
+| Mute (DOWN) | white, green around it | blue or cyan inside, green outside |
+| Sound on (DOWN) | cyan | blue or cyan |
+| Status page (LEFT) | green = good, red = bad, blue sound bar | green, some blue at the side, no red |
+
+The dim white looks blue or cyan to the eye, so mute and sound on are hard to tell apart by colour. The clicks are different: one for mute, two for sound on.
+
 ### Alert time from the board to the phone
 A phone played 10 cry clips beside the board. The board had to detect each cry and the same phone had to show the alert. "Shown" is the time when Android accepted the notification.
 
@@ -199,7 +212,7 @@ Data: `docs/evidence/p1-alerts-run*` and `p1-phone-freeze.log`.
 ### Not done yet
 | Test | State |
 |---|---|
-| Light colours seen by a person | NOT DONE YET (the keys were tested, see above) |
+| Red (crying), amber and purple lights seen by a person | NOT DONE YET |
 | Long run | NOT DONE YET |
 | Check against a reference thermometer | NOT DONE YET; the sensor is near warm parts of the board |
 
