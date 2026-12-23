@@ -1,0 +1,205 @@
+# PC time 2026-12-23 09:49:43
+[ 133258] > stats
+[ 133258] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[ 133258] audio         32006     4162      0     32013     31999     32012         11
+[ 133258] imu           20000     6637      0     20002     19628     20371        375
+[ 133258] alarm         20000     6661      0     20003     13522     26477       6481
+[ 133258] env         1000000      131      0   1007609    985458   1014541      14545
+[ 133258] telemetry   5000000       25      0   5208340   4981000   5026192      34000
+[ 133259] cry_frame  n=128 of 3900  median 832  p95 898  max 4292 us
+[ 133259] cry_window n=128 of 260  median 17000  p95 17074  max 18305 us
+[ 133260] cry_lag    n=128 of 260  median 17385  p95 17459  max 18688 us
+[ 133260] audio_wake n=128 of 4163  median 5  p95 6  max 7 us
+[ 133260] audio blocks 4163  LOST 0  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[ 135306] > fault imu
+[ 135306] injected fault: imu
+[ 135306] EVT id=1-6 t_ms=135306 type=fault_inject value=1.00
+[ 137821] EVT id=1-7 t_ms=137821 type=sensor_fault value=2.00
+[ 145343] > fault none
+[ 145343] injected fault: none
+[ 145343] EVT id=1-8 t_ms=145343 type=fault_inject value=0.00
+[ 150381] EVT id=1-9 t_ms=150381 type=sensor_ok value=2.00
+[ 150389] > fault als
+[ 150389] injected fault: als
+[ 150389] EVT id=1-10 t_ms=150389 type=fault_inject value=2.00
+[ 154641] EVT id=1-11 t_ms=154641 type=sensor_fault value=1.00
+[ 160421] > fault none
+[ 160421] injected fault: none
+[ 160421] EVT id=1-12 t_ms=160421 type=fault_inject value=0.00
+[ 165480] > fault aht
+[ 165480] injected fault: aht
+[ 165480] EVT id=1-13 t_ms=165480 type=fault_inject value=4.00
+[ 165661] EVT id=1-14 t_ms=165661 type=sensor_ok value=1.00
+[ 170661] EVT id=1-15 t_ms=170661 type=sensor_fault value=0.00
+[ 179493] > fault none
+[ 179493] injected fault: none
+[ 179493] EVT id=1-16 t_ms=179493 type=fault_inject value=0.00
+[ 185741] EVT id=1-17 t_ms=185741 type=sensor_ok value=0.00
+[ 187539] > fault mic
+[ 187539] injected fault: mic
+[ 187539] EVT id=1-18 t_ms=187539 type=fault_inject value=8.00
+[ 191521] EVT id=1-19 t_ms=191521 type=sensor_fault value=3.00
+[ 197575] > fault none
+[ 197575] injected fault: none
+[ 197575] EVT id=1-20 t_ms=197575 type=fault_inject value=0.00
+[ 202621] EVT id=1-21 t_ms=202621 type=sensor_ok value=3.00
+[ 203592] > fault flash
+[ 203592] injected fault: flash
+[ 203592] EVT id=1-22 t_ms=203592 type=fault_inject value=16.00
+[ 205601] EVT id=1-23 t_ms=205601 type=sensor_fault value=4.00
+[ 213597] > fault none
+[ 213597] injected fault: none
+[ 213597] EVT id=1-24 t_ms=213597 type=fault_inject value=0.00
+[ 218618] EVT id=1-25 t_ms=218601 type=sensor_ok value=4.00
+[ 218655] > status
+[ 218656] Baby monitor p1-1.0  up 218 s  boot 1  last reset: reset pin / ST-LINK
+[ 218656] state ALERT  alarm=temp_high  muted=0  faults=0x00  injected=0x00
+[ 218656] cry none  p=0.483  windows=410
+[ 218656] model: ml/export code with UNTRAINED weights - its results mean nothing
+[ 218656] mic ok  level -63.4 dBFS  floor -87.1 dBFS  L/R corr -0.96
+[ 218656] AHT ok 33.69 C 71.6 %RH | AP3216C ok 8.8 lux prox 0 | IMU ok tilt 0.1 deg moved 0
+[ 218656] clock 2026-12-23 01:48:01 UTC (LSE, set)
+[ 218656] flash ok  events waiting 1  lost 0
+[ 218656] network: online  ip 192.168.1.27  rssi -67
+[ 218656] mqtt: connects 1  sent 57  errors 0  commands 1  rejected 0
+[ 221690] > wifi off
+[ 221690] Wi-Fi off (offline test)
+[ 221695] EVT id=1-26 t_ms=221695 type=net_down value=0.00
+[ 221708] Wi-Fi switched off (offline test)
+[ 229734] > test
+[ 229734] TESTEVT id=1-27 t_ms=229734 type=test value=1.00
+[ 237747] > test
+[ 237747] TESTEVT id=1-28 t_ms=237747 type=test value=1.00
+[ 249765] > status
+[ 249765] Baby monitor p1-1.0  up 249 s  boot 1  last reset: reset pin / ST-LINK
+[ 249765] state ALERT  alarm=temp_high  muted=0  faults=0x00  injected=0x00
+[ 249765] cry none  p=0.483  windows=470
+[ 249765] model: ml/export code with UNTRAINED weights - its results mean nothing
+[ 249765] mic ok  level -64.1 dBFS  floor -77.6 dBFS  L/R corr -0.96
+[ 249765] AHT ok 33.77 C 71.6 %RH | AP3216C ok 7.7 lux prox 0 | IMU ok tilt 0.1 deg moved 0
+[ 249766] clock 2026-12-23 01:48:32 UTC (LSE, set)
+[ 249766] flash ok  events waiting 2  lost 0
+[ 249766] network: switched off  ip 0.0.0.0  rssi -67
+[ 249766] mqtt: connects 1  sent 58  errors 0  commands 1  rejected 0
+[ 252778] > wifi on
+[ 252778] Wi-Fi on
+[ 252928] Wi-Fi: joining the configured network
+[ 254257] Wi-Fi: network found, ch 11, rssi -67, security 0x00400004
+[ 262813] MQTT: connected as babymon-01, commands subscribed
+[ 262813] EVT id=1-29 t_ms=262813 type=net_up value=0.00
+[ 277781] > status
+[ 277781] Baby monitor p1-1.0  up 277 s  boot 1  last reset: reset pin / ST-LINK
+[ 277781] state ALERT  alarm=temp_high  muted=0  faults=0x00  injected=0x00
+[ 277781] cry none  p=0.483  windows=525
+[ 277781] model: ml/export code with UNTRAINED weights - its results mean nothing
+[ 277781] mic ok  level -62.7 dBFS  floor -72.0 dBFS  L/R corr -0.97
+[ 277781] AHT ok 33.83 C 71.4 %RH | AP3216C ok 8.4 lux prox 10 | IMU ok tilt 0.0 deg moved 0
+[ 277781] clock 2026-12-23 01:49:00 UTC (LSE, set)
+[ 277781] flash ok  events waiting 0  lost 0
+[ 277781] network: online  ip 192.168.1.27  rssi -66
+[ 277781] mqtt: connects 2  sent 64  errors 0  commands 1  rejected 0
+[ 280818] > fault hang
+[ 280818] injected fault: hang - the watchdog should reset the board in about 5 s
+[ 280818] EVT id=1-30 t_ms=280818 type=fault_inject value=32.00
+[ 283241] EVT id=1-31 t_ms=283241 type=sensor_fault value=6.00
+boot: uart ok (clock: HSE)
+boot: bsp ok
+boot: rtc ok
+boot: app_init
+boot: queues ok
+boot: tasks created
+[      0] Baby monitor p1-1.0, reset cause: WATCHDOG
+[      0] Classroom prototype. Not a medical or safety device.
+[     16] cry classifier: ml/export code with UNTRAINED weights - its results mean nothing, state 23568 B
+[     16] RTC (LSE): 2026-12-23 01:49:07 UTC
+[     81] ES8388 codec: configured (microphone gain 24 dB)
+[    230] AP3216C: ready
+[    270] AHT10/AHT2x: AHT2x
+[    482] ICM20608 at 0x68, WHO_AM_I 0xAF
+[    626] LCD: id 040404 - page on
+[    910] flash: JEDEC EF4017, 8192 KB, log mounted; boot 2, 0 events waiting
+[    910] EVT id=2-1 t_ms=910 type=boot value=4.00
+[   1516] console ready - type 'help'
+[   1929] RW007 firmware version: RW007_2.1.0-a7a0d089-57
+[   1930] Wi-Fi module: RW007 RW007_2.1.0-a7a0d089-57
+[   1930] Wi-Fi: joining the configured network
+[   3257] Wi-Fi: network found, ch 11, rssi -67, security 0x00400004
+[  12741] EVT id=2-2 t_ms=12741 type=temp_high value=33.83
+[  19805] MQTT: connected as babymon-01, commands subscribed
+[  19805] EVT id=2-3 t_ms=19805 type=net_up value=0.00
+[  21129] > status
+[  21129] Baby monitor p1-1.0  up 21 s  boot 2  last reset: WATCHDOG
+[  21129] state ALERT  alarm=temp_high  muted=0  faults=0x40  injected=0x00
+[  21129] cry none  p=0.483  windows=40
+[  21129] model: ml/export code with UNTRAINED weights - its results mean nothing
+[  21129] mic ok  level -60.7 dBFS  floor -65.2 dBFS  L/R corr -0.97
+[  21129] AHT ok 33.84 C 71.3 %RH | AP3216C ok 7.7 lux prox 2 | IMU ok tilt 0.0 deg moved 0
+[  21130] clock 2026-12-23 01:49:28 UTC (LSE, set)
+[  21130] flash ok  events waiting 0  lost 0
+[  21130] network: online  ip 192.168.1.27  rssi -68
+[  21130] mqtt: connects 1  sent 4  errors 0  commands 0  rejected 0
+[  22541] EVT id=2-4 t_ms=22541 type=sensor_fault value=6.00
+[  24135] > stats
+[  24135] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[  24135] audio         32006      753      0     32048     32004     32008          7
+[  24135] imu           20000     1181      0     20016     19636     20364        368
+[  24135] alarm         20000     1205     36     20015        58    736785     716790
+[  24135] env         1000000       22      0   1047102    989179    999999          4
+[  24136] telemetry   5000000        0      0         0         0         0          0
+[  24136] cry_frame  n=128 of 694  median 832  p95 898  max 728962 us
+[  24136] cry_window n=46 of 46  median 17000  p95 17044  max 17351 us
+[  24136] cry_lag    n=46 of 46  median 17385  p95 17445  max 500031 us
+[  24137] audio_wake n=128 of 754  median 5  p95 6  max 7 us
+[  24137] audio blocks 743  LOST 11  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[  27136] > tasks
+[  27137] task         prio state    stack_free    cpu%
+[  27137] console        22 run          2608 B   0.01
+[  27137] IDLE            0 ready         428 B  69.64
+[  27137] imu            45 blocked      1744 B  17.26
+[  27137] net            18 blocked      3660 B   2.27
+[  27137] audio          47 blocked      1640 B   1.21
+[  27137] tcpip          40 blocked      1528 B   0.02
+[  27137] logger         20 blocked      1968 B   2.28
+[  27138] cry            30 blocked      3304 B   5.15
+[  27138] env            26 blocked      1656 B   1.70
+[  27138] alarm          38 blocked      2252 B   0.31
+[  27138] wifi_xfer      40 susp         1796 B   0.13
+[  27138] wifi_handle    32 blocked      1748 B   0.01
+[  27138] Tmr Svc         2 blocked       888 B   0.00
+[  27138] (cpu% since the previous 'tasks'; the first time: since the start)
+[  30145] > log 40
+[  30145]   2-4 sensor_fault value=6.00 2026-12-23 01:49:29Z up=22s sent
+[  30145]   2-3 net_up       value=0.00 2026-12-23 01:49:27Z up=19s local
+[  30146]   2-2 temp_high    value=33.83 2026-12-23 01:49:20Z up=12s sent
+[  30146]   2-1 boot         value=4.00 2026-12-23 01:49:08Z up=0s sent
+[  30147]   1-31 sensor_fault value=6.00 2026-12-23 01:49:05Z up=283s sent
+[  30148]   1-30 fault_inject value=32.00 2026-12-23 01:49:03Z up=280s local
+[  30148]   1-29 net_up       value=0.00 2026-12-23 01:48:45Z up=262s local
+[  30149]   1-28 test         value=1.00 2026-12-23 01:48:20Z up=237s sent
+[  30168]   1-27 test         value=1.00 2026-12-23 01:48:12Z up=229s sent
+[  30169]   1-26 net_down     value=0.00 2026-12-23 01:48:04Z up=221s local
+[  30170]   1-25 sensor_ok    value=4.00 2026-12-23 01:48:01Z up=218s sent
+[  30171]   1-24 fault_inject value=0.00 2026-12-23 01:47:56Z up=213s local
+[  30172]   1-21 sensor_ok    value=3.00 2026-12-23 01:47:45Z up=202s sent
+[  30174]   1-20 fault_inject value=0.00 2026-12-23 01:47:40Z up=197s local
+[  30175]   1-19 sensor_fault value=3.00 2026-12-23 01:47:34Z up=191s sent
+[  30177]   1-18 fault_inject value=8.00 2026-12-23 01:47:30Z up=187s local
+[  30178]   1-17 sensor_ok    value=0.00 2026-12-23 01:47:28Z up=185s sent
+[  30180]   1-16 fault_inject value=0.00 2026-12-23 01:47:22Z up=179s local
+[  30187]   1-15 sensor_fault value=0.00 2026-12-23 01:47:13Z up=170s sent
+[  30188]   1-14 sensor_ok    value=1.00 2026-12-23 01:47:08Z up=165s sent
+[  30190]   1-13 fault_inject value=4.00 2026-12-23 01:47:08Z up=165s local
+[  30193]   1-12 fault_inject value=0.00 2026-12-23 01:47:03Z up=160s local
+[  30195]   1-11 sensor_fault value=1.00 2026-12-23 01:46:57Z up=154s sent
+[  30197]   1-10 fault_inject value=2.00 2026-12-23 01:46:53Z up=150s local
+[  30199]   1-9 sensor_ok    value=2.00 2026-12-23 01:46:53Z up=150s sent
+[  30205]   1-8 fault_inject value=0.00 2026-12-23 01:46:47Z up=145s local
+[  30208]   1-7 sensor_fault value=2.00 2026-12-23 01:46:40Z up=137s sent
+[  30210]   1-6 fault_inject value=1.00 2026-12-23 01:46:37Z up=135s local
+[  30213]   1-5 temp_high    value=33.45 2026-12-23 01:44:35Z up=12s sent
+[  30217]   1-4 command      value=5.00 2026-12-23 01:44:29Z up=6s local
+[  30220]   1-3 clock_set    value=0.00 2026-12-23 01:44:29Z up=6s local
+[  30227]   1-2 net_up       value=0.00 clock not set up=5s local
+[  30230]   1-1 boot         value=2.00 clock not set up=0s sent
+[  31032] flash log: ok, 33 shown (newest first), 0 pending, slot 33 of 8192
+
