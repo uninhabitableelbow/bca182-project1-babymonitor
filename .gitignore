@@ -1,0 +1,11 @@
+# build output, local data and secrets
+.pio/
+__pycache__/
+*.pyc
+secrets.ini
+*.key
+*.apk
+.gradle/
+local.properties
+.vscode/
+.idea/
