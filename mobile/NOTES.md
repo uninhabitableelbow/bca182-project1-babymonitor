@@ -177,7 +177,7 @@ The Android parts (service, notifications, Keystore, screens) have no automatic 
 Write date, result and evidence for each step. Test phone: TECNO SPARK 50 5G (KN8), Android 16, API 36.
 
 **Prepare the phone (HiOS can stop the service, so do this first).** Names can differ between HiOS versions.
-HiOS advice source: https://dontkillmyapp.com/tecno (not checked on this phone).
+HiOS advice source: https://dontkillmyapp.com/tecno. **Checked on this phone on 2026-12-23: steps 2, 3 and 6 were done and HiOS still froze the app 5 to 10 s after it left the screen.** Keep the app open during tests.
 
 1. Connect the phone to the same Wi-Fi as the PC.
 2. Android settings > Apps > BCA182 Baby Monitor > Battery: choose *Unrestricted* or *No restrictions*.

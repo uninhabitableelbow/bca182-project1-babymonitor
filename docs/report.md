@@ -152,6 +152,25 @@ Results per clip: `ml/results/playback_trials.csv`. Board log: `docs/evidence/p1
 
 Logs: `docs/evidence/`.
 
+### Alert time from the board to the phone
+A phone played 10 cry clips beside the board. The board had to detect each cry and the same phone had to show the alert. "Shown" is the time when Android accepted the notification.
+
+| 10 trials with the app open on the screen | Median | Shortest | Longest |
+|---|---|---|---|
+| Board detects the cry to notification | 0.19 s | 0.18 s | 0.46 s |
+| Sound starts to notification (9 trials) | 3.8 s | 1.7 s | 10.4 s |
+
+All 10 alerts were shown. In trial 7 the first play of the clip was missed. The player repeated the clip and the second play was detected, so that trial took 10.4 s. In trial 1 the start of the sound could not be measured.
+
+**Problem found: this phone stops the app in the background.** The first two runs had another app on the screen. The phone (TECNO, HiOS) froze our app about 5 to 10 s after it left the screen and then closed its connection.
+- Run 1: 7 of 10 trials gave an alert to measure. 6 were shown: 5 in 0.2 to 0.5 s and one after 3.4 s. One was not shown before the test script acknowledged it 3 s later. One cry was missed by the board. Two trials do not count because the last alarm was still on.
+- Run 2 was stopped early. The board detected 2 cries. The first alert was not shown in 30 s. Both were seen when the app was opened again.
+- "Unrestricted" battery use, auto-start and locking the app in recent apps were all on. The phone still froze it.
+
+So on this phone the alerts are reliable only while the app is open on the screen. Other phones were not tested.
+
+Data: `docs/evidence/p1-alerts-run*` and `p1-phone-freeze.log`.
+
 **A bug that testing found.** After a restart the board stopped for 0.7 s and lost 11 sound blocks. The network task was searching the flash log with a raised priority. After the fix the board was restarted 4 times, once by the watchdog. It lost 0 blocks.
 
 ### On the PC
@@ -167,7 +186,6 @@ Logs: `docs/evidence/`.
 ### Not done yet
 | Test | State |
 |---|---|
-| 10 alert trials with capture-to-notification time | NOT DONE YET (one alarm was tried, see above) |
 | Controlled change of each sensor | NOT DONE YET |
 | Keys and all light patterns | NOT DONE YET |
 | Long run | NOT DONE YET |
@@ -178,6 +196,7 @@ Logs: `docs/evidence/`.
 - No alert does not mean that the room is safe. The app shows when the board is offline or a sensor failed.
 - Keep the station and its cable out of the sleeping area. Never attach it to a baby.
 - The phone and the PC must be in the same network.
+- Keep the app open on the screen. The test phone stops it in the background and then alerts come late or not at all.
 
 ## 10. Sources and help
 Library versions, licences and adapted code are listed in `firmware/NOTES.md`, `backend/NOTES.md`, `mobile/NOTES.md` and `ml/NOTES.md`. The Wi-Fi driver is ported from the RT-Thread `rw007` package (Apache-2.0). Claude Code (AI assistant) wrote code, tests and documents for this project.

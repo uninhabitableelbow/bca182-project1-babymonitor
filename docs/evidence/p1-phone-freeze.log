@@ -1,0 +1,24 @@
+1798034310.622  2495  2606 I Usf_Hiber/stateManager: freeze uid: 10306 bca182.babymonitor costTime=3ms ,last unfreeze 40913s ago
+1798034314.622  2495  2888 I Usf_Hiber/stateManager: unfreeze uid: 10306 bca182.babymonitor pids:[6802]  reason:topActivity   cpninfo: costTime=1ms ,last freeze 4s ago
+1798034337.668  2495  2606 I Usf_Hiber/stateManager: freeze uid: 10306 bca182.babymonitor costTime=1ms ,last unfreeze 23s ago
+1798034337.677  2495  2612 I Usf_Hiber/stateManager: unfreeze uid: 10306 bca182.babymonitor pids:[6802]  reason:wakelock    cpninfo:proxy wakelock failed, reason:TAG_ILLEGAL, PARTIAL_WAKE_LOCK                 'NotificationManagerService:post:bca182.babymonitor' ACQ=-267ms (uid=1000 pid=1615 ws=WorkSource{10306 bca182.babymonitor}) costTime=1ms ,last freeze 0s ago
+1798034340.137  2495  2894 I Usf_Hiber/stateManager: unfreeze uid: 10306 bca182.babymonitor pids:[6802]  reason:topActivity   cpninfo: costTime=1ms ,last freeze 2s ago
+1798034362.211  2495  2606 I Usf_Hiber/stateManager: freeze uid: 10306 bca182.babymonitor costTime=3ms ,last unfreeze 24s ago
+1798034369.851  2495  2889 I Usf_Hiber/stateManager: unfreeze uid: 10306 bca182.babymonitor pids:[6802]  reason:topActivity   cpninfo: costTime=2ms ,last freeze 7s ago
+1798034388.824  2495  2606 I Usf_Hiber/stateManager: freeze uid: 10306 bca182.babymonitor costTime=3ms ,last unfreeze 18s ago
+1798034390.837  2495  2888 I Usf_Hiber/stateManager: unfreeze uid: 10306 bca182.babymonitor pids:[6802, 6802]  reason:topActivity   cpninfo: costTime=1ms ,last freeze 2s ago
+1798034412.895  2495  2606 I Usf_Hiber/stateManager: freeze uid: 10306 bca182.babymonitor costTime=3ms ,last unfreeze 22s ago
+1798034414.405  2495  2886 I Usf_Hiber/stateManager: unfreeze uid: 10306 bca182.babymonitor pids:[6802, 6802]  reason:topActivity   cpninfo: costTime=6ms ,last freeze 1s ago
+1798034438.021  2495  2606 I Usf_Hiber/stateManager: freeze uid: 10306 bca182.babymonitor costTime=3ms ,last unfreeze 23s ago
+1798034438.029  2495  2612 I Usf_Hiber/stateManager: unfreeze uid: 10306 bca182.babymonitor pids:[6802]  reason:wakelock    cpninfo:proxy wakelock failed, reason:TAG_ILLEGAL, PARTIAL_WAKE_LOCK                 'NotificationManagerService:post:bca182.babymonitor' ACQ=-42ms (uid=1000 pid=1615 ws=WorkSource{10306 bca182.babymonitor}) costTime=3ms ,last freeze 0s ago
+1798034441.060  2495  2890 I Usf_Hiber/stateManager: unfreeze uid: 10306 bca182.babymonitor pids:[6802]  reason:topActivity   cpninfo: costTime=10ms ,last freeze 3s ago
+1798034465.148  2495  2606 I Usf_Hiber/stateManager: freeze uid: 10306 bca182.babymonitor costTime=3ms ,last unfreeze 27s ago
+1798034474.325  2495  2887 I Usf_Hiber/stateManager: unfreeze uid: 10306 bca182.babymonitor pids:[6802]  reason:topActivity   cpninfo: costTime=6ms ,last freeze 9s ago
+1798034475.879  6802  6856 I BabyMonitor: alert id=104 type=cry_start event=9-97 shown=true phone_ms=1798034475879
+1798034484.529  2495  2606 I Usf_Hiber/stateManager: freeze uid: 10306 bca182.babymonitor costTime=3ms ,last unfreeze 10s ago
+1798034493.709  2495  2887 I Usf_Hiber/stateManager: unfreeze uid: 10306 bca182.babymonitor pids:[6802]  reason:topActivity   cpninfo: costTime=2ms ,last freeze 9s ago
+1798034501.690  6802  6856 I BabyMonitor: alert id=106 type=cry_start event=9-100 shown=true phone_ms=1798034501689
+1798034503.881  2495  2606 I Usf_Hiber/stateManager: freeze uid: 10306 bca182.babymonitor costTime=2ms ,last unfreeze 10s ago
+1798034504.904  2495  2888 I Usf_Hiber/stateManager: unfreeze uid: 10306 bca182.babymonitor pids:[6802]  reason:topActivity   cpninfo: costTime=7ms ,last freeze 1s ago
+1798034515.056  2495  2606 I Usf_Hiber/stateManager: freeze uid: 10306 bca182.babymonitor costTime=2ms ,last unfreeze 10s ago
+1798034524.227  2495  2886 I Usf_Hiber/stateManager: unfreeze uid: 10306 bca182.babymonitor pids:[6802]  reason:topActivity   cpninfo: costTime=2ms ,last freeze 9s ago
