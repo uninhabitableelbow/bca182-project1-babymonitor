@@ -1,23 +1,28 @@
 # Cry classifier notes (WORK IN PROGRESS, paused 2026-12-23)
 
-## State
-- `export/` holds a TRAINED but PROVISIONAL model (first small run, 6016 training windows). Before this pause the header held
-  random, UNTRAINED weights (marked "UNTRAINED"). Any board result made with that older header says nothing about cry detection.
-- The locked test split has NOT been evaluated. Test results: NOT YET MEASURED. `results/test_set_usage.log` does not exist yet.
-- Its cry labels were checked on spectrograms before any model existed. No model has been run on it.
-- No playback audio file has been built. Board playback test: NOT YET MEASURED.
+## State (23 December 2026)
+- `export/` holds the FINAL model `m_0`: medium CNN, 40,000 training windows. Threshold 0.60. "Crying" = 4 of the last 6 windows; it ends after 4 low windows.
+- Model, threshold and rule were frozen in commit 85c68f9, before the test split was read. The test ran once (`results/test_set_usage.log`).
+- Not measured yet: the same model on the board with sounds from a loudspeaker.
 
-## Provisional validation result (PC-only, simulated board noise; these numbers chose the threshold, so they are optimistic)
-90 cry clips, 640 non-cry clips (1.17 h). Threshold 0.65, "crying" = 4 of the last 5 windows, ends after 4 low windows.
-Recall 0.922 (0.875 on the 16 clips with human-checked labels), precision 0.686, F1 0.787, 38 non-cry clips flagged,
-36.6 false events per hour of (mostly hard) confuser sounds. Window AUC 0.953. **The false alarm rate is too high: the larger run is needed.**
-Table: `results/validation.json`.
+## Validation (PC only, simulated board noise; these clips chose the settings, so the numbers are optimistic)
+90 cry and 640 non-cry clips (1.17 h): recall 0.911, precision 0.745, F1 0.820, 26 false events per hour. Table: `results/validation.json`.
+Why this model: the large one was not better (F1 0.829 against 0.820 is 2 clips). The small one had fewer false alarms (10 per hour) but missed more cries (recall 0.79).
 
-## C check (PC-only, `results/c_vs_python_first.txt`)
-60 train/validation clips + 3 extreme signals, 1066 windows: largest difference in p 0.000252, level 0.0001 dB, 0 state differences.
-`cry_state_t` 23568 bytes. Cortex-M4 object 18532 bytes (code + tables, -O2). Time is an ESTIMATE from operation counts:
-0.5-1.3 ms per 32 ms frame, 4-10 ms per inference. The estimate was too low: firmware/NOTES.md reports 17.0 ms median, 18.7 ms max per
-result measured on the board with the same code and layer sizes (untrained weights, same calculation). That is inside the 60 ms target.
+## Final test (PC only, simulated board noise, 105 cry and 1,043 non-cry clips, 1.95 h non-cry), `results/test.json`
+| Classifier | TP | FN | FP | TN | Precision | Recall | F1 | False events per hour |
+|---|---|---|---|---|---|---|---|---|
+| **CNN (used)** | 91 | 14 | 58 | 985 | 0.611 | 0.867 | 0.717 | 31.2 |
+| Logistic regression | 53 | 52 | 103 | 940 | 0.340 | 0.505 | 0.406 | 55.8 |
+| Fixed rule (loud and tonal) | 77 | 28 | 167 | 876 | 0.316 | 0.733 | 0.441 | 92.6 |
+
+Clean audio without the simulated board noise: TP 89, FN 16, FP 37, TN 1006. One hour of synthetic room noise: 0 false events.
+Weak points: adult crying (4 of 8 flagged), screams (7 of 32), singing (8 of 37), cats (9 of 44), child speech (5 of 28). Speech: 0 of 187.
+The false events per hour are for a set full of difficult sounds, not for a normal room.
+
+## C check (PC only, `results/c_vs_python.txt`)
+150 train/validation clips + 3 extreme signals, 2462 windows: largest difference in p 0.000168, 0 state differences. `cry_state_t` 23568 bytes, code + tables 18532 bytes.
+Time on the board: 17.0 ms median per result, measured with the same layer sizes and earlier weights (`firmware/NOTES.md`).
 
 ## Data (not in git; `data/manifest.csv` lists every clip, licence, source group and split)
 | Set | Licence (read at the source) |
@@ -37,16 +42,11 @@ part of the cries are 8 kHz phone recordings, so higher bands would let the mode
 Why on the device: audio never leaves the board, and RAM, flash and the time measured on the board fit the limits.
 
 ## Next commands (Git Bash, in `ml/`; PY=C:/Users/Administrator/bca182-tools/venv-ml/Scripts/python.exe)
-1. `sh run.sh 40000 "m s l mlp lr" 14` (stopped just after it began; about 20 min or more for the windows, then training. The PC was at 100 % CPU)
-2. `$PY train.py select` ; pick model, threshold and K/M on validation. Look at the false alarms by type and retrain if still too many.
-3. `$PY make_final.py NAME thr K M C:/Users/Administrator/bca182-tools/datasets/runs/final.pt "note"` ; `$PY export_c.py <final.pt>` ;
-   `$PY tests/test_c_vs_python.py <final.pt> 150`. Then rebuild the firmware.
-4. Fix the rule baseline (`rule_score` in common.py) on train/validation and write baselines.json: a list of
-   {"name":"lr","file":"lr_0.pt","thr":..,"K":..,"M":..} and {"name":"rule","args":[prom,lo,hi],"thr":..,"K":..,"M":..}.
-5. ONCE, when everything is frozen: `$PY evaluate_test.py <final.pt> baselines.json`
-6. `$PY playback/make_playlist.py`, play the MP3, then `$PY playback/score_playback.py board.log playback/schedule.csv`
+1. Board console: `verbose on`. Play `datasets/playback/cry_playback.mp3` (14.0 min, 30 cry + 30 non-cry clips from the test split; not in git because of the licences).
+2. `$PY playback/score_playback.py board.log playback/schedule.csv --out results`
+The model must not be changed after the test. A changed model needs new test data.
+To build everything again: `sh run.sh 40000 "m s l mlp lr" 14`, `train.py select`, `make_final.py`, `export_c.py`, `tests/test_c_vs_python.py`, `fit_baselines.py`, `evaluate_test.py`.
 
-## Unfinished / not tested
-- Not run yet: evaluate_test.py, make_playlist.py, the baselines, the s/l/mlp/lr models.
-- score_playback.py passes its tests on synthetic logs only. It finds the start marker from `lvl=<dBFS>` in the `cry p=` lines; without it use `--start-ms`.
-- A full `data/prep.py` run after its last edits (only `prep.py relabel` was run).
+## Limits
+- The scorer passes its tests on synthetic logs in the board's print format. No real board log was scored yet.
+- Nobody listened to the clips. The donateacry clips are the clear ones, which makes the test easier than real life.

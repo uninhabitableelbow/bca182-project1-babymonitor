@@ -1,0 +1,63 @@
+trial,clip_id,label,type,start_s,end_s,excerpt_from_s,source,licence,original_id
+MARK_START,,sync,sync,5.000,13.000,,,,
+1,lib_1993-147964-0009,non_cry,speech,19.500,27.500,0.54,Mini LibriSpeech dev-clean-2,CC BY 4.0,1993-147964-0009
+2,fsd_179392,cry,cry,34.000,42.000,0.80,FSD50K,CC BY 3.0,freesound:179392
+3,dac_212050A0-127E-45E7-B3B8-8F4B42EA8F7C-1430127824-1.0-m-72-dk,cry,cry,48.500,55.500,0.00,donateacry-corpus,ODbL 1.0 / DbCL 1.0,212050A0-127E-45E7-B3B8-8F4B42EA8F7C-1430127824-1.0-m-72-dk
+4,fsd_180180,cry,cry,62.000,70.000,2.50,FSD50K,CC0 1.0,freesound:180180
+5,dac_1920FA96-3B23-439C-A2F9-0DF3D4738106-1431819631-1.1-m-04-dk,cry,cry,76.500,83.500,0.00,donateacry-corpus,ODbL 1.0 / DbCL 1.0,1920FA96-3B23-439C-A2F9-0DF3D4738106-1431819631-1.1-m-04-dk
+6,esc_4-179984-A-38,non_cry,household,90.000,95.000,0.00,ESC-50,CC BY-NC 3.0 (set); clip CC0,freesound:179984
+7,fsd_160996,non_cry,child_speech,101.500,109.500,0.00,FSD50K,CC0 1.0,freesound:160996
+8,fsd_377125,non_cry,alarm_phone,116.000,124.000,5.12,FSD50K,CC BY 3.0,freesound:377125
+9,fsd_60164,non_cry,child_speech,130.500,138.500,6.43,FSD50K,CC BY 3.0,freesound:60164
+10,fsd_65867,non_cry,music,145.000,149.383,0.00,FSD50K,CC BY-NC 3.0,freesound:65867
+11,fsd_340165,non_cry,speech,155.883,163.883,9.15,FSD50K,CC BY 3.0,freesound:340165
+12,dac_f258a8e2-92cd-4843-9da4-80ed26ec8e10-1436944996156-1.7-f-26-ch,cry,cry,170.383,177.043,0.00,donateacry-corpus,ODbL 1.0 / DbCL 1.0,f258a8e2-92cd-4843-9da4-80ed26ec8e10-1436944996156-1.7-f-26-ch
+13,fsd_102431,cry,cry,183.543,191.543,10.66,FSD50K,CC BY-NC 3.0,freesound:102431
+14,dac_3f61124d-d02c-47dd-a009-44e97e60c4ca-1430761203697-1.7-f-72-lo,cry,cry,198.043,204.723,0.00,donateacry-corpus,ODbL 1.0 / DbCL 1.0,3f61124d-d02c-47dd-a009-44e97e60c4ca-1430761203697-1.7-f-72-lo
+15,fsd_205732,non_cry,scream_shout,211.223,216.901,0.00,FSD50K,CC BY 3.0,freesound:205732
+16,fsd_71193,cry,cry,223.401,231.401,0.00,FSD50K,CC BY-NC 3.0,freesound:71193
+17,esc_1-60997-B-20,cry,cry,237.901,242.901,0.00,ESC-50,CC BY-NC 3.0 (set); clip CC-BY,freesound:60997
+18,fsd_316916,non_cry,cat,249.401,257.401,6.30,FSD50K,CC0 1.0,freesound:316916
+19,dac_81724071-bc5e-4e38-8f35-85a691af5721-1430737552979-1.7-m-04-hu,cry,cry,263.901,270.841,0.00,donateacry-corpus,ODbL 1.0 / DbCL 1.0,81724071-bc5e-4e38-8f35-85a691af5721-1430737552979-1.7-m-04-hu
+20,fsd_389522,non_cry,music,277.341,285.341,0.00,FSD50K,CC0 1.0,freesound:389522
+21,lib_3576-138058-0023,non_cry,speech,291.841,299.841,2.75,Mini LibriSpeech dev-clean-2,CC BY 4.0,3576-138058-0023
+22,fsd_369190,non_cry,singing,306.341,314.341,5.57,FSD50K,CC BY-NC 3.0,freesound:369190
+23,fsd_13201,non_cry,music,320.841,328.841,0.06,FSD50K,CC0 1.0,freesound:13201
+24,fsd_131403,non_cry,laughter,335.341,339.345,0.00,FSD50K,CC0 1.0,freesound:131403
+25,dac_1a122b1b-a539-4308-bedd-be93020362ba-1430132746261-1.7-f-26-dk,cry,cry,345.845,352.805,0.00,donateacry-corpus,ODbL 1.0 / DbCL 1.0,1a122b1b-a539-4308-bedd-be93020362ba-1430132746261-1.7-f-26-dk
+26,dac_5f651112-d2a3-4911-b3a5-f37bfc092494-1430734658837-1.7-m-72-hu,cry,cry,359.305,366.225,0.00,donateacry-corpus,ODbL 1.0 / DbCL 1.0,5f651112-d2a3-4911-b3a5-f37bfc092494-1430734658837-1.7-m-72-hu
+27,fsd_346663,cry,cry,372.725,380.725,0.00,FSD50K,CC0 1.0,freesound:346663
+28,dac_e37c323c-0edb-4942-be47-3cc0b2de00a1-1434392919844-1.7-f-26-hu,cry,cry,387.225,394.105,0.00,donateacry-corpus,ODbL 1.0 / DbCL 1.0,e37c323c-0edb-4942-be47-3cc0b2de00a1-1434392919844-1.7-f-26-hu
+29,dac_2294E2B2-8E36-4DA6-A898-B947CB9446AB-1436462707-1.1-m-26-dc,cry,cry,400.605,407.605,0.00,donateacry-corpus,ODbL 1.0 / DbCL 1.0,2294E2B2-8E36-4DA6-A898-B947CB9446AB-1436462707-1.1-m-26-dc
+30,dac_22b43570-d440-475b-b2f1-e528c81081f7-1430663490095-1.7-m-04-hu,cry,cry,414.105,421.065,0.00,donateacry-corpus,ODbL 1.0 / DbCL 1.0,22b43570-d440-475b-b2f1-e528c81081f7-1430663490095-1.7-m-04-hu
+31,dac_35D58153-7AB7-443D-BED0-2D7ABF73743F-1431855847-1.1-m-04-hu,cry,cry,427.565,434.565,0.00,donateacry-corpus,ODbL 1.0 / DbCL 1.0,35D58153-7AB7-443D-BED0-2D7ABF73743F-1431855847-1.1-m-04-hu
+32,fsd_352326,non_cry,singing,441.065,449.065,0.00,FSD50K,CC0 1.0,freesound:352326
+33,dac_1abb2260-a652-4ba7-bd98-7d463312730f-1430041727150-1.7-m-04-hu,cry,cry,455.565,462.465,0.00,donateacry-corpus,ODbL 1.0 / DbCL 1.0,1abb2260-a652-4ba7-bd98-7d463312730f-1430041727150-1.7-m-04-hu
+34,fsd_20928,non_cry,music,468.965,476.965,0.51,FSD50K,CC BY 3.0,freesound:20928
+35,fsd_86240,cry,cry,483.465,491.465,0.06,FSD50K,CC BY-NC 3.0,freesound:86240
+36,fsd_238204,non_cry,scream_shout,497.965,505.965,0.99,FSD50K,CC BY 3.0,freesound:238204
+37,silence_3,non_cry,silence,512.465,518.465,0.00,made here: digital silence,none,-
+38,silence_1,non_cry,silence,524.965,530.965,0.00,made here: digital silence,none,-
+39,fsd_396985,non_cry,child_speech,537.465,545.465,5.57,FSD50K,CC0 1.0,freesound:396985
+40,esc_1-211527-A-20,cry,cry,551.965,556.965,0.00,ESC-50,CC BY-NC 3.0 (set); clip CC0,freesound:211527
+41,fsd_151597,non_cry,household,563.465,567.826,0.00,FSD50K,CC BY 3.0,freesound:151597
+42,dac_ca7d8d54-13cb-4060-8db4-90651b60c078-1434674769219-1.7-f-26-hu,cry,cry,574.326,581.106,0.00,donateacry-corpus,ODbL 1.0 / DbCL 1.0,ca7d8d54-13cb-4060-8db4-90651b60c078-1434674769219-1.7-f-26-hu
+43,esc_2-68595-A-15,non_cry,household,587.606,592.606,0.00,ESC-50,CC BY-NC 3.0 (set); clip CC-BY-NC,freesound:68595
+44,dac_fa8620d3-e7db-4101-aff0-28dbf0d96a5f-1434296505682-1.7-f-04-hu,cry,cry,599.106,605.846,0.00,donateacry-corpus,ODbL 1.0 / DbCL 1.0,fa8620d3-e7db-4101-aff0-28dbf0d96a5f-1434296505682-1.7-f-04-hu
+45,fsd_250983,non_cry,speech,612.346,619.626,0.00,FSD50K,CC0 1.0,freesound:250983
+46,fsd_15294,non_cry,laughter,626.126,632.419,0.00,FSD50K,CC BY 3.0,freesound:15294
+47,fsd_389774,cry,cry,638.919,646.919,16.48,FSD50K,CC BY 3.0,freesound:389774
+48,dac_7616E8F4-B1A7-45A6-9A0C-C9BB2DE64FC3-1436868751-1.1-m-72-hu,cry,cry,653.419,660.419,0.00,donateacry-corpus,ODbL 1.0 / DbCL 1.0,7616E8F4-B1A7-45A6-9A0C-C9BB2DE64FC3-1436868751-1.1-m-72-hu
+49,esc_3-152007-A-20,cry,cry,666.919,671.919,0.00,ESC-50,CC BY-NC 3.0 (set); clip CC0,freesound:152007
+50,fsd_211528,cry,cry,678.419,686.419,12.93,FSD50K,CC0 1.0,freesound:211528
+51,fsd_271633,non_cry,speech,692.919,700.919,1.92,FSD50K,CC0 1.0,freesound:271633
+52,esc_2-130979-A-21,non_cry,household,707.419,712.419,0.00,ESC-50,CC BY-NC 3.0 (set); clip CC0,freesound:130979
+53,esc_5-262957-A-22,non_cry,household,718.919,723.919,0.00,ESC-50,CC BY-NC 3.0 (set); clip CC-BY,freesound:262957
+54,silence_2,non_cry,silence,730.419,736.419,0.00,made here: digital silence,none,-
+55,esc_2-50666-A-20,cry,cry,742.919,747.919,0.00,ESC-50,CC BY-NC 3.0 (set); clip CC-BY,freesound:50666
+56,fsd_13800,cry,cry,754.419,762.419,0.06,FSD50K,CC Sampling+ 1.0,freesound:13800
+57,fsd_332162,cry,cry,768.919,776.919,10.88,FSD50K,CC0 1.0,freesound:332162
+58,fsd_252854,non_cry,music,783.419,791.419,0.00,FSD50K,CC BY-NC 3.0,freesound:252854
+59,lib_3536-23268-0021,non_cry,speech,797.919,805.919,4.61,Mini LibriSpeech dev-clean-2,CC BY 4.0,3536-23268-0021
+60,fsd_59578,cry,cry,812.419,820.419,7.49,FSD50K,CC BY 3.0,freesound:59578
+MARK_END,,sync,sync,826.919,834.919,,,,

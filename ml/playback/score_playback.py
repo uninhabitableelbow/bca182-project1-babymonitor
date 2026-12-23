@@ -3,7 +3,7 @@
 python score_playback.py board.log schedule.csv [--start-ms N] [--out DIR]
 
 Alignment never looks at the cry results:
- - if the log lines carry a level (lvl=-48.2), the start marker's on/off pattern is searched in the level;
+ - if the log lines carry a level (level=-48.2), the start marker's on/off pattern is searched in the level;
    the end marker is searched too and gives the clock drift;
  - otherwise give --start-ms: the board time [ms] when the first tone of the start marker began.
 A trial with too few log lines is "NO DATA". It is listed, left out of the matrix and never guessed.
@@ -12,8 +12,8 @@ import argparse, csv, json, os, re, sys
 import numpy as np
 
 # ---- change these if the firmware prints something else ----
-LINE = re.compile(r"\[\s*(?P<ms>\d+)\s*\]\s*cry\s+p=(?P<p>[\d.]+)(?:.*?\b(?:lvl|level)=(?P<lvl>-?[\d.]+))?.*?\bstate=(?P<state>\w+)")
-EVENT = re.compile(r"CRYEVT\s+id=(?P<id>\S+)\s+t_ms=(?P<ms>\d+)")
+LINE = re.compile(r"\[\s*(?P<ms>\d+)\s*\]\s*(?:cry\s+|CRYWIN\s+n=\d+\s+)(?=.*?\bp=(?P<p>[\d.]+))(?=(?:.*?\b(?:lvl|level)=(?P<lvl>-?[\d.]+))?).*?\bstate=(?P<state>\w+)")   # console command: verbose on
+EVENT = re.compile(r"EVT\s+id=(?P<id>\S+)\s+t_ms=(?P<ms>\d+)\s+type=cry\b")
 CRYING = {"crying", "2"}
 PERIOD_MS = 512      # one result every 512 ms
 TAIL_MS = 2500       # a detection may come up to this long after the clip ends (window 2.0 s + one step)

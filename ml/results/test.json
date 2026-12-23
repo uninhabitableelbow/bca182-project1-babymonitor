@@ -1,0 +1,824 @@
+{
+ "test_set_used_times": 1,
+ "rule": {
+  "threshold": 0.6,
+  "K": 4,
+  "M": 6,
+  "OFF": 4
+ },
+ "simulated_board_condition": {
+  "window": {
+   "TP": 973,
+   "FN": 299,
+   "FP": 563,
+   "TN": 18720,
+   "precision": 0.6334635416666666,
+   "recall": 0.764937106918239,
+   "f1": 0.6930199430199431,
+   "auc": 0.9749478921538409,
+   "unclear_windows_left_out": 883
+  },
+  "clip": {
+   "TP": 91,
+   "FN": 14,
+   "FP": 58,
+   "TN": 985,
+   "precision": 0.610738255033557,
+   "recall": 0.8666666666666667,
+   "f1": 0.7165354330708661
+  },
+  "recall_verified_label_sources": [
+   35,
+   39
+  ],
+  "recall_donateacry": [
+   56,
+   66
+  ],
+  "non_cry_hours": 1.95496671875,
+  "false_events": 61,
+  "false_events_per_hour": 31.202577217786718,
+  "median_s_from_clip_start_to_crying": 3.096,
+  "by_type": {
+   "adult_cry": {
+    "clips": 8,
+    "groups": 7,
+    "minutes": 1.6,
+    "flagged": 4
+   },
+   "alarm_phone": {
+    "clips": 76,
+    "groups": 55,
+    "minutes": 8.3,
+    "flagged": 5
+   },
+   "animal": {
+    "clips": 38,
+    "groups": 20,
+    "minutes": 3.2,
+    "flagged": 2
+   },
+   "bird": {
+    "clips": 45,
+    "groups": 27,
+    "minutes": 4.5,
+    "flagged": 2
+   },
+   "cat": {
+    "clips": 44,
+    "groups": 31,
+    "minutes": 7.1,
+    "flagged": 9
+   },
+   "child_speech": {
+    "clips": 28,
+    "groups": 15,
+    "minutes": 3.9,
+    "flagged": 5
+   },
+   "cry": {
+    "clips": 105,
+    "groups": 56,
+    "minutes": 13.6,
+    "flagged": 91
+   },
+   "dog": {
+    "clips": 30,
+    "groups": 26,
+    "minutes": 4.2,
+    "flagged": 2
+   },
+   "environment": {
+    "clips": 133,
+    "groups": 52,
+    "minutes": 11.1,
+    "flagged": 4
+   },
+   "household": {
+    "clips": 255,
+    "groups": 168,
+    "minutes": 25.6,
+    "flagged": 4
+   },
+   "laughter": {
+    "clips": 49,
+    "groups": 33,
+    "minutes": 4.8,
+    "flagged": 2
+   },
+   "music": {
+    "clips": 81,
+    "groups": 54,
+    "minutes": 6.2,
+    "flagged": 4
+   },
+   "scream_shout": {
+    "clips": 32,
+    "groups": 30,
+    "minutes": 3.0,
+    "flagged": 7
+   },
+   "singing": {
+    "clips": 37,
+    "groups": 20,
+    "minutes": 6.8,
+    "flagged": 8
+   },
+   "speech": {
+    "clips": 187,
+    "groups": 49,
+    "minutes": 27.0,
+    "flagged": 0
+   }
+  },
+  "missed_cries": [
+   "esc_1-211527-B-20",
+   "esc_4-59579-A-20",
+   "esc_4-59579-B-20",
+   "fsd_13803",
+   "dac_21c07aff-0a8d-4e74-ad5e-e3c7f7bcb11b-1430105653796-1.7-m-04-hu",
+   "dac_602b06a7-31f0-4370-b35a-9cc81d205958-1430739585531-1.7-m-04-hu",
+   "dac_602b06a7-31f0-4370-b35a-9cc81d205958-1430739609286-1.7-f-72-hu",
+   "dac_7fd72d70-07c4-40a0-85e9-c91df9bdefb2-1430994916704-1.7-f-04-hu",
+   "dac_7fd72d70-07c4-40a0-85e9-c91df9bdefb2-1430994993937-1.7-f-04-dk",
+   "dac_d174ef2f-e693-487b-bd80-5584b31d908c-1436527829313-1.7-m-72-dk",
+   "dac_d7487f8e-c68d-4900-b92b-022a3e756d75-1430002769009-1.7-f-04-hu",
+   "dac_e37c323c-0edb-4942-be47-3cc0b2de00a1-1434392936735-1.7-f-26-hu",
+   "dac_212050A0-127E-45E7-B3B8-8F4B42EA8F7C-1430127824-1.0-m-72-dk",
+   "dac_69309582-5CAE-415F-A7E3-67BEC99DCB1B-1430800905-1.0-f-22-dk"
+  ],
+  "false_alarms": [
+   [
+    "esc_1-46040-A-14",
+    "bird",
+    0.92
+   ],
+   [
+    "esc_2-50667-A-41",
+    "environment",
+    0.94
+   ],
+   [
+    "esc_2-50667-B-41",
+    "environment",
+    0.98
+   ],
+   [
+    "esc_2-50668-B-41",
+    "environment",
+    0.77
+   ],
+   [
+    "esc_2-77945-B-41",
+    "environment",
+    0.92
+   ],
+   [
+    "esc_3-155130-A-43",
+    "alarm_phone",
+    0.95
+   ],
+   [
+    "esc_3-233151-A-2",
+    "animal",
+    0.93
+   ],
+   [
+    "esc_4-107120-A-33",
+    "household",
+    0.96
+   ],
+   [
+    "esc_4-107122-A-33",
+    "household",
+    0.98
+   ],
+   [
+    "esc_4-120160-A-5",
+    "cat",
+    0.96
+   ],
+   [
+    "esc_4-133047-A-5",
+    "cat",
+    0.98
+   ],
+   [
+    "esc_4-133047-B-5",
+    "cat",
+    0.86
+   ],
+   [
+    "esc_4-133047-C-5",
+    "cat",
+    0.94
+   ],
+   [
+    "esc_4-150364-A-46",
+    "alarm_phone",
+    0.89
+   ],
+   [
+    "esc_4-150364-B-46",
+    "alarm_phone",
+    0.94
+   ],
+   [
+    "esc_4-250864-A-8",
+    "animal",
+    0.98
+   ],
+   [
+    "esc_5-187444-A-33",
+    "household",
+    0.99
+   ],
+   [
+    "esc_5-248341-B-6",
+    "bird",
+    0.84
+   ],
+   [
+    "fsd_99499",
+    "adult_cry",
+    0.98
+   ],
+   [
+    "fsd_154427",
+    "adult_cry",
+    0.97
+   ],
+   [
+    "fsd_154428",
+    "adult_cry",
+    0.96
+   ],
+   [
+    "fsd_27451",
+    "adult_cry",
+    0.94
+   ],
+   [
+    "fsd_330854",
+    "scream_shout",
+    0.94
+   ],
+   [
+    "fsd_219882",
+    "scream_shout",
+    0.96
+   ],
+   [
+    "fsd_398007",
+    "scream_shout",
+    0.98
+   ],
+   [
+    "fsd_209990",
+    "scream_shout",
+    0.96
+   ],
+   [
+    "fsd_205732",
+    "scream_shout",
+    0.97
+   ],
+   [
+    "fsd_77148",
+    "scream_shout",
+    0.98
+   ],
+   [
+    "fsd_169810",
+    "scream_shout",
+    0.9
+   ],
+   [
+    "fsd_178419",
+    "laughter",
+    0.94
+   ],
+   [
+    "fsd_58664",
+    "laughter",
+    0.92
+   ],
+   [
+    "fsd_92940",
+    "child_speech",
+    0.79
+   ],
+   [
+    "fsd_330845",
+    "child_speech",
+    0.9
+   ],
+   [
+    "fsd_330848",
+    "child_speech",
+    0.73
+   ],
+   [
+    "fsd_238223",
+    "child_speech",
+    0.89
+   ],
+   [
+    "fsd_60164",
+    "child_speech",
+    0.92
+   ],
+   [
+    "fsd_175473",
+    "singing",
+    0.72
+   ],
+   [
+    "fsd_36143",
+    "singing",
+    0.86
+   ],
+   [
+    "fsd_15438",
+    "singing",
+    0.83
+   ],
+   [
+    "fsd_237531",
+    "singing",
+    1.0
+   ],
+   [
+    "fsd_19529",
+    "singing",
+    0.85
+   ],
+   [
+    "fsd_371355",
+    "singing",
+    0.97
+   ],
+   [
+    "fsd_102964",
+    "singing",
+    0.97
+   ],
+   [
+    "fsd_369190",
+    "singing",
+    0.9
+   ],
+   [
+    "fsd_77071",
+    "cat",
+    0.93
+   ],
+   [
+    "fsd_316916",
+    "cat",
+    0.95
+   ],
+   [
+    "fsd_58384",
+    "cat",
+    0.89
+   ],
+   [
+    "fsd_316914",
+    "cat",
+    0.93
+   ],
+   [
+    "fsd_98671",
+    "cat",
+    0.88
+   ],
+   [
+    "fsd_236262",
+    "dog",
+    0.87
+   ],
+   [
+    "fsd_115423",
+    "dog",
+    0.95
+   ],
+   [
+    "fsd_383976",
+    "alarm_phone",
+    0.95
+   ],
+   [
+    "fsd_377125",
+    "alarm_phone",
+    0.82
+   ],
+   [
+    "fsd_122770",
+    "household",
+    0.9
+   ],
+   [
+    "fsd_350415",
+    "music",
+    0.91
+   ],
+   [
+    "fsd_20928",
+    "music",
+    0.97
+   ],
+   [
+    "fsd_367533",
+    "music",
+    0.98
+   ],
+   [
+    "fsd_58973",
+    "music",
+    0.91
+   ]
+  ]
+ },
+ "baseline_lr": {
+  "window": {
+   "TP": 397,
+   "FN": 875,
+   "FP": 729,
+   "TN": 18554,
+   "precision": 0.35257548845470693,
+   "recall": 0.3121069182389937,
+   "f1": 0.3311092577147623,
+   "auc": 0.7762408117163846,
+   "unclear_windows_left_out": 883
+  },
+  "clip": {
+   "TP": 53,
+   "FN": 52,
+   "FP": 103,
+   "TN": 940,
+   "precision": 0.33974358974358976,
+   "recall": 0.5047619047619047,
+   "f1": 0.4061302681992337
+  },
+  "false_events_per_hour": 55.755424864569704
+ },
+ "baseline_rule": {
+  "window": {
+   "TP": 687,
+   "FN": 585,
+   "FP": 1958,
+   "TN": 17325,
+   "precision": 0.25973534971644613,
+   "recall": 0.5400943396226415,
+   "f1": 0.35077865713556294,
+   "auc": 0.8662467706263248,
+   "unclear_windows_left_out": 883
+  },
+  "clip": {
+   "TP": 77,
+   "FN": 28,
+   "FP": 167,
+   "TN": 876,
+   "precision": 0.3155737704918033,
+   "recall": 0.7333333333333333,
+   "f1": 0.44126074498567336
+  },
+  "false_events_per_hour": 92.5846963347442
+ },
+ "clean_audio": {
+  "window": {
+   "TP": 869,
+   "FN": 403,
+   "FP": 472,
+   "TN": 18811,
+   "precision": 0.6480238627889635,
+   "recall": 0.6831761006289309,
+   "f1": 0.6651358591657099,
+   "auc": 0.9679547550111758,
+   "unclear_windows_left_out": 883
+  },
+  "clip": {
+   "TP": 89,
+   "FN": 16,
+   "FP": 37,
+   "TN": 1006,
+   "precision": 0.7063492063492064,
+   "recall": 0.8476190476190476,
+   "f1": 0.7705627705627706
+  },
+  "recall_verified_label_sources": [
+   34,
+   39
+  ],
+  "recall_donateacry": [
+   55,
+   66
+  ],
+  "non_cry_hours": 1.95496671875,
+  "false_events": 40,
+  "false_events_per_hour": 20.46070637231916,
+  "median_s_from_clip_start_to_crying": 4.12,
+  "by_type": {
+   "adult_cry": {
+    "clips": 8,
+    "groups": 7,
+    "minutes": 1.6,
+    "flagged": 2
+   },
+   "alarm_phone": {
+    "clips": 76,
+    "groups": 55,
+    "minutes": 8.3,
+    "flagged": 5
+   },
+   "animal": {
+    "clips": 38,
+    "groups": 20,
+    "minutes": 3.2,
+    "flagged": 1
+   },
+   "bird": {
+    "clips": 45,
+    "groups": 27,
+    "minutes": 4.5,
+    "flagged": 2
+   },
+   "cat": {
+    "clips": 44,
+    "groups": 31,
+    "minutes": 7.1,
+    "flagged": 9
+   },
+   "child_speech": {
+    "clips": 28,
+    "groups": 15,
+    "minutes": 3.9,
+    "flagged": 2
+   },
+   "cry": {
+    "clips": 105,
+    "groups": 56,
+    "minutes": 13.6,
+    "flagged": 89
+   },
+   "dog": {
+    "clips": 30,
+    "groups": 26,
+    "minutes": 4.2,
+    "flagged": 2
+   },
+   "environment": {
+    "clips": 133,
+    "groups": 52,
+    "minutes": 11.1,
+    "flagged": 3
+   },
+   "household": {
+    "clips": 255,
+    "groups": 168,
+    "minutes": 25.6,
+    "flagged": 2
+   },
+   "laughter": {
+    "clips": 49,
+    "groups": 33,
+    "minutes": 4.8,
+    "flagged": 1
+   },
+   "music": {
+    "clips": 81,
+    "groups": 54,
+    "minutes": 6.2,
+    "flagged": 2
+   },
+   "scream_shout": {
+    "clips": 32,
+    "groups": 30,
+    "minutes": 3.0,
+    "flagged": 2
+   },
+   "singing": {
+    "clips": 37,
+    "groups": 20,
+    "minutes": 6.8,
+    "flagged": 3
+   },
+   "speech": {
+    "clips": 187,
+    "groups": 49,
+    "minutes": 27.0,
+    "flagged": 1
+   }
+  },
+  "missed_cries": [
+   "esc_1-211527-B-20",
+   "esc_1-60997-A-20",
+   "esc_4-167077-A-20",
+   "esc_4-59579-B-20",
+   "fsd_13803",
+   "dac_1a122b1b-a539-4308-bedd-be93020362ba-1430132746261-1.7-f-26-dk",
+   "dac_21c07aff-0a8d-4e74-ad5e-e3c7f7bcb11b-1430031235662-1.7-m-04-hu",
+   "dac_31e785de-b0c9-464f-88e2-bd8f1dd5cda4-1433403682898-1.7-m-04-hu",
+   "dac_36f1b3ec-3d2a-470e-af6f-0a8cc11b2723-1430237012976-1.7-m-04-hu",
+   "dac_602b06a7-31f0-4370-b35a-9cc81d205958-1430739609286-1.7-f-72-hu",
+   "dac_7fd72d70-07c4-40a0-85e9-c91df9bdefb2-1430994916704-1.7-f-04-hu",
+   "dac_7fd72d70-07c4-40a0-85e9-c91df9bdefb2-1430994993937-1.7-f-04-dk",
+   "dac_d174ef2f-e693-487b-bd80-5584b31d908c-1436527829313-1.7-m-72-dk",
+   "dac_e37c323c-0edb-4942-be47-3cc0b2de00a1-1434393015959-1.7-f-26-hu",
+   "dac_212050A0-127E-45E7-B3B8-8F4B42EA8F7C-1430127824-1.0-m-72-dk",
+   "dac_69309582-5CAE-415F-A7E3-67BEC99DCB1B-1430800926-1.0-f-22-dk"
+  ],
+  "false_alarms": [
+   [
+    "esc_1-46040-A-14",
+    "bird",
+    0.93
+   ],
+   [
+    "esc_2-50667-A-41",
+    "environment",
+    0.91
+   ],
+   [
+    "esc_2-50667-B-41",
+    "environment",
+    0.99
+   ],
+   [
+    "esc_2-77945-B-41",
+    "environment",
+    0.92
+   ],
+   [
+    "esc_3-155130-A-43",
+    "alarm_phone",
+    0.92
+   ],
+   [
+    "esc_4-107122-A-33",
+    "household",
+    0.98
+   ],
+   [
+    "esc_4-133047-A-5",
+    "cat",
+    0.98
+   ],
+   [
+    "esc_4-133047-B-5",
+    "cat",
+    0.93
+   ],
+   [
+    "esc_4-133047-C-5",
+    "cat",
+    0.94
+   ],
+   [
+    "esc_4-150364-A-46",
+    "alarm_phone",
+    0.85
+   ],
+   [
+    "esc_4-150364-B-46",
+    "alarm_phone",
+    0.97
+   ],
+   [
+    "esc_4-250864-A-8",
+    "animal",
+    0.98
+   ],
+   [
+    "esc_5-187444-A-33",
+    "household",
+    0.99
+   ],
+   [
+    "esc_5-248341-B-6",
+    "bird",
+    0.95
+   ],
+   [
+    "fsd_99499",
+    "adult_cry",
+    1.0
+   ],
+   [
+    "fsd_154427",
+    "adult_cry",
+    0.95
+   ],
+   [
+    "fsd_209990",
+    "scream_shout",
+    0.93
+   ],
+   [
+    "fsd_205732",
+    "scream_shout",
+    0.97
+   ],
+   [
+    "fsd_348324",
+    "laughter",
+    0.89
+   ],
+   [
+    "fsd_238223",
+    "child_speech",
+    0.91
+   ],
+   [
+    "fsd_60164",
+    "child_speech",
+    0.92
+   ],
+   [
+    "fsd_36143",
+    "singing",
+    0.84
+   ],
+   [
+    "fsd_237531",
+    "singing",
+    0.99
+   ],
+   [
+    "fsd_369190",
+    "singing",
+    0.88
+   ],
+   [
+    "fsd_407538",
+    "cat",
+    0.78
+   ],
+   [
+    "fsd_77071",
+    "cat",
+    0.94
+   ],
+   [
+    "fsd_316916",
+    "cat",
+    0.98
+   ],
+   [
+    "fsd_58384",
+    "cat",
+    0.94
+   ],
+   [
+    "fsd_316914",
+    "cat",
+    0.96
+   ],
+   [
+    "fsd_392244",
+    "cat",
+    0.86
+   ],
+   [
+    "fsd_236262",
+    "dog",
+    0.95
+   ],
+   [
+    "fsd_115423",
+    "dog",
+    0.94
+   ],
+   [
+    "fsd_383976",
+    "alarm_phone",
+    0.99
+   ],
+   [
+    "fsd_377125",
+    "alarm_phone",
+    0.86
+   ],
+   [
+    "fsd_350415",
+    "music",
+    0.93
+   ],
+   [
+    "fsd_20928",
+    "music",
+    0.95
+   ],
+   [
+    "lib_84-121550-0000",
+    "speech",
+    0.81
+   ]
+  ]
+ },
+ "synthetic_room_noise_1h": {
+  "false_events": 0,
+  "highest_p": 0.04973809793591499
+ }
+}
