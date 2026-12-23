@@ -1,0 +1,39 @@
+    5s rms    94.2 room   94.2 peak    319 250-4000Hz  18% clip 0.00% 
+    9s rms    87.3 room   90.8 peak    298 250-4000Hz  17% clip 0.00% 
+   12s rms    85.6 room   87.3 peak    319 250-4000Hz  23% clip 0.00% 
+   16s rms   121.0 room   87.3 peak    528 250-4000Hz  10% clip 0.00% 
+   20s rms   109.2 room   87.3 peak    389 250-4000Hz  12% clip 0.00% 
+   24s rms    94.8 room   87.3 peak    358 250-4000Hz  18% clip 0.00% 
+   28s rms   106.8 room   87.3 peak    406 250-4000Hz  23% clip 0.00% 
+   32s rms    99.1 room   90.8 peak    377 250-4000Hz  21% clip 0.00% 
+   36s rms   161.5 room   90.8 peak    701 250-4000Hz  12% clip 0.00% 
+   40s rms   270.7 room   94.2 peak   1979 250-4000Hz  16% clip 0.00% 
+   44s rms   358.2 room   94.2 peak   2340 250-4000Hz  29% clip 0.00% <-- SOUND
+   48s rms   159.2 room   94.5 peak    573 250-4000Hz  13% clip 0.00% 
+   52s rms   378.2 room   94.5 peak   1119 250-4000Hz   2% clip 0.00% <-- SOUND
+   56s rms   123.3 room   94.8 peak    424 250-4000Hz  13% clip 0.00% 
+   60s rms    93.5 room   94.2 peak    354 250-4000Hz  20% clip 0.00% 
+   64s rms   119.6 room   94.5 peak    775 250-4000Hz  44% clip 0.00% 
+   68s rms   157.3 room   94.5 peak   3965 250-4000Hz  71% clip 0.00% 
+   71s rms   202.9 room   94.8 peak   6235 250-4000Hz  78% clip 0.00% 
+   75s rms   126.9 room   94.8 peak    602 250-4000Hz  19% clip 0.00% 
+   79s rms   227.5 room   97.0 peak    804 250-4000Hz   7% clip 0.00% 
+   83s rms    94.3 room   94.6 peak    380 250-4000Hz  21% clip 0.00% 
+   87s rms    68.3 room   94.3 peak    251 250-4000Hz  29% clip 0.00% 
+   91s rms    91.5 room   94.2 peak    415 250-4000Hz  23% clip 0.00% 
+   95s rms   135.3 room   94.3 peak    774 250-4000Hz  13% clip 0.00% 
+   99s rms    69.3 room   93.9 peak    243 250-4000Hz  27% clip 0.00% 
+  102s rms    65.8 room   93.5 peak    275 250-4000Hz  29% clip 0.00% 
+  106s rms    70.3 room   91.5 peak    250 250-4000Hz  30% clip 0.00% 
+  110s rms    74.7 room   89.4 peak    304 250-4000Hz  25% clip 0.00% 
+  114s rms   129.2 room   89.4 peak    524 250-4000Hz  13% clip 0.00% 
+  118s rms   245.9 room   91.5 peak   3712 250-4000Hz  17% clip 0.00% 
+  122s rms   318.1 room   91.5 peak   2449 250-4000Hz  26% clip 0.00% <-- SOUND
+  126s rms   491.1 room   92.5 peak   4881 250-4000Hz  96% clip 0.00% <-- SOUND
+  130s rms   612.4 room   92.5 peak   6266 250-4000Hz  95% clip 0.00% <-- SOUND
+  134s rms   591.2 room   93.5 peak   3396 250-4000Hz  98% clip 0.00% <-- SOUND
+  138s rms  1431.1 room   93.5 peak  11690 250-4000Hz  87% clip 0.00% <-- SOUND
+  142s rms   836.6 room   93.9 peak   5009 250-4000Hz  98% clip 0.00% <-- SOUND
+done, clips 36 loud 8
+
+[exited with code 0]

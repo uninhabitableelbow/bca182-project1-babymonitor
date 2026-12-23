@@ -1,0 +1,28 @@
+{
+  "build": {
+    "core": "stm32",
+    "cpu": "cortex-m4",
+    "extra_flags": "-DSTM32F4 -DSTM32F407xx -DRT_SPARK_BOARD",
+    "f_cpu": "168000000L",
+    "hse_value": "8000000L",
+    "mcu": "stm32f407zgt6",
+    "product_line": "STM32F407xx"
+  },
+  "debug": {
+    "jlink_device": "STM32F407ZG",
+    "openocd_target": "stm32f4x",
+    "svd_path": "STM32F40x.svd",
+    "default_tools": ["stlink"],
+    "onboard_tools": ["stlink"]
+  },
+  "frameworks": ["stm32cube", "cmsis"],
+  "name": "RT-Thread RT-Spark (STM32F407ZGT6, 8 MHz HSE, 32.768 kHz LSE)",
+  "upload": {
+    "maximum_ram_size": 131072,
+    "maximum_size": 1048576,
+    "protocol": "stlink",
+    "protocols": ["stlink"]
+  },
+  "url": "https://github.com/RT-Thread/rt-thread/tree/master/bsp/stm32/stm32f407-rt-spark",
+  "vendor": "RT-Thread"
+}
