@@ -3,9 +3,8 @@
 Classroom prototype. It is not a medical or safety device.
 Interface to the other parts: `../docs/contract.md`.
 
-**State on 2026-12-23: the first version ran on the board (logs: `../docs/evidence/p1-first-boot.log`, `p1-faults.log`).**
-It had one timing bug. The bug is fixed in this version (section 9a). **This version has not run on the board yet.**
-**The classifier weights in `../ml/export` were still marked `UNTRAINED` when this was built.** Cry results mean nothing until the ML part exports trained weights. Then only a rebuild is needed.
+**State on 2026-12-23:** the version with the fix of section 9a ran on the board: 4 restarts, 0 lost audio blocks (`../docs/evidence/p1-stall-retest.log`).
+After that the final cry model was added. That build compiles and passes the 36 native tests on the PC. **It has not run on the board yet.**
 
 ## 1. What was built
 
@@ -139,7 +138,7 @@ SPI2 is polled, so streams 3 and 4 are free. There is no conflict.
 
 - FreeRTOS heap: 52 KB in CCM. Task stacks and queues are there. DMA buffers are not, because DMA cannot reach CCM.
 - Largest items: classifier state 23.0 KB, audio pool 34 KB (23 KB in SRAM, 11 KB in CCM), lwIP pools 12.4 KB and heap 10 KB, Wi-Fi packets 12 KB, DMA buffer 4 KB.
-- Free FreeRTOS heap: 8040 B measured with the first version. This version: NOT YET MEASURED. Calculated: about 6 KB, because the heap is 4 KB smaller and three stacks are 2.5 KB smaller.
+- Free FreeRTOS heap: 8040 B measured with the first version. With the fix: 6392 B, measured on the board.
 
 ## 8. Flash use (W25Q)
 
@@ -224,7 +223,7 @@ Message check against the backend (PC-only, done once by hand): the C code signe
 
 ### Not tested
 
-- This version on the board: the fix in 9a, the smaller stacks, the new SPI and status locks.
+- The build with the final cry model on the board.
 - Anything in section 11 that the logs do not show, for example keys, cry sounds, replay, a broker stop and a long run.
 
 ## 11. Board test list for the coordinator (in this order)
@@ -276,7 +275,7 @@ Points in the contract that were not exact. This is how the firmware reads them:
 - `alarm` is one of `none`, `cry`, `temp_high`, `temp_low`, `hum_high`, `hum_low`, `test`.
 - The argument of `mute` is called `seconds`. The new clock value of `time` is the field `ts`.
 - The value of `sensor_fault` and `sensor_ok` is the bit number in `faults`. The value of `boot` is the reset cause: 1 power-on, 2 reset pin, 3 software, 4 watchdog, 5 brown-out.
-- The default `cry_thr` is 0.6, the same as in the backend. The classifier's own threshold can be different. The backend default should follow the trained model.
+- The default `cry_thr` is 0.6, the same as in the backend. The final cry model also uses 0.60.
 
 ## 14. Sources and licences
 

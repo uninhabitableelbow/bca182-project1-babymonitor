@@ -1,4 +1,4 @@
-# Cry classifier notes (WORK IN PROGRESS, paused 2026-12-23)
+# Cry classifier notes
 
 ## State (23 December 2026)
 - `export/` holds the FINAL model `m_0`: medium CNN, 40,000 training windows. Threshold 0.60. "Crying" = 4 of the last 6 windows; it ends after 4 low windows.
@@ -42,7 +42,7 @@ part of the cries are 8 kHz phone recordings, so higher bands would let the mode
 Why on the device: audio never leaves the board, and RAM, flash and the time measured on the board fit the limits.
 
 ## Next commands (Git Bash, in `ml/`; PY=C:/Users/Administrator/bca182-tools/venv-ml/Scripts/python.exe)
-1. Board console: `verbose on`. Play `datasets/playback/cry_playback.mp3` (14.0 min, 30 cry + 30 non-cry clips from the test split; not in git because of the licences).
+1. Board console: `crywin on`. Play `datasets/playback/cry_playback.mp3` (14.0 min, 30 cry + 30 non-cry clips from the test split; not in git because of the licences).
 2. `$PY playback/score_playback.py board.log playback/schedule.csv --out results`
 The model must not be changed after the test. A changed model needs new test data.
 To build everything again: `sh run.sh 40000 "m s l mlp lr" 14`, `train.py select`, `make_final.py`, `export_c.py`, `tests/test_c_vs_python.py`, `fit_baselines.py`, `evaluate_test.py`.

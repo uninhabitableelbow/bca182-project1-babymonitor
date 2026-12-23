@@ -28,7 +28,7 @@ def log(p, rows, detect, offset=123456, scale=1.0002, level=True, cut=None):
         ms = int(offset + t * 1000 * scale)
         if not (cut and cut[0] <= t < cut[1]):
             out.append("[%7d] CRYWIN n=%d p=%.3f state=%s%s" % (ms, len(out), p_, state, " level=%.1f" % lv if level else ""))   # as task_audio.c prints it
-            if state == "crying" and len(out) > 1 and "crying" not in out[-2]: out.append("[%7d] EVT id=3-%d t_ms=%d type=cry value=0.93" % (ms, ms, ms))
+            if state == "crying" and len(out) > 1 and "crying" not in out[-2]: out.append("[%7d] CRYEVT id=3-%d t_ms=%d type=cry_start value=0.93" % (ms, ms, ms))
         if rnd.random() < .1: out.append("[%d] sens temp=29.1" % ms)
         t += .512
     open(p, "w").write("\n".join(out) + "\n")

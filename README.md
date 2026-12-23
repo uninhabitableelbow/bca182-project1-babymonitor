@@ -11,5 +11,5 @@ An RT-Spark board (STM32F407) reads room conditions and listens for crying. It s
 | Android app | `mobile/` | One real test alarm reached a phone. The newest build is tested on the PC only. |
 | Cry detector | `ml/` | Trained. Final test on the PC: 91 of 105 cries found (recall 0.87), 58 of 1,043 other clips flagged by mistake (precision 0.61). **Not tested on the board yet.** |
 
-Still to do: 40+ test sounds, 10 timed alert trials, long run, report.
+Still to do: 40+ test sounds, 10 timed alert trials, long run. The report draft is in `docs/report.md`.
 Setup steps are in each folder's `NOTES.md`. Board logs are in `docs/evidence/`. Passwords and keys are kept outside this repository.

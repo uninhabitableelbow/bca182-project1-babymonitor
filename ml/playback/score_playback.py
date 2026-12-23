@@ -12,8 +12,8 @@ import argparse, csv, json, os, re, sys
 import numpy as np
 
 # ---- change these if the firmware prints something else ----
-LINE = re.compile(r"\[\s*(?P<ms>\d+)\s*\]\s*(?:cry\s+|CRYWIN\s+n=\d+\s+)(?=.*?\bp=(?P<p>[\d.]+))(?=(?:.*?\b(?:lvl|level)=(?P<lvl>-?[\d.]+))?).*?\bstate=(?P<state>\w+)")   # console command: verbose on
-EVENT = re.compile(r"EVT\s+id=(?P<id>\S+)\s+t_ms=(?P<ms>\d+)\s+type=cry\b")
+LINE = re.compile(r"\[\s*(?P<ms>\d+)\s*\]\s*(?:cry\s+|CRYWIN\s+n=\d+\s+)(?=.*?\bp=(?P<p>[\d.]+))(?=(?:.*?\b(?:lvl|level)=(?P<lvl>-?[\d.]+))?).*?\bstate=(?P<state>\w+)")   # console command: crywin on
+EVENT = re.compile(r"EVT\s+id=(?P<id>\S+)\s+t_ms=(?P<ms>\d+)\s+type=cry_start\b")
 CRYING = {"crying", "2"}
 PERIOD_MS = 512      # one result every 512 ms
 TAIL_MS = 2500       # a detection may come up to this long after the clip ends (window 2.0 s + one step)
