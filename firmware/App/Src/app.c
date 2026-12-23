@@ -9,7 +9,6 @@
 #include "FreeRTOS.h"
 #include "app_log.h"
 #include "queue.h"
-#include "semphr.h"
 #include "soft_i2c.h"
 #include "spi_bus.h"
 #include "stats.h"
@@ -18,7 +17,6 @@
 #include "task_audio.h"
 
 app_status_t g_status;
-static SemaphoreHandle_t status_mutex;
 
 /* FreeRTOS heap in the 64 KB CCM RAM (configAPPLICATION_ALLOCATED_HEAP = 1). The heap holds
  * the task stacks and kernel objects only: no DMA buffer is ever allocated from it. */
@@ -34,14 +32,14 @@ typedef struct {
 } task_def_t;
 
 static const task_def_t tasks[] = {
-  {task_audio,   "audio",   512,  47, NULL},
+  {task_audio,   "audio",   384,  47, NULL},
   {task_imu,     "imu",     640,  45, NULL},
   {task_alarm,   "alarm",   768,  38, NULL},
-  {task_cry,     "cry",     1024, 30, NULL},
+  {task_cry,     "cry",     768, 30, NULL},
   {task_env,     "env",     768,  26, NULL},
   {task_console, "console", 1024, 22, NULL},
   {task_logger,  "logger",  768,  20, NULL},
-  {task_net,     "net",     1280, 18, NULL},
+  {task_net,     "net",     1024, 18, NULL},
 };
 
 /* ------------------------------------------------------------------- reset cause ---- */
@@ -97,15 +95,17 @@ static void watchdog_start(void)
 }
 
 /* ------------------------------------------------------------------- shared state ---- */
+/* A critical section of a few microseconds, not a mutex: a mutex would pass the priority of the audio task (47)
+ * on to a slow task, and FreeRTOS takes it back only when that task holds no mutex at all (see NOTES.md, 9a). */
 void app_lock(void)
 {
   if (xTaskGetSchedulerState() == taskSCHEDULER_RUNNING)
-    xSemaphoreTake(status_mutex, portMAX_DELAY);
+    taskENTER_CRITICAL();
 }
 void app_unlock(void)
 {
   if (xTaskGetSchedulerState() == taskSCHEDULER_RUNNING)
-    xSemaphoreGive(status_mutex);
+    taskEXIT_CRITICAL();
 }
 void app_status_snapshot(app_status_t *out)
 {
@@ -181,7 +181,6 @@ void app_init(void)
   app_boot_mark("boot: app_init");
   read_reset_cause();
   app_log_init();
-  status_mutex = xSemaphoreCreateMutex();
   spi_bus_init();
   soft_i2c_init();
   stats_init();

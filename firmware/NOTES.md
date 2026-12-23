@@ -3,8 +3,8 @@
 Classroom prototype. It is not a medical or safety device.
 Interface to the other parts: `../docs/contract.md`.
 
-**State on 2026-12-23: it builds and its PC tests pass. This firmware has not run on the board yet.**
-Every timing, stack and CPU value on the real board is NOT YET MEASURED.
+**State on 2026-12-23: the first version ran on the board (logs: `../docs/evidence/p1-first-boot.log`, `p1-faults.log`).**
+It had one timing bug. The bug is fixed in this version (section 9a). **This version has not run on the board yet.**
 **The classifier weights in `../ml/export` were still marked `UNTRAINED` when this was built.** Cry results mean nothing until the ML part exports trained weights. Then only a rebuild is needed.
 
 ## 1. What was built
@@ -112,34 +112,34 @@ SPI2 is polled, so streams 3 and 4 are free. There is no conflict.
 
 | Task | Prio | Stack (words) | Period | Why this priority |
 |---|---|---|---|---|
-| audio | 47 | 512 | 32 ms (DMA) | a block must be copied before the DMA comes back |
+| audio | 47 | 384 | 32 ms (DMA) | a block must be copied before the DMA comes back |
 | imu | 45 | 640 | 20 ms | fixed 50 Hz sampling |
 | wifi_xfer | 40 | 512 | on demand | the module waits for the host |
 | tcpip | 40 | 512 | on demand | lwIP |
 | alarm | 38 | 768 | 20 ms | keys, sound and lights react quickly; feeds the watchdog |
 | wifi_handle | 32 | 512 | on demand | Wi-Fi events and frames |
-| cry | 30 | 1024 | 32 ms, result every 0.512 s | long calculation, so below all short tasks |
+| cry | 30 | 768 | 32 ms, result every 0.512 s | long calculation, so below all short tasks |
 | env | 26 | 768 | 1 s (AHT 2 s) | slow sensors |
 | console | 22 | 1024 | on input | must not disturb the measurements |
 | logger | 20 | 768 | on event | a flash erase may be slow |
-| net | 18 | 1280 | loop | may block for seconds, so it is last |
+| net | 18 | 1024 | loop | may block for seconds, so it is last |
 
 - Audio and sensing never wait for the network. They only copy into the shared status, or post to a queue without waiting.
-- 12 audio blocks (384 ms) are the buffer between audio and cry. A lost block is counted and sets fault bit 6.
+- 34 audio blocks (1.09 s) are the buffer between audio and cry. A lost block is counted and sets fault bit 6.
 - Watchdog: 4 s. The alarm task feeds it only if audio, imu, cry and alarm all checked in during the last second.
 
 ## 7. Memory (from the linker, not from the board)
 
 | Build | SRAM of 128 KB | CCM of 64 KB | Flash of 1 MB |
 |---|---|---|---|
-| `rt_spark` | 107704 B (82.2 %) | 57360 B (87.5 %) | 192120 B (18.3 %) |
-| `rt_spark_micdump`, offline | 110724 B in the PlatformIO summary (84.5 %) | - | 163724 B (15.6 %) |
+| `rt_spark` | 117432 B (89.6 %) | 64528 B (98.5 %) | 193832 B (18.5 %) |
+| `rt_spark_micdump` | 126184 B (96.3 %, tight: short tests only) | 64528 B (98.5 %) | 194952 B (18.6 %) |
 
-- SRAM that is left (about 23 KB) is for the main stack and the newlib heap.
+- SRAM that is left (about 13 KB) is for the main stack and the newlib heap.
 
-- FreeRTOS heap: 56 KB in CCM. Task stacks and queues are there. DMA buffers are not, because DMA cannot reach CCM.
-- Largest items: classifier state 23.0 KB, audio pool 12 KB, lwIP pools 12.4 KB and heap 10 KB, Wi-Fi packets 12 KB, DMA buffer 4 KB.
-- Free heap at run time: NOT YET MEASURED (`mem`). Estimate: about 7 KB.
+- FreeRTOS heap: 52 KB in CCM. Task stacks and queues are there. DMA buffers are not, because DMA cannot reach CCM.
+- Largest items: classifier state 23.0 KB, audio pool 34 KB (23 KB in SRAM, 11 KB in CCM), lwIP pools 12.4 KB and heap 10 KB, Wi-Fi packets 12 KB, DMA buffer 4 KB.
+- Free FreeRTOS heap: 8040 B measured with the first version. This version: NOT YET MEASURED. Calculated: about 6 KB, because the heap is 4 KB smaller and three stacks are 2.5 KB smaller.
 
 ## 8. Flash use (W25Q)
 
@@ -158,16 +158,51 @@ If the flash fails, up to 32 events are kept in RAM. They are still sent, but a 
 - A command number is saved before the command runs. The same number and cid is answered again but not run again. An older number is answered with `old n`.
 - The console prints `CRYEVT id=.. t_ms=..` for a confirmed cry. `t_ms` is the board's uptime.
 
+## 9a. The 0.7 s stall found on the board, and its fix
+
+Seen after the watchdog reset (boot 2, `p1-faults.log`): alarm 716.8 ms late, one `cry_frame` of 729 ms, 11 audio blocks lost.
+
+Cause: three things together.
+
+1. After a reset, the first search for a waiting event started at the wrong place in the flash log. It read about 8100 empty records (0.6 s of CPU time).
+   The first boot had an empty log, so there was no search.
+2. The net task (priority 18) did this search while it held two mutexes. For each record it also took the SPI mutex.
+   The Wi-Fi driver (priority 40) waited for SPI once, so the net task got priority 40.
+3. FreeRTOS 10.3.1 takes such a priority back only when the task holds no mutex at all (`tasks.c`, `xTaskPriorityDisinherit`).
+   So the net task kept priority 40 until the search ended.
+
+Evidence:
+
+- `cry_push()` uses no lock, so its 729 ms mean that a task above 30 was computing. imu (45) and audio (47) were on time.
+- net used 2.27 % CPU at 27 s (about 0.62 s). In boot 1 it was 0.17 % at 37 s (about 0.06 s). `wifi_xfer` and `tcpip` used almost nothing.
+- 717 ms minus the 384 ms buffer is 10.4 blocks of 32 ms. 11 were lost.
+- net went online at 19.8 s. Stall 0.72 s + 2 s fault delay = 22.5 s. The `sensor_fault` 6 came at 22.54 s.
+
+The Wi-Fi join, DHCP and the `temp_high` event were not the cause.
+
+Changes:
+
+- The start-up scan now remembers the oldest waiting event. The first search needs one read.
+- `log 40` had the same problem when the log has fewer records. It now stops after 128 empty slots.
+- The SPI bus uses a semaphore without priority inheritance. The shared status uses a very short critical section.
+  So a slow task can no longer keep the priority of Wi-Fi or audio.
+- The audio buffer grew from 384 ms to 1.09 s. The classifier may be stopped for 1.0 s without a lost block.
+  A longer stop loses one block per 32 ms. Lost blocks are counted, and the classifier then sees a gap in the sound.
+- `stats` shows the fewest free audio blocks. Its mean period was slightly too high and is now correct.
+
+Fault times: a fault must be gone for 5 s before `sensor_ok` (`FAULT_OFF_MS`). This is by design. It avoids many events from a loose contact. Measured for the IMU: 5.04 s.
+Bit 6 stays on for 10 s after the last lost block. `sensor_ok` 6 follows 5 s later, so about 15 s in total.
+
 ## 10. Tests
 
 ### PC-only, done on 2026-12-23
 
-`pio test -e native`: **34 test cases: 34 succeeded** (test_alarm, test_crypto with RFC 4231, test_message, test_misc, test_storage).
+`pio test -e native`: **36 test cases: 36 succeeded** (test_alarm, test_crypto with RFC 4231, test_message, test_misc, test_storage).
 
 `pio run -e rt_spark -j2`: SUCCESS, network settings found (`network ON`), weights `UNTRAINED placeholder`.
 
 `pio run -e rt_spark_micdump -j2`: SUCCESS twice, once with a blank ssid and once with a missing secrets file. Both gave an offline build.
-So the micdump build now in `.pio` has no network settings. Build it again if you need them.
+After the fix in 9a it was built again with the real settings: SUCCESS. So this build contains the secrets too.
 
 Message check against the backend (PC-only, done once by hand): the C code signed telemetry (also with all sensor values null), status, event and cmd_ack with a dummy key.
 `backend/app/wire.py` accepted all five. The C code accepted six commands signed by `wire.py`: five were valid, and mute with 9999 s was refused with an error text. A changed byte was rejected.
@@ -180,9 +215,17 @@ Message check against the backend (PC-only, done once by hand): the C code signe
   The TCP connection failed (-13), because no broker was running and the firewall was closed.
 - This firmware changed the join code: it scans first and joins the strongest match. That change is not tested on the board.
 
+### Measured on the board by the coordinator, first version of this firmware
+
+- All sensors, microphone, Wi-Fi join, MQTT and the time command work.
+- Every injected fault was reported and cleared. The watchdog reset worked. Two events from an offline time were delivered.
+- Classifier (untrained weights, same calculation): median 17.0 ms, p95 17.1 ms, max 18.7 ms per result. One audio block: median 0.83 ms.
+- 133 s after the first start: 0 lost audio blocks, 0 late periods.
+
 ### Not tested
 
-Everything in this firmware on the real board, including MQTT, flash queue, alarms, keys, watchdog and classifier time.
+- This version on the board: the fix in 9a, the smaller stacks, the new SPI and status locks.
+- Anything in section 11 that the logs do not show, for example keys, cry sounds, replay, a broker stop and a long run.
 
 ## 11. Board test list for the coordinator (in this order)
 
@@ -209,14 +252,13 @@ Write down the real output of each step.
 
 ## 12. cppcheck
 
-`pio check -e rt_spark` on 2026-12-23: PASSED. 0 high, 0 medium, 22 low (all style): 17 in `App/Src`, 3 in `App/Logic`, 2 in `../ml/export`.
+`pio check -e rt_spark` on 2026-12-23: PASSED. 0 high, 0 medium, 21 low (all style): 17 in `App/Src`, 2 in `App/Logic`, 2 in `../ml/export`.
 Libraries and CubeMX code are not checked.
 
 | Finding | Count | Decision |
 |---|---|---|
 | could be `const` (constVariable, constParameter...) | 11 | kept; five of them are fixed by a library or callback type |
 | unused struct member | 8 | kept: they are fields of a hardware or wire format |
-| `clarifyCalculation`, `flashlog.c:81` | 1 | brackets added after this run |
 | variable scope, `cry_detect.c` | 2 | belongs to the ML part |
 
 ## 13. Known limits

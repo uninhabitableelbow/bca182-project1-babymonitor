@@ -226,7 +226,7 @@ static uint32_t collect_faults(const app_status_t *s, uint32_t now)
   if (!s->mic_ok) f |= FLT_MIC;
   if (!s->flash_ok) f |= FLT_FLASH;
   if (!rtc_clock_was_set()) f |= FLT_CLOCK;
-  if (s->audio_lost && now - s->audio_lost_tick < OVERRUN_SHOW_MS) f |= FLT_OVERRUN;
+  if (s->audio_lost && (int32_t)(now - s->audio_lost_tick) < (int32_t)OVERRUN_SHOW_MS) f |= FLT_OVERRUN;
   return f;
 }
 

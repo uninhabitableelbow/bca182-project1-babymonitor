@@ -388,6 +388,7 @@ void task_net(void *arg)
         continue;
       }
       failed_joins = 0;
+      app_log("Wi-Fi: joined, DHCP address received");
       uint32_t ip, mask, gw, dns;
       wifi_netif_get_addr(&ip, &mask, &gw, &dns);
       app_lock();

@@ -137,7 +137,7 @@ static rw007_frame_cb_t on_frame;
 static rw007_event_cb_t on_event;
 static rw007_stats_t stats;
 
-static uint8_t spi_zero[MAX_SPI_PACKET_SIZE];   /* sent when there is nothing to send */
+static const uint8_t spi_zero[MAX_SPI_PACKET_SIZE] __attribute__((section(".rodata"))) = {0};   /* sent when there is nothing to send */
 static uint8_t spi_sink[MAX_SPI_PACKET_SIZE];   /* receives bytes nobody needs */
 
 /* ------------------------------------------------------- notification helpers (xfer task) ---- */

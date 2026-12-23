@@ -11,8 +11,10 @@
 static uint8_t mem[SECTORS * FLASH_SECTOR];
 static int fail_writes, cut_after;   /* cut_after > 0: a write stops after that many bytes (power loss) */
 
+static uint32_t reads;
 static int rd(uint32_t a, void *b, size_t n)
 {
+  reads++;
   if (a + n > sizeof mem) return 0;
   memcpy(b, mem + a, n);
   return 1;
@@ -89,6 +91,32 @@ static void test_queue_order_and_remount(void)
   }
   TEST_ASSERT_EQUAL_INT(194, n);
   TEST_ASSERT_EQUAL_UINT32(0, f.pending);
+}
+
+/* Found on the board: after a reset the first search read the whole ring (0.7 s at a raised priority). */
+static void test_no_long_scan_after_mount(void)
+{
+  logrec_t r;
+  uint32_t i;
+  flashlog_mount(&f, &ops, 0, SECTORS);
+  for (uint32_t k = 1; k <= 31; k++)
+    TEST_ASSERT_TRUE(add(k, 0));
+  flashlog_mount(&f, &ops, 0, SECTORS);
+  TEST_ASSERT_TRUE(add(32, 1));            /* the boot event */
+  reads = 0;
+  TEST_ASSERT_TRUE(flashlog_next_pending(&f, &r, &i));
+  TEST_ASSERT_EQUAL_UINT32(32, r.evn);
+  TEST_ASSERT_LESS_OR_EQUAL_UINT32(2, reads);
+  flashlog_mount(&f, &ops, 0, SECTORS);    /* reset before it was sent */
+  reads = 0;
+  TEST_ASSERT_TRUE(flashlog_next_pending(&f, &r, &i));
+  TEST_ASSERT_EQUAL_UINT32(32, r.evn);
+  TEST_ASSERT_LESS_OR_EQUAL_UINT32(2, reads);
+  reads = 0;                               /* console "log 40" with fewer records */
+  TEST_ASSERT_TRUE(flashlog_get_back(&f, 31, &r));
+  TEST_ASSERT_EQUAL_UINT32(1, r.evn);
+  TEST_ASSERT_FALSE(flashlog_get_back(&f, 32, &r));
+  TEST_ASSERT_LESS_OR_EQUAL_UINT32(64 + PER_SEC, reads);
 }
 
 static void test_wrap_drops_oldest(void)
@@ -186,6 +214,7 @@ int main(void)
 {
   UNITY_BEGIN();
   RUN_TEST(test_queue_order_and_remount);
+  RUN_TEST(test_no_long_scan_after_mount);
   RUN_TEST(test_wrap_drops_oldest);
   RUN_TEST(test_many_wraps_when_drained);
   RUN_TEST(test_power_loss_during_write);

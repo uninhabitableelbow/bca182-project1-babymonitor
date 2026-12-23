@@ -47,7 +47,7 @@ static int get(const flashlog_t *f, uint32_t i, logrec_t *r) { return f->ops->re
 int flashlog_mount(flashlog_t *f, const flash_ops_t *ops, uint32_t start, uint32_t sectors)
 {
   logrec_t r;
-  uint32_t best = 0, best_seq = 0, cap;
+  uint32_t best = 0, best_seq = 0, oldest = 0, oldest_seq = 0, cap;
   memset(f, 0, sizeof *f);
   f->ops = ops;
   f->start = start;
@@ -62,8 +62,10 @@ int flashlog_mount(flashlog_t *f, const flash_ops_t *ops, uint32_t start, uint32
       best_seq = r.seq;
       best = i;
     }
-    if (r.sent == 0xFF)
-      f->pending++;
+    if (r.sent == 0xFF && (f->pending++ == 0 || r.seq < oldest_seq)) {
+      oldest_seq = r.seq;
+      oldest = i;
+    }
   }
   f->next_seq = best_seq + 1u;
   if (best_seq == 0)
@@ -78,7 +80,8 @@ int flashlog_mount(flashlog_t *f, const flash_ops_t *ops, uint32_t start, uint32
       break;
     f->head = next(f, f->head);
   }
-  f->tail = (f->head % PER_SEC) ? (f->head / PER_SEC + 1u) % sectors * PER_SEC : f->head;   /* oldest sector */
+  /* Exactly the oldest pending record: a second search through the ring would take 0.7 s on the board. */
+  f->tail = f->pending ? oldest : f->head;
   return 1;
 }
 
@@ -146,12 +149,17 @@ int flashlog_mark_sent(flashlog_t *f, uint32_t index)
 
 int flashlog_get_back(const flashlog_t *f, uint32_t back, logrec_t *r)
 {
-  uint32_t cap = flashlog_capacity(f), i = f->head;
-  for (uint32_t n = 0; n < cap; n++) {
+  uint32_t cap = flashlog_capacity(f), i = f->head, unused = 0;
+  for (uint32_t n = 0; n < cap && unused < PER_SEC; n++) {   /* a whole sector without records: the end */
     i = i ? i - 1u : cap - 1u;
     if (!get(f, i, r))
       return 0;
-    if (valid(r) && back-- == 0)
+    if (!valid(r)) {
+      unused++;
+      continue;
+    }
+    unused = 0;
+    if (back-- == 0)
       return 1;
   }
   return 0;

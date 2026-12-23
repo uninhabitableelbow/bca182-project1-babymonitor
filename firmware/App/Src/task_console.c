@@ -140,7 +140,7 @@ static void cmd_stats(void)
     period_get((period_id_t)i, &p);
     app_log("%-10s %8lu %8lu %6lu %9lu %9lu %9lu %10lu", period_name((period_id_t)i), (unsigned long)p.nominal_us,
             (unsigned long)p.count, (unsigned long)p.late,
-            (unsigned long)(p.count > 1 ? p.sum_us / (p.count - 1u) : 0u), (unsigned long)(p.count > 1 ? p.min_us : 0u),
+            (unsigned long)(p.count ? p.sum_us / p.count : 0u), (unsigned long)p.min_us,
             (unsigned long)p.max_us, (unsigned long)p.worst_latency_us);
   }
   for (int i = 0; i < ST_COUNT; i++) {
@@ -151,6 +151,8 @@ static void cmd_stats(void)
   }
   app_status_t st;
   app_status_snapshot(&st);
+  app_log("audio buffer: fewest free blocks %lu of %lu (32 ms each)", (unsigned long)st.audio_free_min,
+          (unsigned long)audio_pool_blocks());
   app_log("audio blocks %lu  LOST %lu  restarts %lu | read errors: imu %lu (restarts %lu) als %lu aht %lu | log lines dropped %lu",
           (unsigned long)st.audio_blocks, (unsigned long)st.audio_lost, (unsigned long)st.audio_restarts,
           (unsigned long)st.imu_fail, (unsigned long)st.imu_reinit, (unsigned long)st.als_fail,
@@ -253,6 +255,9 @@ static void execute(char *line)
   else if (!strcmp(c, "stats")) {
     if (!strcmp(a, "reset")) {
       stats_reset();
+      app_lock();
+      g_status.audio_free_min = audio_pool_blocks();
+      app_unlock();
       app_log("statistics cleared");
     } else {
       cmd_stats();

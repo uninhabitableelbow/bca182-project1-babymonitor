@@ -15,6 +15,7 @@
 void audio_init_queues(void);
 void cry_set_verbose(int on);
 uint32_t cry_state_bytes(void);
+uint32_t audio_pool_blocks(void);
 #if ENABLE_MICDUMP
 void audio_micdump(int seconds);
 #endif

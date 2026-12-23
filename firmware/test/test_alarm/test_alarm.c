@@ -223,6 +223,22 @@ static void test_mute(void)
   TEST_ASSERT_FALSE(a.muted);
 }
 
+/* One lost audio block: the alarm task reports bit 6 for 10 s, then it must clear by itself. */
+static void test_overrun_clears(void)
+{
+  in.faults = FLT_OVERRUN;
+  run(10000);
+  TEST_ASSERT_EQUAL_INT(1, count[EV_SENSOR_FAULT]);
+  TEST_ASSERT_EQUAL_FLOAT(6.0f, last_value[EV_SENSOR_FAULT]);
+  in.faults = 0;
+  run(4900);                        /* sensor_ok waits for 5 s without the fault */
+  TEST_ASSERT_EQUAL_INT(0, count[EV_SENSOR_OK]);
+  run(200);
+  TEST_ASSERT_EQUAL_INT(1, count[EV_SENSOR_OK]);
+  TEST_ASSERT_EQUAL_FLOAT(6.0f, last_value[EV_SENSOR_OK]);
+  TEST_ASSERT_EQUAL_INT(ST_NORMAL, alarm_state(&a));
+}
+
 static void test_faults(void)
 {
   in.faults = FLT_MIC | FLT_CLOCK;
@@ -276,6 +292,7 @@ int main(void)
   RUN_TEST(test_light);
   RUN_TEST(test_moved);
   RUN_TEST(test_mute);
+  RUN_TEST(test_overrun_clears);
   RUN_TEST(test_faults);
   RUN_TEST(test_test_alarm);
   return UNITY_END();

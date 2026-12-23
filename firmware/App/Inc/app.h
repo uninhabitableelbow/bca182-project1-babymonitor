@@ -74,6 +74,7 @@ typedef struct {
   audio_level_t level;
   uint32_t audio_blocks, audio_lost, audio_restarts;   /* lost = blocks that never reached the classifier */
   uint32_t audio_lost_tick;
+  uint32_t audio_free_min;   /* fewest free buffer blocks since `stats reset` */
 
   /* cry task */
   uint8_t cry_valid, cry;    /* cry: 0 none, 1 possible, 2 crying */
@@ -98,7 +99,7 @@ typedef struct {
 } app_status_t;
 
 extern app_status_t g_status;
-void app_lock(void);         /* short: copy in / copy out only */
+void app_lock(void);         /* critical section: copy in / copy out only, no calls */
 void app_unlock(void);
 void app_status_snapshot(app_status_t *out);
 

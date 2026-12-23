@@ -68,8 +68,8 @@
 #define configTICK_RATE_HZ                       ((TickType_t)1000)
 #define configMAX_PRIORITIES                     ( 56 )
 #define configMINIMAL_STACK_SIZE                 ((uint16_t)128)
-/* Lab 4: 56 KB heap placed in CCM RAM by App/Src/app.c (configAPPLICATION_ALLOCATED_HEAP). */
-#define configTOTAL_HEAP_SIZE                    ((size_t)(56 * 1024))
+/* Lab 4: 52 KB heap placed in CCM RAM by App/Src/app.c (configAPPLICATION_ALLOCATED_HEAP). */
+#define configTOTAL_HEAP_SIZE                    ((size_t)(52 * 1024))
 #define configAPPLICATION_ALLOCATED_HEAP         1
 #define configMAX_TASK_NAME_LEN                  ( 16 )
 #define configUSE_TRACE_FACILITY                 1

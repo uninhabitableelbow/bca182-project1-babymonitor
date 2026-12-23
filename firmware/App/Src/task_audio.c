@@ -4,7 +4,7 @@
  *   DMA half/full interrupt -> notification -> audio task: (L - R) / 2, level meter, microphone check
  *     -> pool block -> cry queue -> cry task: cry_push(), confirmation -> shared status -> alarm task
  *
- * 12 pool blocks = 384 ms: the classifier may be late by that much before a block is lost. Lost blocks are
+ * 34 pool blocks = 1.09 s: the classifier may be late by 1 s before a block is lost. Lost blocks are
  * counted and reported (fault bit 6). Samples are overwritten in RAM and never stored or sent.
  */
 #include <string.h>
@@ -20,7 +20,9 @@
 #include "task.h"
 #include "task_audio.h"
 
-#define POOL 12u
+#define POOL_CCM 11u       /* only the CPU touches the pool, so a part fits into the CCM RAM */
+#define POOL_RAM 23u
+#define POOL (POOL_CCM + POOL_RAM)
 #define FLAT_LIMIT 62u     /* 2 s without any change: stuck data */
 #define ODD_LIMIT  312u    /* 10 s without the microphone's inverted channels */
 
@@ -31,13 +33,16 @@ typedef struct {
   uint8_t index;
 } block_msg_t;
 
-static int16_t pool[POOL][AUDIO_BLOCK];
+static int16_t pool_ccm[POOL_CCM][AUDIO_BLOCK] __attribute__((section(".ccmbss")));
+static int16_t pool_ram[POOL_RAM][AUDIO_BLOCK];
+static int16_t *block(uint8_t i) { return i < POOL_CCM ? pool_ccm[i] : pool_ram[i - POOL_CCM]; }
 static QueueHandle_t free_q, full_q;
 static cry_state_t cry_state;
 static volatile int verbose;
 
 const char *cry_state_name(int s) { return s == 2 ? "crying" : s == 1 ? "possible" : "none"; }
 void cry_set_verbose(int on) { verbose = on; }
+uint32_t audio_pool_blocks(void) { return POOL; }
 uint32_t cry_state_bytes(void) { return sizeof cry_state; }
 
 #if ENABLE_MICDUMP
@@ -49,6 +54,7 @@ void audio_init_queues(void)
 {
   free_q = xQueueCreate(POOL, sizeof(uint8_t));
   full_q = xQueueCreate(POOL, sizeof(block_msg_t));
+  g_status.audio_free_min = POOL;
   for (uint8_t i = 0; i < POOL; i++)
     xQueueSend(free_q, &i, 0);
 }
@@ -102,15 +108,18 @@ void task_audio(void *arg)
       count_lost(1);
       continue;
     }
-    audio_level_block(&level, stereo, pool[m.index], AUDIO_BLOCK);
+    audio_level_block(&level, stereo, block(m.index), AUDIO_BLOCK);
 #if ENABLE_MICDUMP
-    if (dump_stream && xStreamBufferSend(dump_stream, pool[m.index], AUDIO_BLOCK * 2u, 0) != AUDIO_BLOCK * 2u)
+    if (dump_stream && xStreamBufferSend(dump_stream, block(m.index), AUDIO_BLOCK * 2u, 0) != AUDIO_BLOCK * 2u)
       dump_lost++;
 #endif
+    uint32_t left = uxQueueMessagesWaiting(free_q);
     xQueueSend(full_q, &m, 0);   /* cannot fail: as many places as blocks */
 
     app_lock();
     g_status.audio_blocks++;
+    if (left < g_status.audio_free_min)
+      g_status.audio_free_min = left;
     g_status.level = level;
     g_status.mic_ok = g_status.codec_ok && level.flat_blocks < FLAT_LIMIT && level.odd_blocks < ODD_LIMIT;
     app_unlock();
@@ -156,7 +165,7 @@ void task_cry(void *arg)
       cry_confirm_init(&confirm);
     }
     uint32_t c0 = bsp_cycles();
-    int ready = cry_push(&cry_state, pool[m.index], AUDIO_BLOCK, &res);
+    int ready = cry_push(&cry_state, block(m.index), AUDIO_BLOCK, &res);
     float us = (float)(bsp_cycles() - c0) / BSP_CYCLES_PER_US;   /* includes preemption by higher tasks */
     xQueueSend(free_q, &m.index, 0);
     stats_add(ready ? ST_CRY_WINDOW : ST_CRY_FRAME, us);
