@@ -1,0 +1,9 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+*.apk
+*.jks
+*.keystore
+# the local CA certificate is copied into build/ at build time; never commit a copy
+**/res/raw/bca182_ca.crt
