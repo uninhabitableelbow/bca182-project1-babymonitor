@@ -152,6 +152,19 @@ Results per clip: `ml/results/playback_trials.csv`. Board log: `docs/evidence/p1
 
 Logs: `docs/evidence/`.
 
+### Keys and sensors, changed by hand
+| Action | What the board recorded |
+|---|---|
+| UP | acknowledged a real cry alarm, later the test alarm |
+| RIGHT | test alarm (pressed twice) |
+| DOWN, DOWN | muted for 5 min, then sound on |
+| LEFT | status page |
+| Finger on the light sensor | light 8.4 to 0.0 lux, proximity 0 to 1023, `dark` event |
+| Warm breath | humidity 76.5 to 83.7 %RH, temperature +0.2 °C |
+| Board on its side | tilt 0.4 to 96.3 degrees, `moved` event, back to 1.4 degrees |
+
+Log: `docs/evidence/p1-keys-sensors-20261223.log`.
+
 ### Alert time from the board to the phone
 A phone played 10 cry clips beside the board. The board had to detect each cry and the same phone had to show the alert. "Shown" is the time when Android accepted the notification.
 
@@ -186,8 +199,7 @@ Data: `docs/evidence/p1-alerts-run*` and `p1-phone-freeze.log`.
 ### Not done yet
 | Test | State |
 |---|---|
-| Controlled change of each sensor | NOT DONE YET |
-| Keys and all light patterns | NOT DONE YET |
+| Light colours seen by a person | NOT DONE YET (the keys were tested, see above) |
 | Long run | NOT DONE YET |
 | Check against a reference thermometer | NOT DONE YET; the sensor is near warm parts of the board |
 

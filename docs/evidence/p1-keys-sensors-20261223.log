@@ -1,0 +1,173 @@
+[4540679] > status
+[4540679] Baby monitor p1-1.0  up 4540 s  boot 9  last reset: reset pin / ST-LINK
+[4540679] state ALERT  alarm=cry  muted=0  faults=0x00  injected=0x00
+[4540679] cry none  p=0.017  windows=8866
+[4540679] model: trained model from ml/export
+[4540679] mic ok  level -63.1 dBFS  floor -66.0 dBFS  L/R corr -0.96
+[4540680] AHT ok 31.44 C 75.3 %RH | AP3216C ok 8.4 lux prox 12 | IMU ok tilt 0.4 deg moved 0
+[4540680] clock 2026-12-23 14:50:10 UTC (LSE, set)
+[4540680] flash ok  events waiting 0  lost 0
+[4540680] network: online  ip 192.168.1.27  rssi -70
+[4540680] mqtt: connects 1  sent 1050  errors 0  commands 60  rejected 0
+[4541680] > sensors on
+[4542730] SENS utc=2026-12-23 14:50:12 set=1 temp=31.45 rh=75.3 lux=8.4 prox=12 tilt=0.4 moved=0
+[4543648] SENS utc=2026-12-23 14:50:13 set=1 temp=31.45 rh=75.3 lux=8.4 prox=14 tilt=0.4 moved=0
+[4544730] SENS utc=2026-12-23 14:50:14 set=1 temp=31.44 rh=75.3 lux=9.1 prox=0 tilt=0.4 moved=0
+[4545649] SENS utc=2026-12-23 14:50:15 set=1 temp=31.44 rh=75.3 lux=8.4 prox=0 tilt=0.4 moved=0
+[4546730] SENS utc=2026-12-23 14:50:16 set=1 temp=31.42 rh=75.2 lux=8.4 prox=0 tilt=0.4 moved=0
+[4547648] SENS utc=2026-12-23 14:50:17 set=1 temp=31.42 rh=75.2 lux=8.8 prox=0 tilt=0.4 moved=0
+[4548730] SENS utc=2026-12-23 14:50:18 set=1 temp=31.40 rh=75.2 lux=8.4 prox=1 tilt=0.4 moved=0
+[4549649] SENS utc=2026-12-23 14:50:19 set=1 temp=31.40 rh=75.2 lux=8.1 prox=6 tilt=0.4 moved=0
+[4550731] SENS utc=2026-12-23 14:50:20 set=1 temp=31.41 rh=75.1 lux=8.8 prox=1 tilt=0.4 moved=0
+[4551648] SENS utc=2026-12-23 14:50:21 set=1 temp=31.41 rh=75.1 lux=8.4 prox=4 tilt=0.4 moved=0
+[4552730] SENS utc=2026-12-23 14:50:22 set=1 temp=31.39 rh=75.1 lux=8.8 prox=2 tilt=0.4 moved=0
+[4553665] SENS utc=2026-12-23 14:50:23 set=1 temp=31.39 rh=75.1 lux=8.4 prox=1 tilt=0.4 moved=0
+[4554731] SENS utc=2026-12-23 14:50:24 set=1 temp=31.39 rh=75.1 lux=8.4 prox=0 tilt=0.4 moved=0
+[4555648] SENS utc=2026-12-23 14:50:25 set=1 temp=31.39 rh=75.1 lux=8.8 prox=0 tilt=0.4 moved=0
+[4556738] SENS utc=2026-12-23 14:50:26 set=1 temp=31.38 rh=75.1 lux=8.4 prox=6 tilt=0.4 moved=0
+[4557501] key UP: acknowledged 1 alarm(s)
+[4557501] EVT id=9-146 t_ms=4557501 type=ack_local value=1.00
+[4557649] SENS utc=2026-12-23 14:50:27 set=1 temp=31.38 rh=75.1 lux=8.8 prox=0 tilt=0.5 moved=0
+[4558731] SENS utc=2026-12-23 14:50:28 set=1 temp=31.41 rh=75.1 lux=8.4 prox=0 tilt=0.4 moved=0
+[4559648] SENS utc=2026-12-23 14:50:29 set=1 temp=31.41 rh=75.1 lux=8.4 prox=7 tilt=0.4 moved=0
+[4560730] SENS utc=2026-12-23 14:50:30 set=1 temp=31.40 rh=75.1 lux=9.1 prox=6 tilt=0.4 moved=0
+[4561648] SENS utc=2026-12-23 14:50:31 set=1 temp=31.40 rh=75.1 lux=8.4 prox=1 tilt=0.4 moved=0
+[4562731] SENS utc=2026-12-23 14:50:32 set=1 temp=31.39 rh=75.1 lux=8.8 prox=0 tilt=0.4 moved=0
+[4563648] SENS utc=2026-12-23 14:50:33 set=1 temp=31.39 rh=75.1 lux=8.4 prox=7 tilt=0.4 moved=0
+[4563661] key RIGHT: test alarm
+[4563661] TESTEVT id=9-147 t_ms=4563661 type=test value=1.00
+[4564730] SENS utc=2026-12-23 14:50:34 set=1 temp=31.41 rh=75.2 lux=8.8 prox=8 tilt=0.4 moved=0
+[4565648] SENS utc=2026-12-23 14:50:35 set=1 temp=31.41 rh=75.2 lux=8.4 prox=0 tilt=0.4 moved=0
+[4566732] SENS utc=2026-12-23 14:50:36 set=1 temp=31.41 rh=75.2 lux=8.8 prox=0 tilt=0.4 moved=0
+[4567648] SENS utc=2026-12-23 14:50:37 set=1 temp=31.41 rh=75.2 lux=8.4 prox=0 tilt=0.4 moved=0
+[4568730] SENS utc=2026-12-23 14:50:38 set=1 temp=31.41 rh=75.2 lux=8.4 prox=0 tilt=0.4 moved=0
+[4569648] SENS utc=2026-12-23 14:50:39 set=1 temp=31.41 rh=75.2 lux=8.8 prox=0 tilt=0.4 moved=0
+[4570581] key RIGHT: test alarm
+[4570581] TESTEVT id=9-148 t_ms=4570581 type=test value=1.00
+[4570732] SENS utc=2026-12-23 14:50:40 set=1 temp=31.40 rh=75.3 lux=9.4 prox=0 tilt=0.5 moved=0
+[4571261] key UP: acknowledged 1 alarm(s)
+[4571261] EVT id=9-149 t_ms=4571261 type=ack_local value=1.00
+[4571648] SENS utc=2026-12-23 14:50:41 set=1 temp=31.40 rh=75.3 lux=8.8 prox=0 tilt=0.4 moved=0
+[4572730] SENS utc=2026-12-23 14:50:42 set=1 temp=31.41 rh=75.2 lux=8.4 prox=0 tilt=0.4 moved=0
+[4573648] SENS utc=2026-12-23 14:50:43 set=1 temp=31.41 rh=75.2 lux=8.4 prox=6 tilt=0.4 moved=0
+[4574747] SENS utc=2026-12-23 14:50:44 set=1 temp=31.43 rh=75.2 lux=8.8 prox=2 tilt=0.4 moved=0
+[4575649] SENS utc=2026-12-23 14:50:45 set=1 temp=31.43 rh=75.2 lux=9.1 prox=0 tilt=0.4 moved=0
+[4576181] key DOWN: sound muted for 5 min
+[4576196] EVT id=9-150 t_ms=4576181 type=mute value=300.00
+[4576730] SENS utc=2026-12-23 14:50:46 set=1 temp=31.43 rh=75.2 lux=9.4 prox=5 tilt=0.4 moved=0
+[4577648] SENS utc=2026-12-23 14:50:47 set=1 temp=31.43 rh=75.2 lux=8.8 prox=0 tilt=0.4 moved=0
+[4578161] key DOWN: sound on
+[4578161] EVT id=9-151 t_ms=4578161 type=mute value=0.00
+[4578731] SENS utc=2026-12-23 14:50:48 set=1 temp=31.46 rh=75.2 lux=8.8 prox=4 tilt=0.4 moved=0
+[4579648] SENS utc=2026-12-23 14:50:49 set=1 temp=31.46 rh=75.2 lux=8.8 prox=0 tilt=0.4 moved=0
+[4580730] SENS utc=2026-12-23 14:50:50 set=1 temp=31.45 rh=75.2 lux=8.1 prox=0 tilt=0.4 moved=0
+[4581261] key LEFT: status page
+[4581648] SENS utc=2026-12-23 14:50:51 set=1 temp=31.45 rh=75.2 lux=8.8 prox=0 tilt=0.4 moved=0
+[4582731] SENS utc=2026-12-23 14:50:52 set=1 temp=31.47 rh=75.2 lux=9.1 prox=10 tilt=0.4 moved=0
+[4583648] SENS utc=2026-12-23 14:50:53 set=1 temp=31.47 rh=75.2 lux=9.1 prox=0 tilt=0.4 moved=0
+[4584730] SENS utc=2026-12-23 14:50:54 set=1 temp=31.48 rh=75.2 lux=8.8 prox=0 tilt=0.4 moved=0
+[4585648] SENS utc=2026-12-23 14:50:55 set=1 temp=31.48 rh=75.2 lux=8.8 prox=0 tilt=0.4 moved=0
+[4586731] SENS utc=2026-12-23 14:50:56 set=1 temp=31.46 rh=75.2 lux=8.4 prox=0 tilt=0.4 moved=0
+[4587648] SENS utc=2026-12-23 14:50:57 set=1 temp=31.46 rh=75.2 lux=5.2 prox=6 tilt=0.4 moved=0
+[4588730] SENS utc=2026-12-23 14:50:58 set=1 temp=31.46 rh=75.3 lux=8.4 prox=0 tilt=0.4 moved=0
+[4589648] SENS utc=2026-12-23 14:50:59 set=1 temp=31.46 rh=75.3 lux=6.7 prox=7 tilt=0.4 moved=0
+[4590731] SENS utc=2026-12-23 14:51:00 set=1 temp=31.43 rh=75.3 lux=7.0 prox=8 tilt=0.5 moved=0
+[4591649] SENS utc=2026-12-23 14:51:01 set=1 temp=31.43 rh=75.3 lux=0.0 prox=333 tilt=0.4 moved=0
+[4592730] SENS utc=2026-12-23 14:51:02 set=1 temp=31.43 rh=75.4 lux=0.0 prox=638 tilt=0.4 moved=0
+[4593648] SENS utc=2026-12-23 14:51:03 set=1 temp=31.43 rh=75.4 lux=9.1 prox=14 tilt=0.4 moved=0
+[4594731] SENS utc=2026-12-23 14:51:04 set=1 temp=31.44 rh=75.5 lux=8.4 prox=0 tilt=0.4 moved=0
+[4595665] SENS utc=2026-12-23 14:51:05 set=1 temp=31.44 rh=75.5 lux=0.0 prox=411 tilt=0.4 moved=0
+[4596730] SENS utc=2026-12-23 14:51:06 set=1 temp=31.43 rh=75.6 lux=2.5 prox=134 tilt=0.4 moved=0
+[4597648] SENS utc=2026-12-23 14:51:07 set=1 temp=31.43 rh=75.6 lux=1.8 prox=439 tilt=0.4 moved=0
+[4598731] SENS utc=2026-12-23 14:51:08 set=1 temp=31.41 rh=75.8 lux=2.5 prox=10 tilt=0.4 moved=0
+[4599649] SENS utc=2026-12-23 14:51:09 set=1 temp=31.41 rh=75.8 lux=4.9 prox=11 tilt=0.4 moved=0
+[4600731] SENS utc=2026-12-23 14:51:10 set=1 temp=31.40 rh=75.8 lux=3.5 prox=13 tilt=0.4 moved=0
+[4601648] SENS utc=2026-12-23 14:51:11 set=1 temp=31.40 rh=75.8 lux=3.8 prox=72 tilt=0.4 moved=0
+[4602731] SENS utc=2026-12-23 14:51:12 set=1 temp=31.39 rh=75.8 lux=1.4 prox=723 tilt=0.4 moved=0
+[4603649] SENS utc=2026-12-23 14:51:13 set=1 temp=31.39 rh=75.8 lux=1.4 prox=783 tilt=0.4 moved=0
+[4604731] SENS utc=2026-12-23 14:51:14 set=1 temp=31.37 rh=76.0 lux=2.1 prox=602 tilt=0.4 moved=0
+[4605649] SENS utc=2026-12-23 14:51:15 set=1 temp=31.37 rh=76.0 lux=0.7 prox=919 tilt=0.4 moved=0
+[4605681] EVT id=9-152 t_ms=4605681 type=dark value=0.70
+[4606731] SENS utc=2026-12-23 14:51:16 set=1 temp=31.34 rh=76.2 lux=0.7 prox=576 tilt=0.4 moved=0
+[4607649] SENS utc=2026-12-23 14:51:17 set=1 temp=31.34 rh=76.2 lux=0.0 prox=848 tilt=0.4 moved=0
+[4608731] SENS utc=2026-12-23 14:51:18 set=1 temp=31.36 rh=76.2 lux=0.0 prox=479 tilt=0.4 moved=0
+[4609648] SENS utc=2026-12-23 14:51:19 set=1 temp=31.36 rh=76.2 lux=0.0 prox=419 tilt=0.4 moved=0
+[4610730] SENS utc=2026-12-23 14:51:20 set=1 temp=31.33 rh=76.2 lux=0.0 prox=390 tilt=0.4 moved=0
+[4611649] SENS utc=2026-12-23 14:51:21 set=1 temp=31.33 rh=76.2 lux=2.1 prox=1023 tilt=0.4 moved=0
+[4612731] SENS utc=2026-12-23 14:51:22 set=1 temp=31.28 rh=76.3 lux=2.5 prox=454 tilt=0.4 moved=0
+[4613648] SENS utc=2026-12-23 14:51:23 set=1 temp=31.28 rh=76.3 lux=1.8 prox=1023 tilt=0.4 moved=0
+[4614730] SENS utc=2026-12-23 14:51:24 set=1 temp=31.27 rh=76.5 lux=1.8 prox=1023 tilt=0.4 moved=0
+[4615649] SENS utc=2026-12-23 14:51:25 set=1 temp=31.27 rh=76.5 lux=1.8 prox=1023 tilt=0.4 moved=0
+[4616740] SENS utc=2026-12-23 14:51:26 set=1 temp=31.24 rh=76.6 lux=8.1 prox=0 tilt=0.4 moved=0
+[4617648] SENS utc=2026-12-23 14:51:27 set=1 temp=31.24 rh=76.6 lux=9.1 prox=13 tilt=0.4 moved=0
+[4618730] SENS utc=2026-12-23 14:51:28 set=1 temp=31.25 rh=76.5 lux=8.4 prox=0 tilt=0.4 moved=0
+[4619649] SENS utc=2026-12-23 14:51:29 set=1 temp=31.25 rh=76.5 lux=7.0 prox=0 tilt=0.4 moved=0
+[4620730] SENS utc=2026-12-23 14:51:30 set=1 temp=31.40 rh=80.1 lux=6.7 prox=1 tilt=0.4 moved=0
+[4621648] SENS utc=2026-12-23 14:51:31 set=1 temp=31.40 rh=80.1 lux=6.7 prox=4 tilt=0.4 moved=0
+[4622730] SENS utc=2026-12-23 14:51:32 set=1 temp=31.42 rh=82.4 lux=6.3 prox=6 tilt=0.4 moved=0
+[4623649] SENS utc=2026-12-23 14:51:33 set=1 temp=31.42 rh=82.4 lux=7.3 prox=0 tilt=0.4 moved=0
+[4624730] SENS utc=2026-12-23 14:51:34 set=1 temp=31.40 rh=83.7 lux=6.7 prox=5 tilt=0.4 moved=0
+[4625648] SENS utc=2026-12-23 14:51:35 set=1 temp=31.40 rh=83.7 lux=6.3 prox=0 tilt=0.4 moved=0
+[4626730] SENS utc=2026-12-23 14:51:36 set=1 temp=31.35 rh=83.0 lux=6.7 prox=10 tilt=0.4 moved=0
+[4627649] SENS utc=2026-12-23 14:51:37 set=1 temp=31.35 rh=83.0 lux=7.0 prox=4 tilt=0.4 moved=0
+[4628730] SENS utc=2026-12-23 14:51:38 set=1 temp=31.37 rh=82.9 lux=6.3 prox=8 tilt=0.4 moved=0
+[4629648] SENS utc=2026-12-23 14:51:39 set=1 temp=31.37 rh=82.9 lux=5.6 prox=4 tilt=0.4 moved=0
+[4630730] SENS utc=2026-12-23 14:51:40 set=1 temp=31.37 rh=82.3 lux=5.9 prox=0 tilt=0.4 moved=0
+[4631649] SENS utc=2026-12-23 14:51:41 set=1 temp=31.37 rh=82.3 lux=6.7 prox=0 tilt=0.4 moved=0
+[4632730] SENS utc=2026-12-23 14:51:42 set=1 temp=31.36 rh=81.6 lux=6.7 prox=0 tilt=0.4 moved=0
+[4633648] SENS utc=2026-12-23 14:51:43 set=1 temp=31.36 rh=81.6 lux=6.3 prox=1 tilt=0.4 moved=0
+[4634730] SENS utc=2026-12-23 14:51:44 set=1 temp=31.36 rh=80.8 lux=6.3 prox=0 tilt=0.4 moved=0
+[4635649] SENS utc=2026-12-23 14:51:45 set=1 temp=31.36 rh=80.8 lux=6.7 prox=8 tilt=0.4 moved=0
+[4636731] SENS utc=2026-12-23 14:51:46 set=1 temp=31.35 rh=80.4 lux=5.9 prox=4 tilt=0.4 moved=0
+[4637654] SENS utc=2026-12-23 14:51:47 set=1 temp=31.35 rh=80.4 lux=8.8 prox=0 tilt=0.4 moved=0
+[4638730] SENS utc=2026-12-23 14:51:48 set=1 temp=31.35 rh=80.1 lux=9.1 prox=0 tilt=0.4 moved=0
+[4639649] SENS utc=2026-12-23 14:51:49 set=1 temp=31.35 rh=80.1 lux=9.1 prox=2 tilt=0.4 moved=0
+[4640731] SENS utc=2026-12-23 14:51:50 set=1 temp=31.38 rh=79.7 lux=8.8 prox=0 tilt=0.4 moved=0
+[4641648] SENS utc=2026-12-23 14:51:51 set=1 temp=31.38 rh=79.7 lux=8.4 prox=0 tilt=0.4 moved=0
+[4642730] SENS utc=2026-12-23 14:51:52 set=1 temp=31.36 rh=79.2 lux=8.4 prox=2 tilt=0.4 moved=0
+[4643649] SENS utc=2026-12-23 14:51:53 set=1 temp=31.36 rh=79.2 lux=8.4 prox=0 tilt=0.4 moved=0
+[4643901] EVT id=9-153 t_ms=4643901 type=moved value=1.00
+[4644731] SENS utc=2026-12-23 14:51:54 set=1 temp=31.33 rh=78.7 lux=9.1 prox=2 tilt=42.5 moved=1
+[4645648] SENS utc=2026-12-23 14:51:55 set=1 temp=31.33 rh=78.7 lux=9.8 prox=4 tilt=80.8 moved=1
+[4646730] SENS utc=2026-12-23 14:51:56 set=1 temp=31.32 rh=78.3 lux=10.8 prox=0 tilt=83.0 moved=1
+[4647648] SENS utc=2026-12-23 14:51:57 set=1 temp=31.32 rh=78.3 lux=10.8 prox=7 tilt=87.1 moved=0
+[4648731] SENS utc=2026-12-23 14:51:58 set=1 temp=31.33 rh=77.9 lux=10.8 prox=10 tilt=88.7 moved=0
+[4649648] SENS utc=2026-12-23 14:51:59 set=1 temp=31.33 rh=77.9 lux=10.8 prox=0 tilt=90.0 moved=0
+[4650730] SENS utc=2026-12-23 14:52:00 set=1 temp=31.31 rh=77.5 lux=10.5 prox=10 tilt=91.0 moved=0
+[4651648] SENS utc=2026-12-23 14:52:01 set=1 temp=31.31 rh=77.5 lux=10.8 prox=4 tilt=92.2 moved=0
+[4652731] SENS utc=2026-12-23 14:52:02 set=1 temp=31.30 rh=77.3 lux=10.1 prox=0 tilt=94.0 moved=0
+[4653648] SENS utc=2026-12-23 14:52:03 set=1 temp=31.30 rh=77.3 lux=10.8 prox=2 tilt=96.3 moved=0
+[4653881] EVT id=9-154 t_ms=4653881 type=moved value=1.00
+[4654730] SENS utc=2026-12-23 14:52:04 set=1 temp=31.30 rh=77.1 lux=9.4 prox=0 tilt=9.8 moved=1
+[4655648] SENS utc=2026-12-23 14:52:05 set=1 temp=31.30 rh=77.1 lux=9.1 prox=2 tilt=1.8 moved=1
+[4656731] SENS utc=2026-12-23 14:52:06 set=1 temp=31.29 rh=76.9 lux=8.4 prox=2 tilt=1.4 moved=1
+[4657648] SENS utc=2026-12-23 14:52:07 set=1 temp=31.29 rh=76.9 lux=8.1 prox=0 tilt=1.4 moved=1
+[4658732] SENS utc=2026-12-23 14:52:08 set=1 temp=31.27 rh=76.7 lux=8.4 prox=1 tilt=1.4 moved=0
+[4659648] SENS utc=2026-12-23 14:52:09 set=1 temp=31.27 rh=76.7 lux=8.4 prox=0 tilt=1.4 moved=0
+[4660731] SENS utc=2026-12-23 14:52:10 set=1 temp=31.25 rh=76.6 lux=8.4 prox=6 tilt=1.4 moved=0
+[4661648] SENS utc=2026-12-23 14:52:11 set=1 temp=31.25 rh=76.6 lux=8.1 prox=7 tilt=1.4 moved=0
+[4662740] SENS utc=2026-12-23 14:52:12 set=1 temp=31.24 rh=76.5 lux=8.4 prox=0 tilt=1.4 moved=0
+[4663648] SENS utc=2026-12-23 14:52:13 set=1 temp=31.24 rh=76.5 lux=8.8 prox=0 tilt=1.4 moved=0
+[4664245] > sensors off
+[4665299] > log 20
+[4665299]   9-154 moved        value=1.00 2026-12-23 14:52:04Z up=4653s sent
+[4665299]   9-153 moved        value=1.00 2026-12-23 14:51:54Z up=4643s sent
+[4665300]   9-152 dark         value=0.70 2026-12-23 14:51:15Z up=4605s sent
+[4665300]   9-151 mute         value=0.00 2026-12-23 14:50:48Z up=4578s local
+[4665301]   9-150 mute         value=300.00 2026-12-23 14:50:46Z up=4576s local
+[4665305]   9-149 ack_local    value=1.00 2026-12-23 14:50:41Z up=4571s sent
+[4665306]   9-148 test         value=1.00 2026-12-23 14:50:40Z up=4570s sent
+[4665307]   9-147 test         value=1.00 2026-12-23 14:50:33Z up=4563s sent
+[4665308]   9-146 ack_local    value=1.00 2026-12-23 14:50:27Z up=4557s sent
+[4665309]   9-145 cry_end      value=0.98 2026-12-23 14:43:43Z up=4152s sent
+[4665310]   9-144 cry_start    value=0.68 2026-12-23 14:42:41Z up=4091s sent
+[4665311]   9-143 cry_end      value=0.98 2026-12-23 14:26:36Z up=3126s sent
+[4665312]   9-142 command      value=1.00 2026-12-23 14:26:22Z up=3112s local
+[4665313]   9-141 cry_start    value=0.83 2026-12-23 14:26:21Z up=3111s sent
+[4665315]   9-140 cry_end      value=0.99 2026-12-23 14:26:13Z up=3103s sent
+[4665318]   9-139 command      value=1.00 2026-12-23 14:26:00Z up=3090s local
+[4665319]   9-138 cry_start    value=0.99 2026-12-23 14:25:59Z up=3089s sent
+[4665321]   9-137 cry_end      value=1.00 2026-12-23 14:25:51Z up=3081s sent
+[4665326]   9-136 command      value=1.00 2026-12-23 14:25:37Z up=3067s local
+[4665328]   9-135 cry_start    value=0.90 2026-12-23 14:25:36Z up=3066s sent
+[4665328] flash log: ok, 20 shown (newest first), 0 pending, slot 219 of 8192
