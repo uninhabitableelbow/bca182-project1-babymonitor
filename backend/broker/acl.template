@@ -1,0 +1,14 @@
+# No rule for anonymous users: they get nothing. Everything not listed here is denied.
+user @DEVICE_USER@
+topic write bca182/p1/@DEVICE@/telemetry
+topic write bca182/p1/@DEVICE@/event
+topic write bca182/p1/@DEVICE@/status
+topic write bca182/p1/@DEVICE@/cmd_ack
+topic read bca182/p1/@DEVICE@/cmd
+
+user @BACKEND_USER@
+topic read bca182/p1/@DEVICE@/telemetry
+topic read bca182/p1/@DEVICE@/event
+topic read bca182/p1/@DEVICE@/status
+topic read bca182/p1/@DEVICE@/cmd_ack
+topic write bca182/p1/@DEVICE@/cmd

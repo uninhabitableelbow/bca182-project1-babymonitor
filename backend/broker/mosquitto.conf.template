@@ -1,0 +1,19 @@
+# Project 1 broker. scripts/make_broker_config.py fills in the @...@ values and writes the result
+# outside the repository. Do not put passwords in this file.
+listener @PORT@@BIND@
+allow_anonymous false
+password_file @DIR@/passwd
+acl_file @DIR@/acl
+persistence true
+persistence_location @DIR@/
+autosave_interval 60
+persistent_client_expiration 7d
+max_queued_messages 1000
+max_packet_size 1024
+max_connections 20
+max_keepalive 120
+log_dest stderr
+log_type error
+log_type warning
+log_type notice
+log_timestamp_format %Y-%m-%dT%H:%M:%S
