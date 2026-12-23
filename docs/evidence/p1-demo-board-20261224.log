@@ -1,0 +1,31 @@
+02:55:22 [ 690669] EVT id=10-14 t_ms=690669 type=command value=1.00
+02:55:22 [ 690669] command b39c809c kind 1: ok
+02:55:22 [ 690696] EVT id=10-15 t_ms=690696 type=command value=1.00
+02:55:22 [ 690696] command 2a713e35 kind 1: ok
+02:55:22 [ 690727] EVT id=10-16 t_ms=690727 type=command value=1.00
+02:55:22 [ 690727] command 31286564 kind 1: ok
+02:55:34 [ 702201] CRYEVT id=10-17 t_ms=702201 type=cry_start value=0.97
+02:55:49 [ 716368] EVT id=10-18 t_ms=716368 type=command value=1.00
+02:55:49 [ 716368] command cb881d31 kind 1: ok
+02:55:51 [ 719381] EVT id=10-19 t_ms=719381 type=cry_end value=0.99
+02:56:06 [ 733716] EVT id=10-20 t_ms=733716 type=mute value=300.00
+02:56:06 [ 733716] command c2a99f41 kind 2: ok
+02:56:06 [ 733717] EVT id=10-21 t_ms=733716 type=command value=2.00
+02:56:14 [ 741118] EVT id=10-22 t_ms=741118 type=mute value=0.00
+02:56:14 [ 741118] command 81be84d8 kind 2: ok
+02:56:14 [ 741119] EVT id=10-23 t_ms=741118 type=command value=2.00
+02:56:16 [ 744340] > wifi off
+02:56:16 [ 744340] Wi-Fi off (offline test)
+02:56:16 [ 744345] EVT id=10-24 t_ms=744345 type=net_down value=0.00
+02:56:16 [ 744358] Wi-Fi switched off (offline test)
+02:56:24 [ 752901] CRYEVT id=10-25 t_ms=752901 type=cry_start value=0.80
+02:56:31 [ 759941] > wifi on
+02:56:31 [ 759941] Wi-Fi on
+02:56:31 [ 760059] Wi-Fi: joining the configured network
+02:56:33 [ 761389] Wi-Fi: network found, ch 11, rssi -69, security 0x00400004
+02:56:40 [ 768590] Wi-Fi: joined, DHCP address received
+02:56:40 [ 768800] MQTT: connected as babymon-01, commands subscribed
+02:56:40 [ 768800] EVT id=10-26 t_ms=768800 type=net_up value=0.00
+02:56:41 [ 770061] EVT id=10-27 t_ms=770061 type=cry_end value=0.99
+02:57:00 [ 788347] > wifi on
+02:57:00 [ 788347] Wi-Fi on

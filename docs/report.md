@@ -1,5 +1,5 @@
 # Smart Baby Monitoring System
-BCA182 Embedded Systems Programming, Project 1. **Draft, 23 December 2026.**
+BCA182 Embedded Systems Programming, Project 1. **24 December 2026.**
 
 Name: ____________________  Section: ____________________
 
@@ -38,9 +38,9 @@ If Wi-Fi is lost, the board still gives local alarms. It keeps events in flash a
 | ICM20608 motion | tilt or movement of the **station** | works. It does not measure the baby |
 | Microphone M1 with ES8388 codec | cry detection | works |
 | RW007 Wi-Fi | link to the server | works, 2.4 GHz |
-| 19-LED matrix, red and blue LED | normal, alert and fault states | matrix worked in Lab 4; check of each colour NOT DONE YET |
+| 19-LED matrix, red and blue LED | normal, alert and fault states | works; colours in section 8, purple (fault) NOT DONE YET |
 | Buzzer | local alarm, volume 15 % | worked in Lab 4 |
-| 4 keys | acknowledge, mute, test, status page | NOT DONE YET |
+| 4 keys | acknowledge, mute, test, status page | all 4 work |
 | W25Q64 flash, 8 MB | event log and offline queue | works |
 | RTC | time stamps | works. Time is lost without power, the server sets it again |
 | LCD | optional page only | stays white. It also did in Lab 2 and Lab 4 with different drivers, so a hardware fault is likely but not proven |
@@ -213,6 +213,21 @@ Data: `docs/evidence/p1-alerts-run*` and `p1-phone-freeze.log`.
 
 **A bug that testing found.** After a restart the board stopped for 0.7 s and lost 11 sound blocks. The network task was searching the flash log with a raised priority. After the fix the board was restarted 4 times, once by the watchdog. It lost 0 blocks.
 
+### Full demo with one Wi-Fi failure, 24 December
+The phone showed its live camera picture in a small window above the app, and its screen was recorded. A script on the PC tapped the buttons in the app, played the cry clip on the phone and switched the Wi-Fi of the board off and on.
+
+| Step | Result |
+|---|---|
+| Cry sound, everything online | detected after 3.3 s, light red, alert on the phone |
+| Acknowledge in the app | alarm ended, light green again |
+| Event history | cry and acknowledge time shown |
+| Mute and unmute from the app | both reached the board |
+| Board Wi-Fi off | app shows "Monitor device is offline" |
+| Cry sound without Wi-Fi | board detected it after 3.5 s and the light turned red |
+| Board Wi-Fi on | online again after 9 s; the missed cry came into the app with its original time |
+
+Logs: `docs/evidence/p1-demo-steps-20261224.log` and `p1-demo-board-20261224.log`. The video is handed in with this report.
+
 ### On the PC
 | Test | Result |
 |---|---|
@@ -226,7 +241,7 @@ Data: `docs/evidence/p1-alerts-run*` and `p1-phone-freeze.log`.
 ### Not done yet
 | Test | State |
 |---|---|
-| Red (crying), amber and purple lights seen by a person | NOT DONE YET |
+| Purple light for a sensor fault | NOT DONE YET. Red (crying) and amber (room too warm) can be seen in the camera picture |
 | Check against a reference thermometer | NOT DONE YET; the sensor is near warm parts of the board |
 
 ## 9. Limits and safety

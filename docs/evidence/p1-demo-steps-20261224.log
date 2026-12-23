@@ -1,0 +1,28 @@
+02:55:22 +  0.3s board event command 10-14
+02:55:22 +  0.3s board event command 10-15
+02:55:22 +  0.3s board event command 10-16
+02:55:30 +  8.2s 1 normal state shown
+02:55:30 +  8.3s cry sound starts
+02:55:34 + 11.6s board event cry_start 10-17
+02:55:37 + 14.7s cry sound stops, detected=True
+02:55:40 + 17.7s 2 acknowledge in the app
+02:55:49 + 27.0s board event command 10-18
+02:55:51 + 28.8s board event cry_end 10-19
+02:55:53 + 30.9s 3 history
+02:55:59 + 37.1s 4 controls: mute and unmute the board buzzer from the app
+02:56:06 + 44.3s board event mute 10-20
+02:56:06 + 44.3s board event command 10-21
+02:56:14 + 51.6s board event mute 10-22
+02:56:14 + 51.6s board event command 10-23
+02:56:16 + 53.7s 5 Wi-Fi of the board off
+02:56:16 + 53.8s board event net_down 10-24
+02:56:16 + 53.8s server says offline
+02:56:21 + 58.8s cry sound starts
+02:56:24 + 62.3s board event cry_start 10-25
+02:56:27 + 65.3s cry sound stops, detected=True
+02:56:31 + 69.3s 6 Wi-Fi of the board on
+02:56:40 + 78.3s board event net_up 10-26
+02:56:40 + 78.3s online again
+02:56:41 + 79.5s board event cry_end 10-27
+02:56:46 + 84.3s 7 history with the event from the offline time
+02:57:01 + 98.8s RESULT {"cry online": true, "ack tap": true, "left after ack": [], "mute tap": true, "unmute tap": true, "cry offline": true, "back online": true}
