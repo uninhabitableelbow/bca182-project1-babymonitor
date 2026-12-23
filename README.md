@@ -6,7 +6,7 @@ An RT-Spark board (STM32F407) reads room conditions and listens for crying. It s
 
 | Part | Folder | Status |
 |---|---|---|
-| Board firmware (STM32Cube HAL, FreeRTOS, PlatformIO) | `firmware/` | Runs on the board. Sensors, microphone, Wi-Fi and alerts work. A fix for a short audio stall after a restart is not confirmed on the board yet. |
+| Board firmware (STM32Cube HAL, FreeRTOS, PlatformIO) | `firmware/` | Runs on the board. Sensors, microphone, Wi-Fi and alerts work. An audio stall after a restart was fixed and retested on the board. |
 | Server (Mosquitto, FastAPI, SQLite) | `backend/` | Works with the real board |
 | Android app | `mobile/` | One real test alarm reached a phone. The newest build is tested on the PC only. |
 | Cry detector | `ml/` | **Not trained yet.** It cannot detect crying. |

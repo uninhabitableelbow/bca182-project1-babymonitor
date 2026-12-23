@@ -1,0 +1,292 @@
+# PC time 2026-12-23 10:06:03
+boot: uart ok (clock: HSE)
+boot: bsp ok
+boot: rtc ok
+boot: app_init
+boot: queues ok
+boot: tasks created
+[      0] Baby monitor p1-1.0, reset cause: reset pin / ST-LINK
+[      0] Classroom prototype. Not a medical or safety device.
+[     16] cry classifier: ml/export code with UNTRAINED weights - its results mean nothing, state 23568 B
+[     16] RTC (LSE): 2026-12-23 02:01:24 UTC
+[     81] ES8388 codec: configured (microphone gain 24 dB)
+[    230] AP3216C: ready
+[    270] AHT10/AHT2x: AHT2x
+[    482] ICM20608 at 0x68, WHO_AM_I 0xAF
+[    626] LCD: id 040404 - page on
+[    907] flash: JEDEC EF4017, 8192 KB, log mounted; boot 3, 0 events waiting
+[    907] EVT id=3-1 t_ms=907 type=boot value=2.00
+[   1516] console ready - type 'help'
+[   1926] RW007 firmware version: RW007_2.1.0-a7a0d089-57
+[   1927] Wi-Fi module: RW007 RW007_2.1.0-a7a0d089-57
+[   1927] Wi-Fi: joining the configured network
+[   3255] Wi-Fi: network found, ch 11, rssi -64, security 0x00400004
+[   5706] Wi-Fi: joined, DHCP address received
+[   6000] MQTT: connected as babymon-01, commands subscribed
+[   6000] EVT id=3-2 t_ms=6000 type=net_up value=0.00
+[  12741] EVT id=3-3 t_ms=12741 type=temp_high value=34.13
+[  53636] > stats
+[  53636] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[  53636] audio         32006     1674      0     32005     31998     32014          8
+[  53636] imu           20000     2656      0     19999     19633     20366        371
+[  53636] alarm         20000     2680      0     19999     13521     26477       6483
+[  53636] env         1000000       51      0    999788    989210   1006698       6702
+[  53636] telemetry   5000000        9      0   4998301   4989445   5009680      25000
+[  53637] cry_frame  n=128 of 1568  median 835  p95 4282  max 5020 us
+[  53637] cry_window n=104 of 104  median 16978  p95 17023  max 17383 us
+[  53638] cry_lag    n=104 of 104  median 17359  p95 17404  max 17764 us
+[  53638] audio_wake n=128 of 1675  median 5  p95 6  max 7 us
+[  53638] audio buffer: fewest free blocks 33 of 34 (32 ms each)
+[  53638] audio blocks 1675  LOST 0  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[  56671] > mem
+[  56671] flash 193832 B of 1048576
+[  56671] SRAM .data 572 + .bss 115320 = 115892 B of 131072 (rest: main stack and newlib heap)
+[  56672] CCM  FreeRTOS heap 53248 B: free 6392 B, minimum ever 6392 B
+[  56672] classifier state 23568 B
+[  59719] > reboot
+[  59719] rebooting
+boot: uart ok (clock: HSE)
+boot: bsp ok
+boot: rtc ok
+boot: app_init
+boot: queues ok
+boot: tasks created
+[      0] Baby monitor p1-1.0, reset cause: software
+[      0] Classroom prototype. Not a medical or safety device.
+[     16] cry classifier: ml/export code with UNTRAINED weights - its results mean nothing, state 23568 B
+[     16] RTC (LSE): 2026-12-23 02:02:24 UTC
+[     81] ES8388 codec: configured (microphone gain 24 dB)
+[    230] AP3216C: ready
+[    270] AHT10/AHT2x: AHT2x
+[    482] ICM20608 at 0x68, WHO_AM_I 0xAF
+[    626] LCD: id 040404 - page on
+[    907] flash: JEDEC EF4017, 8192 KB, log mounted; boot 4, 0 events waiting
+[    907] EVT id=4-1 t_ms=907 type=boot value=3.00
+[   1516] console ready - type 'help'
+[   1926] RW007 firmware version: RW007_2.1.0-a7a0d089-57
+[   1927] Wi-Fi module: RW007 RW007_2.1.0-a7a0d089-57
+[   1927] Wi-Fi: joining the configured network
+[   3256] Wi-Fi: network found, ch 11, rssi -65, security 0x00400004
+[   5697] Wi-Fi: joined, DHCP address received
+[   6029] MQTT: connected as babymon-01, commands subscribed
+[   6029] EVT id=4-2 t_ms=6029 type=net_up value=0.00
+[  11241] EVT id=4-3 t_ms=11241 type=moved value=1.00
+[  12741] EVT id=4-4 t_ms=12741 type=temp_high value=34.21
+[  54788] > stats
+[  54788] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[  54788] audio         32006     1710      0     32005     31999     32012          8
+[  54788] imu           20000     2714      0     19999     19631     20367        372
+[  54789] alarm         20000     2738      0     19999     13521     26477       6483
+[  54789] env         1000000       53      0    999796    989208   1006698       6701
+[  54789] telemetry   5000000        9      0   4998240   4988943   5008943      21000
+[  54789] cry_frame  n=128 of 1602  median 835  p95 842  max 4282 us
+[  54790] cry_window n=106 of 106  median 16978  p95 17028  max 18276 us
+[  54790] cry_lag    n=106 of 106  median 17360  p95 17409  max 18657 us
+[  54790] audio_wake n=128 of 1711  median 5  p95 6  max 6 us
+[  54790] audio buffer: fewest free blocks 33 of 34 (32 ms each)
+[  54790] audio blocks 1711  LOST 0  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[  57834] > wifi off
+[  57834] Wi-Fi off (offline test)
+[  57841] EVT id=4-5 t_ms=57841 type=net_down value=0.00
+[  57857] Wi-Fi switched off (offline test)
+[  63841] > test
+[  63841] TESTEVT id=4-6 t_ms=63841 type=test value=1.00
+[  67848] > test
+[  67848] TESTEVT id=4-7 t_ms=67848 type=test value=1.00
+[  71866] > status
+[  71866] Baby monitor p1-1.0  up 71 s  boot 4  last reset: software
+[  71866] state ALERT  alarm=temp_high  muted=0  faults=0x00  injected=0x00
+[  71866] cry none  p=0.483  windows=140
+[  71866] model: ml/export code with UNTRAINED weights - its results mean nothing
+[  71866] mic ok  level -64.3 dBFS  floor -64.4 dBFS  L/R corr -0.96
+[  71867] AHT ok 34.17 C 70.0 %RH | AP3216C ok 8.4 lux prox 0 | IMU ok tilt 0.1 deg moved 0
+[  71867] clock 2026-12-23 02:03:35 UTC (LSE, set)
+[  71867] flash ok  events waiting 2  lost 0
+[  71867] network: switched off  ip 0.0.0.0  rssi -64
+[  71867] mqtt: connects 1  sent 15  errors 0  commands 0  rejected 0
+[  73881] > reboot
+[  73881] rebooting
+boot: uart ok (clock: HSE)
+boot: bsp ok
+boot: rtc ok
+boot: app_init
+boot: queues ok
+boot: tasks created
+[      0] Baby monitor p1-1.0, reset cause: software
+[      0] Classroom prototype. Not a medical or safety device.
+[     16] cry classifier: ml/export code with UNTRAINED weights - its results mean nothing, state 23568 B
+[     16] RTC (LSE): 2026-12-23 02:03:38 UTC
+[     81] ES8388 codec: configured (microphone gain 24 dB)
+[    230] AP3216C: ready
+[    270] AHT10/AHT2x: AHT2x
+[    482] ICM20608 at 0x68, WHO_AM_I 0xAF
+[    626] LCD: id 040404 - page on
+[    907] flash: JEDEC EF4017, 8192 KB, log mounted; boot 5, 2 events waiting
+[    907] EVT id=5-1 t_ms=907 type=boot value=3.00
+[   1516] console ready - type 'help'
+[   1926] RW007 firmware version: RW007_2.1.0-a7a0d089-57
+[   1927] Wi-Fi module: RW007 RW007_2.1.0-a7a0d089-57
+[   1927] Wi-Fi: joining the configured network
+[   3257] Wi-Fi: network found, ch 11, rssi -63, security 0x00400004
+[   5689] Wi-Fi: joined, DHCP address received
+[   5939] MQTT: connected as babymon-01, commands subscribed
+[   5939] EVT id=5-2 t_ms=5939 type=net_up value=0.00
+[  12741] EVT id=5-3 t_ms=12741 type=temp_high value=34.16
+[  54813] > stats
+[  54813] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[  54813] audio         32006     1711      0     32005     31999     32012          8
+[  54813] imu           20000     2715      0     19999     19631     20367        372
+[  54813] alarm         20000     2739      0     19999     13521     26478       6483
+[  54813] env         1000000       53      0    999796    989210   1006696       6701
+[  54813] telemetry   5000000        9      0   4999906   4978974   5037941      40000
+[  54814] cry_frame  n=128 of 1603  median 835  p95 841  max 4283 us
+[  54814] cry_window n=106 of 106  median 16978  p95 17022  max 17977 us
+[  54814] cry_lag    n=106 of 106  median 17359  p95 17403  max 18357 us
+[  54815] audio_wake n=128 of 1712  median 5  p95 6  max 7 us
+[  54815] audio buffer: fewest free blocks 33 of 34 (32 ms each)
+[  54815] audio blocks 1712  LOST 0  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[  57836] > status
+[  57836] Baby monitor p1-1.0  up 57 s  boot 5  last reset: software
+[  57836] state ALERT  alarm=temp_high  muted=0  faults=0x00  injected=0x00
+[  57836] cry none  p=0.483  windows=112
+[  57836] model: ml/export code with UNTRAINED weights - its results mean nothing
+[  57836] mic ok  level -61.7 dBFS  floor -62.8 dBFS  L/R corr -0.94
+[  57836] AHT ok 34.19 C 70.5 %RH | AP3216C ok 8.4 lux prox 0 | IMU ok tilt 0.0 deg moved 0
+[  57836] clock 2026-12-23 02:04:36 UTC (LSE, set)
+[  57836] flash ok  events waiting 0  lost 0
+[  57836] network: online  ip 192.168.1.27  rssi -63
+[  57836] mqtt: connects 1  sent 16  errors 0  commands 0  rejected 0
+[  60865] > fault hang
+[  60865] injected fault: hang - the watchdog should reset the board in about 5 s
+[  60865] EVT id=5-4 t_ms=60865 type=fault_inject value=32.00
+[  64001] EVT id=5-5 t_ms=64001 type=sensor_fault value=6.00
+boot: uart ok (clock: HSE)
+boot: bsp ok
+boot: rtc ok
+boot: app_init
+boot: queues ok
+boot: tasks created
+[      0] Baby monitor p1-1.0, reset cause: WATCHDOG
+[      0] Classroom prototype. Not a medical or safety device.
+[     16] cry classifier: ml/export code with UNTRAINED weights - its results mean nothing, state 23568 B
+[     16] RTC (LSE): 2026-12-23 02:04:42 UTC
+[     81] ES8388 codec: configured (microphone gain 24 dB)
+[    230] AP3216C: ready
+[    270] AHT10/AHT2x: AHT2x
+[    482] ICM20608 at 0x68, WHO_AM_I 0xAF
+[    626] LCD: id 040404 - page on
+[    908] flash: JEDEC EF4017, 8192 KB, log mounted; boot 6, 0 events waiting
+[    908] EVT id=6-1 t_ms=908 type=boot value=4.00
+[   1516] console ready - type 'help'
+[   1929] RW007 firmware version: RW007_2.1.0-a7a0d089-57
+[   1930] Wi-Fi module: RW007 RW007_2.1.0-a7a0d089-57
+[   1930] Wi-Fi: joining the configured network
+[   3258] Wi-Fi: network found, ch 11, rssi -64, security 0x00400004
+[   5708] Wi-Fi: joined, DHCP address received
+[   5898] MQTT: connected as babymon-01, commands subscribed
+[   5898] EVT id=6-2 t_ms=5898 type=net_up value=0.00
+[  12741] EVT id=6-3 t_ms=12741 type=temp_high value=34.22
+[  21581] EVT id=6-4 t_ms=21581 type=moved value=1.00
+[  58172] > stats
+[  58172] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[  58172] audio         32006     1816      0     32005     31998     32014          7
+[  58172] imu           20000     2883      0     19999     19633     20366        371
+[  58172] alarm         20000     2907      0     19999     13521     26478       6483
+[  58172] env         1000000       56      0    999807    989208   1006695       6700
+[  58173] telemetry   5000000       10      0   4999015   4993999   5005999      22000
+[  58173] cry_frame  n=128 of 1701  median 835  p95 841  max 1269 us
+[  58173] cry_window n=113 of 113  median 16978  p95 17023  max 19771 us
+[  58174] cry_lag    n=113 of 113  median 17359  p95 17404  max 20154 us
+[  58174] audio_wake n=128 of 1817  median 5  p95 6  max 7 us
+[  58174] audio buffer: fewest free blocks 33 of 34 (32 ms each)
+[  58174] audio blocks 1817  LOST 0  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[  61214] > status
+[  61214] Baby monitor p1-1.0  up 61 s  boot 6  last reset: WATCHDOG
+[  61214] state ALERT  alarm=temp_high  muted=0  faults=0x00  injected=0x00
+[  61214] cry none  p=0.483  windows=119
+[  61214] model: ml/export code with UNTRAINED weights - its results mean nothing
+[  61214] mic ok  level -61.1 dBFS  floor -63.1 dBFS  L/R corr -0.95
+[  61214] AHT ok 34.16 C 70.2 %RH | AP3216C ok 8.4 lux prox 14 | IMU ok tilt 0.0 deg moved 0
+[  61214] clock 2026-12-23 02:05:44 UTC (LSE, set)
+[  61214] flash ok  events waiting 0  lost 0
+[  61214] network: online  ip 192.168.1.27  rssi -63
+[  61214] mqtt: connects 1  sent 16  errors 0  commands 0  rejected 0
+[  64245] > stats reset
+[  64245] statistics cleared
+[  66292] > log 40
+[  66292]   6-4 moved        value=1.00 2026-12-23 02:05:04Z up=21s sent
+[  66292]   6-3 temp_high    value=34.22 2026-12-23 02:04:55Z up=12s sent
+[  66292]   6-2 net_up       value=0.00 2026-12-23 02:04:48Z up=5s local
+[  66293]   6-1 boot         value=4.00 2026-12-23 02:04:43Z up=0s sent
+[  66293]   5-5 sensor_fault value=6.00 2026-12-23 02:04:42Z up=64s sent
+[  66294]   5-4 fault_inject value=32.00 2026-12-23 02:04:39Z up=60s local
+[  66295]   5-3 temp_high    value=34.16 2026-12-23 02:03:50Z up=12s sent
+[  66296]   5-2 net_up       value=0.00 2026-12-23 02:03:44Z up=5s local
+[  66297]   5-1 boot         value=3.00 2026-12-23 02:03:39Z up=0s sent
+[  66298]   4-7 test         value=1.00 2026-12-23 02:03:31Z up=67s sent
+[  66299]   4-6 test         value=1.00 2026-12-23 02:03:27Z up=63s sent
+[  66300]   4-5 net_down     value=0.00 2026-12-23 02:03:21Z up=57s local
+[  66301]   4-4 temp_high    value=34.21 2026-12-23 02:02:36Z up=12s sent
+[  66306]   4-3 moved        value=1.00 2026-12-23 02:02:35Z up=11s sent
+[  66308]   4-2 net_up       value=0.00 2026-12-23 02:02:30Z up=6s local
+[  66309]   4-1 boot         value=3.00 2026-12-23 02:02:25Z up=0s sent
+[  66311]   3-3 temp_high    value=34.13 2026-12-23 02:01:36Z up=12s sent
+[  66313]   3-2 net_up       value=0.00 2026-12-23 02:01:30Z up=6s local
+[  66314]   3-1 boot         value=2.00 2026-12-23 02:01:25Z up=0s sent
+[  66317]   2-8 command      value=1.00 2026-12-23 01:58:13Z up=545s local
+[  66319]   2-7 command      value=3.00 2026-12-23 01:54:10Z up=303s local
+[  66325]   2-6 test         value=1.00 2026-12-23 01:54:10Z up=303s sent
+[  66327]   2-5 sensor_ok    value=6.00 2026-12-23 01:49:42Z up=35s sent
+[  66330]   2-4 sensor_fault value=6.00 2026-12-23 01:49:29Z up=22s sent
+[  66332]   2-3 net_up       value=0.00 2026-12-23 01:49:27Z up=19s local
+[  66334]   2-2 temp_high    value=33.83 2026-12-23 01:49:20Z up=12s sent
+[  66337]   2-1 boot         value=4.00 2026-12-23 01:49:08Z up=0s sent
+[  66339]   1-31 sensor_fault value=6.00 2026-12-23 01:49:05Z up=283s sent
+[  66346]   1-30 fault_inject value=32.00 2026-12-23 01:49:03Z up=280s local
+[  66350]   1-29 net_up       value=0.00 2026-12-23 01:48:45Z up=262s local
+[  66353]   1-28 test         value=1.00 2026-12-23 01:48:20Z up=237s sent
+[  66356]   1-27 test         value=1.00 2026-12-23 01:48:12Z up=229s sent
+[  66359]   1-26 net_down     value=0.00 2026-12-23 01:48:04Z up=221s local
+[  66365]   1-25 sensor_ok    value=4.00 2026-12-23 01:48:01Z up=218s sent
+[  66369]   1-24 fault_inject value=0.00 2026-12-23 01:47:56Z up=213s local
+[  66372]   1-21 sensor_ok    value=3.00 2026-12-23 01:47:45Z up=202s sent
+[  66375]   1-20 fault_inject value=0.00 2026-12-23 01:47:40Z up=197s local
+[  66379]   1-19 sensor_fault value=3.00 2026-12-23 01:47:34Z up=191s sent
+[  66387]   1-18 fault_inject value=8.00 2026-12-23 01:47:30Z up=187s local
+[  66391]   1-17 sensor_ok    value=0.00 2026-12-23 01:47:28Z up=185s sent
+[  66391] flash log: ok, 40 shown (newest first), 0 pending, slot 56 of 8192
+[  70336] > stats
+[  70336] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[  70336] audio         32006      189      0     32005     32004     32008          7
+[  70337] imu           20000      303      0     19999     19999     20000          5
+[  70337] alarm         20000      303      0     19999     19631     20367        372
+[  70337] env         1000000        5      0   1000000   1000000   1000000          4
+[  70337] telemetry   5000000        0      0         0         0         0          0
+[  70337] cry_frame  n=128 of 178  median 835  p95 4282  max 4287 us
+[  70337] cry_window n=12 of 12  median 16978  p95 17015  max 17022 us
+[  70338] cry_lag    n=12 of 12  median 17359  p95 17396  max 17402 us
+[  70338] audio_wake n=128 of 190  median 5  p95 6  max 7 us
+[  70338] audio buffer: fewest free blocks 33 of 34 (32 ms each)
+[  70338] audio blocks 2197  LOST 0  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[  73378] > mem
+[  73378] flash 193832 B of 1048576
+[  73378] SRAM .data 572 + .bss 115320 = 115892 B of 131072 (rest: main stack and newlib heap)
+[  73378] CCM  FreeRTOS heap 53248 B: free 6392 B, minimum ever 6392 B
+[  73378] classifier state 23568 B
+[  76433] > tasks
+[  76434] task         prio state    stack_free    cpu%
+[  76434] console        22 run          2424 B   0.11
+[  76434] IDLE            0 ready         428 B  73.32
+[  76434] alarm          38 blocked      2252 B   0.29
+[  76434] imu            45 blocked      1744 B  17.22
+[  76435] tcpip          40 blocked      1528 B   0.03
+[  76435] logger         20 blocked      1968 B   0.81
+[  76435] audio          47 blocked      1136 B   1.17
+[  76435] env            26 blocked      1688 B   1.62
+[  76435] cry            30 blocked      2280 B   5.17
+[  76435] net            18 blocked      2612 B   0.16
+[  76435] wifi_xfer      40 susp         1784 B   0.09
+[  76435] wifi_handle    32 blocked      1748 B   0.01
+[  76435] Tmr Svc         2 blocked       888 B   0.00
+[  76435] (cpu% since the previous 'tasks'; the first time: since the start)
+
