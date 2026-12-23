@@ -223,7 +223,6 @@ Message check against the backend (PC-only, done once by hand): the C code signe
 
 ### Not tested
 
-- The build with the final cry model on the board.
 - Anything in section 11 that the logs do not show, for example keys, cry sounds, replay, a broker stop and a long run.
 
 ## 11. Board test list for the coordinator (in this order)

@@ -1,0 +1,1752 @@
+[ 439945] > mute 1200
+[ 439945] muted for 1200 s
+[ 439945] EVT id=9-7 t_ms=439945 type=mute value=1200.00
+[ 440987] > stats reset
+[ 440987] statistics cleared
+[ 442051] > crywin on
+[ 442560] CRYWIN n=864 p=0.021 state=none level=-67.2
+[ 443075] CRYWIN n=865 p=0.020 state=none level=-67.7
+[ 443587] CRYWIN n=866 p=0.020 state=none level=-67.5
+[ 444099] CRYWIN n=867 p=0.019 state=none level=-66.9
+[ 444612] CRYWIN n=868 p=0.020 state=none level=-67.2
+[ 445125] CRYWIN n=869 p=0.019 state=none level=-66.7
+[ 445636] CRYWIN n=870 p=0.023 state=none level=-66.9
+[ 446148] CRYWIN n=871 p=0.024 state=none level=-67.3
+[ 446659] CRYWIN n=872 p=0.029 state=none level=-67.1
+[ 447172] CRYWIN n=873 p=0.023 state=none level=-67.0
+[ 447681] CRYWIN n=874 p=0.021 state=none level=-66.9
+[ 448196] CRYWIN n=875 p=0.019 state=none level=-67.5
+[ 448708] CRYWIN n=876 p=0.021 state=none level=-66.7
+[ 449219] CRYWIN n=877 p=0.021 state=none level=-66.7
+[ 449733] CRYWIN n=878 p=0.018 state=none level=-67.4
+[ 450241] CRYWIN n=879 p=0.019 state=none level=-66.7
+[ 450757] CRYWIN n=880 p=0.018 state=none level=-66.7
+[ 451269] CRYWIN n=881 p=0.018 state=none level=-66.5
+[ 451779] CRYWIN n=882 p=0.017 state=none level=-66.2
+[ 452293] CRYWIN n=883 p=0.017 state=none level=-66.3
+[ 452805] CRYWIN n=884 p=0.018 state=none level=-66.0
+[ 453317] CRYWIN n=885 p=0.017 state=none level=-65.4
+[ 453829] CRYWIN n=886 p=0.017 state=none level=-65.8
+[ 454339] CRYWIN n=887 p=0.015 state=none level=-65.2
+[ 454854] CRYWIN n=888 p=0.019 state=none level=-65.6
+[ 455366] CRYWIN n=889 p=0.020 state=none level=-65.7
+[ 455878] CRYWIN n=890 p=0.018 state=none level=-66.3
+[ 456390] CRYWIN n=891 p=0.129 state=none level=-34.3
+[ 456899] CRYWIN n=892 p=0.179 state=none level=-34.8
+[ 457414] CRYWIN n=893 p=0.453 state=none level=-34.5
+[ 457926] CRYWIN n=894 p=0.532 state=none level=-32.1
+[ 458438] CRYWIN n=895 p=0.458 state=none level=-35.6
+[ 458950] CRYWIN n=896 p=0.106 state=none level=-66.9
+[ 459459] CRYWIN n=897 p=0.045 state=none level=-33.4
+[ 459975] CRYWIN n=898 p=0.107 state=none level=-33.6
+[ 460489] CRYWIN n=899 p=0.081 state=none level=-37.0
+[ 460999] CRYWIN n=900 p=0.094 state=none level=-64.5
+[ 461511] CRYWIN n=901 p=0.224 state=none level=-62.9
+[ 462019] CRYWIN n=902 p=0.028 state=none level=-61.2
+[ 462535] CRYWIN n=903 p=0.766 state=possible level=-33.3
+[ 463047] CRYWIN n=904 p=0.755 state=possible level=-35.6
+[ 463559] CRYWIN n=905 p=0.453 state=none level=-34.0
+[ 464071] CRYWIN n=906 p=0.545 state=none level=-31.8
+[ 464580] CRYWIN n=907 p=0.213 state=none level=-45.7
+[ 465095] CRYWIN n=908 p=0.170 state=none level=-60.8
+[ 465608] CRYWIN n=909 p=0.063 state=none level=-62.6
+[ 466119] CRYWIN n=910 p=0.015 state=none level=-64.4
+[ 466632] CRYWIN n=911 p=0.014 state=none level=-65.0
+[ 467145] CRYWIN n=912 p=0.012 state=none level=-65.0
+[ 467657] CRYWIN n=913 p=0.014 state=none level=-66.5
+[ 468168] CRYWIN n=914 p=0.016 state=none level=-66.6
+[ 468679] CRYWIN n=915 p=0.016 state=none level=-66.5
+[ 469192] CRYWIN n=916 p=0.016 state=none level=-66.1
+[ 469701] CRYWIN n=917 p=0.016 state=none level=-65.0
+[ 470216] CRYWIN n=918 p=0.016 state=none level=-65.3
+[ 470729] CRYWIN n=919 p=0.022 state=none level=-46.9
+[ 471239] CRYWIN n=920 p=0.011 state=none level=-35.8
+[ 471753] CRYWIN n=921 p=0.023 state=none level=-34.9
+[ 472261] CRYWIN n=922 p=0.023 state=none level=-39.1
+[ 472777] CRYWIN n=923 p=0.018 state=none level=-39.1
+[ 473289] CRYWIN n=924 p=0.018 state=none level=-37.0
+[ 473799] CRYWIN n=925 p=0.015 state=none level=-38.1
+[ 474313] CRYWIN n=926 p=0.014 state=none level=-35.6
+[ 474825] CRYWIN n=927 p=0.010 state=none level=-34.5
+[ 475339] CRYWIN n=928 p=0.015 state=none level=-39.7
+[ 475849] CRYWIN n=929 p=0.008 state=none level=-41.7
+[ 476359] CRYWIN n=930 p=0.031 state=none level=-36.1
+[ 476874] CRYWIN n=931 p=0.032 state=none level=-35.0
+[ 477386] CRYWIN n=932 p=0.026 state=none level=-37.2
+[ 477898] CRYWIN n=933 p=0.025 state=none level=-37.9
+[ 478410] CRYWIN n=934 p=0.027 state=none level=-38.7
+[ 478919] CRYWIN n=935 p=0.035 state=none level=-51.3
+[ 479434] CRYWIN n=936 p=0.035 state=none level=-61.9
+[ 479946] CRYWIN n=937 p=0.035 state=none level=-61.2
+[ 480458] CRYWIN n=938 p=0.022 state=none level=-64.5
+[ 480970] CRYWIN n=939 p=0.020 state=none level=-62.0
+[ 481479] CRYWIN n=940 p=0.016 state=none level=-62.4
+[ 481995] CRYWIN n=941 p=0.024 state=none level=-61.8
+[ 482507] CRYWIN n=942 p=0.017 state=none level=-57.8
+[ 483019] CRYWIN n=943 p=0.017 state=none level=-55.1
+[ 483531] CRYWIN n=944 p=0.024 state=none level=-58.6
+[ 484040] CRYWIN n=945 p=0.021 state=none level=-59.5
+[ 484555] CRYWIN n=946 p=0.015 state=none level=-61.7
+[ 485067] CRYWIN n=947 p=0.019 state=none level=-61.3
+[ 485579] CRYWIN n=948 p=0.078 state=none level=-37.0
+[ 486091] CRYWIN n=949 p=0.269 state=none level=-35.5
+[ 486600] CRYWIN n=950 p=0.445 state=none level=-44.3
+[ 487116] CRYWIN n=951 p=0.420 state=none level=-35.9
+[ 487628] CRYWIN n=952 p=0.512 state=none level=-35.4
+[ 488139] CRYWIN n=953 p=0.546 state=none level=-39.9
+[ 488652] CRYWIN n=954 p=0.649 state=possible level=-45.3
+[ 489160] CRYWIN n=955 p=0.791 state=possible level=-36.4
+[ 489676] CRYWIN n=956 p=0.983 state=possible level=-36.0
+[ 490188] CRYWIN n=957 p=0.988 state=crying level=-38.0
+[ 490201] CRYEVT id=9-8 t_ms=490201 type=cry_start value=0.99
+[ 490700] CRYWIN n=958 p=0.967 state=crying level=-34.2
+[ 491212] CRYWIN n=959 p=0.851 state=crying level=-35.1
+[ 491721] CRYWIN n=960 p=0.768 state=crying level=-38.0
+[ 492237] CRYWIN n=961 p=0.698 state=crying level=-37.4
+[ 492749] CRYWIN n=962 p=0.655 state=crying level=-47.3
+[ 493259] CRYWIN n=963 p=0.735 state=crying level=-38.8
+[ 493773] CRYWIN n=964 p=0.883 state=crying level=-58.5
+[ 494285] CRYWIN n=965 p=0.149 state=crying level=-59.0
+[ 494797] CRYWIN n=966 p=0.381 state=crying level=-59.0
+[ 495309] CRYWIN n=967 p=0.029 state=crying level=-62.5
+[ 495819] CRYWIN n=968 p=0.018 state=none level=-63.7
+[ 496333] CRYWIN n=969 p=0.015 state=none level=-63.9
+[ 496845] CRYWIN n=970 p=0.014 state=none level=-64.7
+[ 497357] CRYWIN n=971 p=0.016 state=none level=-64.1
+[ 497870] CRYWIN n=972 p=0.012 state=none level=-63.7
+[ 498379] CRYWIN n=973 p=0.015 state=none level=-62.7
+[ 498894] CRYWIN n=974 p=0.019 state=none level=-58.6
+[ 499406] CRYWIN n=975 p=0.023 state=none level=-58.2
+[ 499918] CRYWIN n=976 p=0.023 state=none level=-57.9
+[ 500430] CRYWIN n=977 p=0.073 state=none level=-48.5
+[ 500939] CRYWIN n=978 p=0.402 state=none level=-38.0
+[ 501454] CRYWIN n=979 p=0.334 state=none level=-43.6
+[ 501966] CRYWIN n=980 p=0.848 state=possible level=-36.9
+[ 502478] CRYWIN n=981 p=0.839 state=possible level=-37.0
+[ 502991] CRYWIN n=982 p=0.793 state=possible level=-36.2
+[ 503499] CRYWIN n=983 p=0.978 state=crying level=-38.3
+[ 504015] CRYWIN n=984 p=0.958 state=crying level=-42.6
+[ 504527] CRYWIN n=985 p=0.925 state=crying level=-41.9
+[ 505039] CRYWIN n=986 p=0.914 state=crying level=-47.3
+[ 505551] CRYWIN n=987 p=0.412 state=crying level=-53.8
+[ 506060] CRYWIN n=988 p=0.650 state=crying level=-56.2
+[ 506575] CRYWIN n=989 p=0.668 state=crying level=-43.4
+[ 507087] CRYWIN n=990 p=0.185 state=crying level=-62.5
+[ 507599] CRYWIN n=991 p=0.012 state=crying level=-66.0
+[ 508111] CRYWIN n=992 p=0.062 state=crying level=-64.0
+[ 508620] CRYWIN n=993 p=0.177 state=none level=-63.9
+[ 509136] CRYWIN n=994 p=0.173 state=none level=-64.4
+[ 509648] CRYWIN n=995 p=0.083 state=none level=-65.3
+[ 510159] CRYWIN n=996 p=0.036 state=none level=-64.9
+[ 510672] CRYWIN n=997 p=0.030 state=none level=-64.7
+[ 511181] CRYWIN n=998 p=0.037 state=none level=-64.9
+[ 511696] CRYWIN n=999 p=0.023 state=none level=-64.3
+[ 512208] CRYWIN n=1000 p=0.031 state=none level=-64.8
+[ 512719] CRYWIN n=1001 p=0.029 state=none level=-65.1
+[ 513232] CRYWIN n=1002 p=0.040 state=none level=-37.0
+[ 513741] CRYWIN n=1003 p=0.138 state=none level=-34.0
+[ 514257] CRYWIN n=1004 p=0.381 state=none level=-36.1
+[ 514769] CRYWIN n=1005 p=0.114 state=none level=-43.8
+[ 515279] CRYWIN n=1006 p=0.037 state=none level=-32.5
+[ 515793] CRYWIN n=1007 p=0.020 state=none level=-35.4
+[ 516305] CRYWIN n=1008 p=0.051 state=none level=-42.4
+[ 516817] CRYWIN n=1009 p=0.138 state=none level=-38.4
+[ 517329] CRYWIN n=1010 p=0.297 state=none level=-33.9
+[ 517839] CRYWIN n=1011 p=0.504 state=none level=-35.0
+[ 518353] CRYWIN n=1012 p=0.438 state=none level=-33.1
+[ 518621] EVT id=9-9 t_ms=518621 type=cry_end value=0.99
+[ 518865] CRYWIN n=1013 p=0.105 state=none level=-37.4
+[ 519378] CRYWIN n=1014 p=0.463 state=none level=-42.7
+[ 519890] CRYWIN n=1015 p=0.684 state=possible level=-35.8
+[ 520399] CRYWIN n=1016 p=0.898 state=possible level=-34.1
+[ 520914] CRYWIN n=1017 p=0.954 state=possible level=-31.6
+[ 521426] CRYWIN n=1018 p=0.939 state=crying level=-37.1
+[ 521441] CRYEVT id=9-10 t_ms=521441 type=cry_start value=0.94
+[ 521938] CRYWIN n=1019 p=0.924 state=crying level=-59.8
+[ 522450] CRYWIN n=1020 p=0.788 state=crying level=-65.2
+[ 522959] CRYWIN n=1021 p=0.026 state=crying level=-64.6
+[ 523474] CRYWIN n=1022 p=0.016 state=crying level=-64.1
+[ 523986] CRYWIN n=1023 p=0.018 state=crying level=-63.8
+[ 524498] CRYWIN n=1024 p=0.026 state=none level=-63.1
+[ 525011] CRYWIN n=1025 p=0.028 state=none level=-64.2
+[ 525519] CRYWIN n=1026 p=0.027 state=none level=-63.6
+[ 526035] CRYWIN n=1027 p=0.022 state=none level=-62.2
+[ 526548] CRYWIN n=1028 p=0.021 state=none level=-62.0
+[ 527059] CRYWIN n=1029 p=0.022 state=none level=-62.9
+[ 527571] CRYWIN n=1030 p=0.025 state=none level=-62.3
+[ 528080] CRYWIN n=1031 p=0.627 state=possible level=-33.8
+[ 528595] CRYWIN n=1032 p=0.639 state=possible level=-43.7
+[ 529107] CRYWIN n=1033 p=0.885 state=possible level=-38.9
+[ 529619] CRYWIN n=1034 p=0.693 state=crying level=-51.0
+[ 530132] CRYWIN n=1035 p=0.058 state=crying level=-46.1
+[ 530640] CRYWIN n=1036 p=0.799 state=crying level=-32.1
+[ 531156] CRYWIN n=1037 p=0.705 state=crying level=-31.9
+[ 531668] CRYWIN n=1038 p=0.917 state=crying level=-34.7
+[ 532179] CRYWIN n=1039 p=0.968 state=crying level=-30.8
+[ 532692] CRYWIN n=1040 p=0.926 state=crying level=-30.9
+[ 533201] CRYWIN n=1041 p=0.951 state=crying level=-42.0
+[ 533716] CRYWIN n=1042 p=0.842 state=crying level=-32.6
+[ 534228] CRYWIN n=1043 p=0.826 state=crying level=-33.5
+[ 534739] CRYWIN n=1044 p=0.960 state=crying level=-52.5
+[ 535253] CRYWIN n=1045 p=0.861 state=crying level=-64.1
+[ 535761] CRYWIN n=1046 p=0.883 state=crying level=-64.7
+[ 536277] CRYWIN n=1047 p=0.020 state=crying level=-63.6
+[ 536789] CRYWIN n=1048 p=0.017 state=crying level=-60.7
+[ 537299] CRYWIN n=1049 p=0.025 state=crying level=-63.6
+[ 537813] CRYWIN n=1050 p=0.026 state=none level=-63.4
+[ 538325] CRYWIN n=1051 p=0.027 state=none level=-62.8
+[ 538837] CRYWIN n=1052 p=0.024 state=none level=-63.8
+[ 539349] CRYWIN n=1053 p=0.035 state=none level=-63.7
+[ 539859] CRYWIN n=1054 p=0.033 state=none level=-61.7
+[ 540373] CRYWIN n=1055 p=0.035 state=none level=-62.9
+[ 540886] CRYWIN n=1056 p=0.035 state=none level=-61.4
+[ 541398] CRYWIN n=1057 p=0.034 state=none level=-60.8
+[ 541910] CRYWIN n=1058 p=0.039 state=none level=-45.0
+[ 542419] CRYWIN n=1059 p=0.034 state=none level=-40.0
+[ 542934] CRYWIN n=1060 p=0.028 state=none level=-43.7
+[ 543446] CRYWIN n=1061 p=0.021 state=none level=-41.1
+[ 543958] CRYWIN n=1062 p=0.043 state=none level=-38.9
+[ 544470] CRYWIN n=1063 p=0.046 state=none level=-44.1
+[ 544979] CRYWIN n=1064 p=0.070 state=none level=-40.9
+[ 545494] CRYWIN n=1065 p=0.033 state=none level=-43.9
+[ 546007] CRYWIN n=1066 p=0.042 state=none level=-42.1
+[ 546519] CRYWIN n=1067 p=0.035 state=none level=-57.6
+[ 547031] CRYWIN n=1068 p=0.029 state=none level=-63.9
+[ 547539] CRYWIN n=1069 p=0.023 state=none level=-63.5
+[ 547821] EVT id=9-11 t_ms=547821 type=cry_end value=0.97
+[ 548055] CRYWIN n=1070 p=0.033 state=none level=-65.4
+[ 548567] CRYWIN n=1071 p=0.055 state=none level=-60.9
+[ 549079] CRYWIN n=1072 p=0.060 state=none level=-61.8
+[ 549591] CRYWIN n=1073 p=0.104 state=none level=-61.0
+[ 550100] CRYWIN n=1074 p=0.072 state=none level=-66.9
+[ 550615] CRYWIN n=1075 p=0.045 state=none level=-62.2
+[ 551127] CRYWIN n=1076 p=0.045 state=none level=-64.9
+[ 551639] CRYWIN n=1077 p=0.062 state=none level=-64.0
+[ 552152] CRYWIN n=1078 p=0.032 state=none level=-66.9
+[ 552660] CRYWIN n=1079 p=0.030 state=none level=-39.0
+[ 553176] CRYWIN n=1080 p=0.228 state=none level=-31.0
+[ 553688] CRYWIN n=1081 p=0.167 state=none level=-58.8
+[ 554199] CRYWIN n=1082 p=0.146 state=none level=-38.3
+[ 554712] CRYWIN n=1083 p=0.728 state=possible level=-31.0
+[ 555221] CRYWIN n=1084 p=0.252 state=none level=-40.8
+[ 555736] CRYWIN n=1085 p=0.399 state=none level=-39.6
+[ 556248] CRYWIN n=1086 p=0.523 state=none level=-43.4
+[ 556759] CRYWIN n=1087 p=0.285 state=none level=-39.3
+[ 557273] CRYWIN n=1088 p=0.430 state=none level=-41.6
+[ 557781] CRYWIN n=1089 p=0.440 state=none level=-34.3
+[ 558297] CRYWIN n=1090 p=0.418 state=none level=-41.6
+[ 558809] CRYWIN n=1091 p=0.421 state=none level=-41.1
+[ 559319] CRYWIN n=1092 p=0.451 state=none level=-54.0
+[ 559833] CRYWIN n=1093 p=0.194 state=none level=-52.9
+[ 560345] CRYWIN n=1094 p=0.100 state=none level=-43.7
+[ 560857] CRYWIN n=1095 p=0.056 state=none level=-39.9
+[ 561369] CRYWIN n=1096 p=0.022 state=none level=-66.3
+[ 561879] CRYWIN n=1097 p=0.019 state=none level=-64.2
+[ 562394] CRYWIN n=1098 p=0.023 state=none level=-66.2
+[ 562906] CRYWIN n=1099 p=0.033 state=none level=-66.7
+[ 563418] CRYWIN n=1100 p=0.026 state=none level=-66.9
+[ 563930] CRYWIN n=1101 p=0.026 state=none level=-67.7
+[ 564439] CRYWIN n=1102 p=0.021 state=none level=-67.1
+[ 564954] CRYWIN n=1103 p=0.019 state=none level=-66.8
+[ 565466] CRYWIN n=1104 p=0.020 state=none level=-67.0
+[ 565978] CRYWIN n=1105 p=0.026 state=none level=-64.0
+[ 566490] CRYWIN n=1106 p=0.036 state=none level=-63.4
+[ 566999] CRYWIN n=1107 p=0.036 state=none level=-67.0
+[ 567515] CRYWIN n=1108 p=0.047 state=none level=-32.6
+[ 568027] CRYWIN n=1109 p=0.037 state=none level=-31.1
+[ 568539] CRYWIN n=1110 p=0.109 state=none level=-31.1
+[ 569051] CRYWIN n=1111 p=0.305 state=none level=-31.6
+[ 569559] CRYWIN n=1112 p=0.676 state=possible level=-33.5
+[ 570075] CRYWIN n=1113 p=0.656 state=possible level=-34.5
+[ 570587] CRYWIN n=1114 p=0.731 state=possible level=-34.1
+[ 571099] CRYWIN n=1115 p=0.230 state=none level=-32.8
+[ 571611] CRYWIN n=1116 p=0.125 state=none level=-35.1
+[ 572120] CRYWIN n=1117 p=0.168 state=none level=-34.3
+[ 572635] CRYWIN n=1118 p=0.462 state=none level=-33.7
+[ 573148] CRYWIN n=1119 p=0.256 state=none level=-34.3
+[ 573659] CRYWIN n=1120 p=0.391 state=none level=-33.5
+[ 574172] CRYWIN n=1121 p=0.649 state=possible level=-33.5
+[ 574680] CRYWIN n=1122 p=0.735 state=possible level=-34.7
+[ 575196] CRYWIN n=1123 p=0.737 state=possible level=-36.9
+[ 575708] CRYWIN n=1124 p=0.813 state=crying level=-59.0
+[ 575721] CRYEVT id=9-12 t_ms=575721 type=cry_start value=0.81
+[ 576219] CRYWIN n=1125 p=0.346 state=crying level=-61.1
+[ 576732] CRYWIN n=1126 p=0.486 state=crying level=-63.4
+[ 577241] CRYWIN n=1127 p=0.044 state=crying level=-63.2
+[ 577758] CRYWIN n=1128 p=0.023 state=none level=-64.1
+[ 578269] CRYWIN n=1129 p=0.017 state=none level=-64.5
+[ 578779] CRYWIN n=1130 p=0.019 state=none level=-65.0
+[ 579293] CRYWIN n=1131 p=0.018 state=none level=-66.3
+[ 579801] CRYWIN n=1132 p=0.018 state=none level=-65.8
+[ 580317] CRYWIN n=1133 p=0.024 state=none level=-66.7
+[ 580829] CRYWIN n=1134 p=0.020 state=none level=-66.8
+[ 581339] CRYWIN n=1135 p=0.024 state=none level=-66.9
+[ 581853] CRYWIN n=1136 p=0.040 state=none level=-37.8
+[ 582365] CRYWIN n=1137 p=0.042 state=none level=-34.0
+[ 582877] CRYWIN n=1138 p=0.212 state=none level=-33.5
+[ 583389] CRYWIN n=1139 p=0.653 state=possible level=-37.5
+[ 583899] CRYWIN n=1140 p=0.702 state=possible level=-32.8
+[ 584414] CRYWIN n=1141 p=0.765 state=possible level=-35.9
+[ 584926] CRYWIN n=1142 p=0.863 state=crying level=-34.4
+[ 585438] CRYWIN n=1143 p=0.912 state=crying level=-33.5
+[ 585950] CRYWIN n=1144 p=0.436 state=crying level=-34.2
+[ 586459] CRYWIN n=1145 p=0.664 state=crying level=-34.8
+[ 586974] CRYWIN n=1146 p=0.823 state=crying level=-33.8
+[ 587486] CRYWIN n=1147 p=0.746 state=crying level=-35.2
+[ 587998] CRYWIN n=1148 p=0.553 state=crying level=-37.5
+[ 588510] CRYWIN n=1149 p=0.138 state=crying level=-33.7
+[ 589019] CRYWIN n=1150 p=0.660 state=crying level=-32.8
+[ 589535] CRYWIN n=1151 p=0.701 state=crying level=-36.2
+[ 590047] CRYWIN n=1152 p=0.722 state=crying level=-44.5
+[ 590559] CRYWIN n=1153 p=0.479 state=crying level=-64.3
+[ 591071] CRYWIN n=1154 p=0.521 state=crying level=-64.9
+[ 591579] CRYWIN n=1155 p=0.031 state=crying level=-65.0
+[ 592095] CRYWIN n=1156 p=0.025 state=none level=-64.5
+[ 592607] CRYWIN n=1157 p=0.023 state=none level=-65.3
+[ 593119] CRYWIN n=1158 p=0.022 state=none level=-65.2
+[ 593631] CRYWIN n=1159 p=0.021 state=none level=-65.4
+[ 594140] CRYWIN n=1160 p=0.022 state=none level=-61.7
+[ 594656] CRYWIN n=1161 p=0.023 state=none level=-63.7
+[ 595168] CRYWIN n=1162 p=0.019 state=none level=-64.2
+[ 595679] CRYWIN n=1163 p=0.020 state=none level=-63.6
+[ 596192] CRYWIN n=1164 p=0.040 state=none level=-45.3
+[ 596700] CRYWIN n=1165 p=0.312 state=none level=-34.0
+[ 597216] CRYWIN n=1166 p=0.366 state=none level=-32.4
+[ 597728] CRYWIN n=1167 p=0.621 state=possible level=-35.5
+[ 598239] CRYWIN n=1168 p=0.397 state=none level=-39.9
+[ 598752] CRYWIN n=1169 p=0.145 state=none level=-43.8
+[ 599261] CRYWIN n=1170 p=0.063 state=none level=-47.4
+[ 599777] CRYWIN n=1171 p=0.089 state=none level=-49.3
+[ 600289] CRYWIN n=1172 p=0.089 state=none level=-54.0
+[ 600799] CRYWIN n=1173 p=0.088 state=none level=-56.9
+[ 601313] CRYWIN n=1174 p=0.081 state=none level=-62.2
+[ 601821] CRYWIN n=1175 p=0.092 state=none level=-63.9
+[ 602101] EVT id=9-13 t_ms=602101 type=cry_end value=0.91
+[ 602337] CRYWIN n=1176 p=0.022 state=none level=-66.2
+[ 602849] CRYWIN n=1177 p=0.018 state=none level=-66.7
+[ 603359] CRYWIN n=1178 p=0.021 state=none level=-66.9
+[ 603873] CRYWIN n=1179 p=0.020 state=none level=-66.7
+[ 604385] CRYWIN n=1180 p=0.018 state=none level=-66.8
+[ 604897] CRYWIN n=1181 p=0.018 state=none level=-67.2
+[ 605410] CRYWIN n=1182 p=0.018 state=none level=-66.5
+[ 605919] CRYWIN n=1183 p=0.020 state=none level=-66.9
+[ 606434] CRYWIN n=1184 p=0.021 state=none level=-67.1
+[ 606946] CRYWIN n=1185 p=0.019 state=none level=-67.3
+[ 607458] CRYWIN n=1186 p=0.009 state=none level=-39.5
+[ 607970] CRYWIN n=1187 p=0.013 state=none level=-38.6
+[ 608479] CRYWIN n=1188 p=0.062 state=none level=-38.9
+[ 608994] CRYWIN n=1189 p=0.038 state=none level=-37.6
+[ 609506] CRYWIN n=1190 p=0.027 state=none level=-37.5
+[ 610018] CRYWIN n=1191 p=0.054 state=none level=-36.4
+[ 610531] CRYWIN n=1192 p=0.017 state=none level=-37.0
+[ 611040] CRYWIN n=1193 p=0.015 state=none level=-38.9
+[ 611555] CRYWIN n=1194 p=0.050 state=none level=-38.1
+[ 612067] CRYWIN n=1195 p=0.016 state=none level=-39.0
+[ 612579] CRYWIN n=1196 p=0.021 state=none level=-37.4
+[ 613091] CRYWIN n=1197 p=0.021 state=none level=-37.4
+[ 613600] CRYWIN n=1198 p=0.017 state=none level=-44.4
+[ 614115] CRYWIN n=1199 p=0.027 state=none level=-38.0
+[ 614627] CRYWIN n=1200 p=0.040 state=none level=-39.5
+[ 615139] CRYWIN n=1201 p=0.017 state=none level=-46.8
+[ 615651] CRYWIN n=1202 p=0.015 state=none level=-61.0
+[ 616160] CRYWIN n=1203 p=0.082 state=none level=-61.7
+[ 616676] CRYWIN n=1204 p=0.025 state=none level=-62.4
+[ 617188] CRYWIN n=1205 p=0.018 state=none level=-62.8
+[ 617699] CRYWIN n=1206 p=0.019 state=none level=-64.1
+[ 618212] CRYWIN n=1207 p=0.016 state=none level=-64.9
+[ 618721] CRYWIN n=1208 p=0.015 state=none level=-65.6
+[ 619236] CRYWIN n=1209 p=0.017 state=none level=-65.9
+[ 619748] CRYWIN n=1210 p=0.014 state=none level=-66.5
+[ 620259] CRYWIN n=1211 p=0.016 state=none level=-66.6
+[ 620772] CRYWIN n=1212 p=0.016 state=none level=-66.8
+[ 621281] CRYWIN n=1213 p=0.017 state=none level=-67.0
+[ 621797] CRYWIN n=1214 p=0.030 state=none level=-38.7
+[ 622309] CRYWIN n=1215 p=0.288 state=none level=-35.6
+[ 622819] CRYWIN n=1216 p=0.719 state=possible level=-31.5
+[ 623333] CRYWIN n=1217 p=0.959 state=possible level=-34.5
+[ 623845] CRYWIN n=1218 p=0.938 state=possible level=-31.3
+[ 624357] CRYWIN n=1219 p=0.879 state=crying level=-31.4
+[ 624361] CRYEVT id=9-14 t_ms=624361 type=cry_start value=0.88
+[ 624869] CRYWIN n=1220 p=0.912 state=crying level=-33.4
+[ 625379] CRYWIN n=1221 p=0.817 state=crying level=-34.2
+[ 625893] CRYWIN n=1222 p=0.974 state=crying level=-31.5
+[ 626405] CRYWIN n=1223 p=0.973 state=crying level=-32.4
+[ 626918] CRYWIN n=1224 p=0.978 state=crying level=-36.6
+[ 627430] CRYWIN n=1225 p=0.966 state=crying level=-31.5
+[ 627939] CRYWIN n=1226 p=0.967 state=crying level=-40.2
+[ 628454] CRYWIN n=1227 p=0.846 state=crying level=-37.1
+[ 628966] CRYWIN n=1228 p=0.469 state=crying level=-63.2
+[ 629478] CRYWIN n=1229 p=0.135 state=crying level=-62.8
+[ 629990] CRYWIN n=1230 p=0.020 state=crying level=-61.8
+[ 630499] CRYWIN n=1231 p=0.014 state=none level=-62.2
+[ 631014] CRYWIN n=1232 p=0.013 state=none level=-62.6
+[ 631526] CRYWIN n=1233 p=0.012 state=none level=-62.8
+[ 632039] CRYWIN n=1234 p=0.013 state=none level=-64.3
+[ 632551] CRYWIN n=1235 p=0.012 state=none level=-64.0
+[ 633059] CRYWIN n=1236 p=0.015 state=none level=-66.0
+[ 633575] CRYWIN n=1237 p=0.013 state=none level=-66.2
+[ 634087] CRYWIN n=1238 p=0.016 state=none level=-65.9
+[ 634599] CRYWIN n=1239 p=0.016 state=none level=-66.5
+[ 635111] CRYWIN n=1240 p=0.026 state=none level=-45.2
+[ 635620] CRYWIN n=1241 p=0.015 state=none level=-45.5
+[ 636135] CRYWIN n=1242 p=0.065 state=none level=-37.7
+[ 636647] CRYWIN n=1243 p=0.030 state=none level=-37.9
+[ 637159] CRYWIN n=1244 p=0.624 state=possible level=-31.7
+[ 637672] CRYWIN n=1245 p=0.939 state=possible level=-31.3
+[ 638180] CRYWIN n=1246 p=0.940 state=possible level=-34.0
+[ 638696] CRYWIN n=1247 p=0.922 state=crying level=-35.6
+[ 639208] CRYWIN n=1248 p=0.854 state=crying level=-48.3
+[ 639719] CRYWIN n=1249 p=0.944 state=crying level=-35.2
+[ 640232] CRYWIN n=1250 p=0.964 state=crying level=-41.7
+[ 640741] CRYWIN n=1251 p=0.982 state=crying level=-33.0
+[ 641256] CRYWIN n=1252 p=0.994 state=crying level=-36.8
+[ 641768] CRYWIN n=1253 p=0.989 state=crying level=-32.3
+[ 642279] CRYWIN n=1254 p=0.958 state=crying level=-32.1
+[ 642793] CRYWIN n=1255 p=0.980 state=crying level=-37.1
+[ 643301] CRYWIN n=1256 p=0.901 state=crying level=-63.6
+[ 643817] CRYWIN n=1257 p=0.835 state=crying level=-64.1
+[ 644329] CRYWIN n=1258 p=0.388 state=crying level=-66.2
+[ 644839] CRYWIN n=1259 p=0.071 state=crying level=-62.2
+[ 645353] CRYWIN n=1260 p=0.047 state=crying level=-62.8
+[ 645865] CRYWIN n=1261 p=0.055 state=none level=-61.8
+[ 646377] CRYWIN n=1262 p=0.074 state=none level=-63.6
+[ 646889] CRYWIN n=1263 p=0.053 state=none level=-63.4
+[ 647399] CRYWIN n=1264 p=0.045 state=none level=-62.3
+[ 647913] CRYWIN n=1265 p=0.054 state=none level=-63.0
+[ 648426] CRYWIN n=1266 p=0.058 state=none level=-63.0
+[ 648938] CRYWIN n=1267 p=0.064 state=none level=-62.8
+[ 649450] CRYWIN n=1268 p=0.079 state=none level=-61.2
+[ 649959] CRYWIN n=1269 p=0.018 state=none level=-37.4
+[ 650474] CRYWIN n=1270 p=0.334 state=none level=-33.2
+[ 650986] CRYWIN n=1271 p=0.572 state=none level=-31.9
+[ 651498] CRYWIN n=1272 p=0.463 state=none level=-29.9
+[ 652010] CRYWIN n=1273 p=0.331 state=none level=-34.0
+[ 652519] CRYWIN n=1274 p=0.766 state=possible level=-35.4
+[ 653034] CRYWIN n=1275 p=0.786 state=possible level=-34.5
+[ 653547] CRYWIN n=1276 p=0.423 state=none level=-35.1
+[ 654059] CRYWIN n=1277 p=0.511 state=none level=-31.7
+[ 654571] CRYWIN n=1278 p=0.324 state=none level=-33.2
+[ 655079] CRYWIN n=1279 p=0.193 state=none level=-39.9
+[ 655595] CRYWIN n=1280 p=0.444 state=none level=-34.7
+[ 655881] EVT id=9-15 t_ms=655881 type=cry_end value=0.99
+[ 656107] CRYWIN n=1281 p=0.281 state=none level=-49.7
+[ 656619] CRYWIN n=1282 p=0.013 state=none level=-62.8
+[ 657131] CRYWIN n=1283 p=0.093 state=none level=-62.7
+[ 657640] CRYWIN n=1284 p=0.033 state=none level=-62.6
+[ 658155] CRYWIN n=1285 p=0.065 state=none level=-62.1
+[ 658667] CRYWIN n=1286 p=0.045 state=none level=-62.9
+[ 659179] CRYWIN n=1287 p=0.034 state=none level=-61.1
+[ 659692] CRYWIN n=1288 p=0.041 state=none level=-61.3
+[ 660200] CRYWIN n=1289 p=0.115 state=none level=-62.1
+[ 660716] CRYWIN n=1290 p=0.137 state=none level=-60.5
+[ 661228] CRYWIN n=1291 p=0.071 state=none level=-63.3
+[ 661739] CRYWIN n=1292 p=0.119 state=none level=-61.7
+[ 662252] CRYWIN n=1293 p=0.038 state=none level=-61.5
+[ 662761] CRYWIN n=1294 p=0.123 state=none level=-35.8
+[ 663276] CRYWIN n=1295 p=0.373 state=none level=-33.7
+[ 663788] CRYWIN n=1296 p=0.799 state=possible level=-31.7
+[ 664299] CRYWIN n=1297 p=0.811 state=possible level=-34.7
+[ 664813] CRYWIN n=1298 p=0.645 state=possible level=-35.0
+[ 665321] CRYWIN n=1299 p=0.573 state=none level=-36.0
+[ 665837] CRYWIN n=1300 p=0.178 state=none level=-37.1
+[ 666349] CRYWIN n=1301 p=0.298 state=none level=-33.4
+[ 666859] CRYWIN n=1302 p=0.615 state=possible level=-34.7
+[ 667373] CRYWIN n=1303 p=0.649 state=possible level=-36.0
+[ 667885] CRYWIN n=1304 p=0.930 state=possible level=-56.6
+[ 668397] CRYWIN n=1305 p=0.240 state=none level=-66.0
+[ 668909] CRYWIN n=1306 p=0.113 state=none level=-59.7
+[ 669419] CRYWIN n=1307 p=0.036 state=none level=-61.0
+[ 669934] CRYWIN n=1308 p=0.019 state=none level=-62.9
+[ 670446] CRYWIN n=1309 p=0.013 state=none level=-64.6
+[ 670958] CRYWIN n=1310 p=0.015 state=none level=-61.6
+[ 671470] CRYWIN n=1311 p=0.018 state=none level=-61.9
+[ 671979] CRYWIN n=1312 p=0.019 state=none level=-64.2
+[ 672494] CRYWIN n=1313 p=0.017 state=none level=-65.7
+[ 673006] CRYWIN n=1314 p=0.017 state=none level=-66.6
+[ 673519] CRYWIN n=1315 p=0.015 state=none level=-66.7
+[ 674030] CRYWIN n=1316 p=0.019 state=none level=-66.5
+[ 674539] CRYWIN n=1317 p=0.017 state=none level=-65.6
+[ 675055] CRYWIN n=1318 p=0.432 state=none level=-34.6
+[ 675567] CRYWIN n=1319 p=0.470 state=none level=-36.5
+[ 676079] CRYWIN n=1320 p=0.813 state=possible level=-53.3
+[ 676591] CRYWIN n=1321 p=0.924 state=possible level=-39.3
+[ 677099] CRYWIN n=1322 p=0.298 state=none level=-34.3
+[ 677615] CRYWIN n=1323 p=0.874 state=possible level=-36.4
+[ 678127] CRYWIN n=1324 p=0.913 state=crying level=-48.6
+[ 678141] CRYEVT id=9-16 t_ms=678141 type=cry_start value=0.91
+[ 678639] CRYWIN n=1325 p=0.983 state=crying level=-32.8
+[ 679151] CRYWIN n=1326 p=0.990 state=crying level=-36.4
+[ 679660] CRYWIN n=1327 p=0.982 state=crying level=-51.0
+[ 680175] CRYWIN n=1328 p=0.990 state=crying level=-42.2
+[ 680688] CRYWIN n=1329 p=0.985 state=crying level=-34.5
+[ 681199] CRYWIN n=1330 p=0.997 state=crying level=-35.6
+[ 681712] CRYWIN n=1331 p=0.997 state=crying level=-38.6
+[ 682220] CRYWIN n=1332 p=0.989 state=crying level=-47.3
+[ 682737] CRYWIN n=1333 p=0.912 state=crying level=-50.0
+[ 683248] CRYWIN n=1334 p=0.099 state=crying level=-60.0
+[ 683759] CRYWIN n=1335 p=0.134 state=crying level=-63.7
+[ 684272] CRYWIN n=1336 p=0.026 state=crying level=-51.9
+[ 684781] CRYWIN n=1337 p=0.021 state=none level=-60.4
+[ 685296] CRYWIN n=1338 p=0.017 state=none level=-62.0
+[ 685809] CRYWIN n=1339 p=0.017 state=none level=-61.7
+[ 686319] CRYWIN n=1340 p=0.017 state=none level=-61.5
+[ 686833] CRYWIN n=1341 p=0.028 state=none level=-61.2
+[ 687341] CRYWIN n=1342 p=0.021 state=none level=-62.8
+[ 687857] CRYWIN n=1343 p=0.016 state=none level=-61.4
+[ 688369] CRYWIN n=1344 p=0.042 state=none level=-57.9
+[ 688879] CRYWIN n=1345 p=0.050 state=none level=-53.2
+[ 689393] CRYWIN n=1346 p=0.713 state=possible level=-35.8
+[ 689905] CRYWIN n=1347 p=0.577 state=none level=-30.9
+[ 690417] CRYWIN n=1348 p=0.814 state=possible level=-34.2
+[ 690929] CRYWIN n=1349 p=0.908 state=possible level=-40.5
+[ 691439] CRYWIN n=1350 p=0.931 state=crying level=-34.7
+[ 691954] CRYWIN n=1351 p=0.821 state=crying level=-43.6
+[ 692466] CRYWIN n=1352 p=0.861 state=crying level=-34.6
+[ 692978] CRYWIN n=1353 p=0.855 state=crying level=-33.6
+[ 693490] CRYWIN n=1354 p=0.910 state=crying level=-35.4
+[ 693999] CRYWIN n=1355 p=0.923 state=crying level=-35.4
+[ 694514] CRYWIN n=1356 p=0.729 state=crying level=-62.7
+[ 695026] CRYWIN n=1357 p=0.553 state=crying level=-61.4
+[ 695538] CRYWIN n=1358 p=0.734 state=crying level=-60.2
+[ 696050] CRYWIN n=1359 p=0.017 state=crying level=-61.4
+[ 696559] CRYWIN n=1360 p=0.020 state=crying level=-60.6
+[ 697075] CRYWIN n=1361 p=0.023 state=crying level=-60.4
+[ 697587] CRYWIN n=1362 p=0.023 state=none level=-60.2
+[ 698099] CRYWIN n=1363 p=0.025 state=none level=-62.3
+[ 698611] CRYWIN n=1364 p=0.025 state=none level=-57.3
+[ 699120] CRYWIN n=1365 p=0.025 state=none level=-54.1
+[ 699635] CRYWIN n=1366 p=0.018 state=none level=-58.4
+[ 700147] CRYWIN n=1367 p=0.027 state=none level=-60.1
+[ 700659] CRYWIN n=1368 p=0.027 state=none level=-37.5
+[ 701171] CRYWIN n=1369 p=0.072 state=none level=-32.9
+[ 701680] CRYWIN n=1370 p=0.220 state=none level=-36.1
+[ 702196] CRYWIN n=1371 p=0.732 state=possible level=-39.9
+[ 702708] CRYWIN n=1372 p=0.538 state=none level=-50.1
+[ 703219] CRYWIN n=1373 p=0.913 state=possible level=-39.7
+[ 703732] CRYWIN n=1374 p=0.970 state=possible level=-37.8
+[ 704240] CRYWIN n=1375 p=0.837 state=crying level=-39.0
+[ 704756] CRYWIN n=1376 p=0.898 state=crying level=-34.4
+[ 705268] CRYWIN n=1377 p=0.532 state=crying level=-58.9
+[ 705779] CRYWIN n=1378 p=0.795 state=crying level=-55.0
+[ 706292] CRYWIN n=1379 p=0.200 state=crying level=-35.6
+[ 706801] CRYWIN n=1380 p=0.020 state=crying level=-35.7
+[ 707317] CRYWIN n=1381 p=0.017 state=crying level=-35.2
+[ 707829] CRYWIN n=1382 p=0.013 state=none level=-41.9
+[ 708339] CRYWIN n=1383 p=0.019 state=none level=-41.6
+[ 708853] CRYWIN n=1384 p=0.046 state=none level=-53.8
+[ 709361] CRYWIN n=1385 p=0.016 state=none level=-61.2
+[ 709877] CRYWIN n=1386 p=0.031 state=none level=-58.8
+[ 710389] CRYWIN n=1387 p=0.027 state=none level=-60.3
+[ 710899] CRYWIN n=1388 p=0.027 state=none level=-61.8
+[ 711413] CRYWIN n=1389 p=0.029 state=none level=-63.1
+[ 711925] CRYWIN n=1390 p=0.031 state=none level=-62.3
+[ 712437] CRYWIN n=1391 p=0.035 state=none level=-61.0
+[ 712950] CRYWIN n=1392 p=0.028 state=none level=-61.7
+[ 713459] CRYWIN n=1393 p=0.034 state=none level=-60.7
+[ 713974] CRYWIN n=1394 p=0.036 state=none level=-62.6
+[ 714486] CRYWIN n=1395 p=0.046 state=none level=-66.0
+[ 714998] CRYWIN n=1396 p=0.028 state=none level=-66.4
+[ 715510] CRYWIN n=1397 p=0.045 state=none level=-62.8
+[ 716019] CRYWIN n=1398 p=0.458 state=none level=-42.5
+[ 716534] CRYWIN n=1399 p=0.932 state=possible level=-41.3
+[ 717046] CRYWIN n=1400 p=0.930 state=possible level=-39.5
+[ 717558] CRYWIN n=1401 p=0.896 state=possible level=-38.2
+[ 717841] EVT id=9-17 t_ms=717841 type=cry_end value=1.00
+[ 718071] CRYWIN n=1402 p=0.901 state=crying level=-44.3
+[ 718081] CRYEVT id=9-18 t_ms=718081 type=cry_start value=0.90
+[ 718579] CRYWIN n=1403 p=0.610 state=crying level=-36.5
+[ 719095] CRYWIN n=1404 p=0.876 state=crying level=-38.9
+[ 719607] CRYWIN n=1405 p=0.947 state=crying level=-40.8
+[ 720119] CRYWIN n=1406 p=0.988 state=crying level=-36.7
+[ 720631] CRYWIN n=1407 p=0.982 state=crying level=-38.4
+[ 721140] CRYWIN n=1408 p=0.980 state=crying level=-40.6
+[ 721655] CRYWIN n=1409 p=0.988 state=crying level=-39.7
+[ 722167] CRYWIN n=1410 p=0.998 state=crying level=-41.4
+[ 722679] CRYWIN n=1411 p=0.974 state=crying level=-63.5
+[ 723191] CRYWIN n=1412 p=0.592 state=crying level=-63.2
+[ 723700] CRYWIN n=1413 p=0.497 state=crying level=-55.7
+[ 724216] CRYWIN n=1414 p=0.054 state=crying level=-60.8
+[ 724728] CRYWIN n=1415 p=0.027 state=none level=-61.1
+[ 725239] CRYWIN n=1416 p=0.016 state=none level=-61.8
+[ 725752] CRYWIN n=1417 p=0.026 state=none level=-59.4
+[ 726261] CRYWIN n=1418 p=0.031 state=none level=-63.9
+[ 726776] CRYWIN n=1419 p=0.039 state=none level=-63.5
+[ 727289] CRYWIN n=1420 p=0.015 state=none level=-63.9
+[ 727799] CRYWIN n=1421 p=0.026 state=none level=-65.1
+[ 728312] CRYWIN n=1422 p=0.020 state=none level=-65.3
+[ 728821] CRYWIN n=1423 p=0.047 state=none level=-32.4
+[ 729337] CRYWIN n=1424 p=0.018 state=none level=-29.6
+[ 729849] CRYWIN n=1425 p=0.012 state=none level=-29.9
+[ 730359] CRYWIN n=1426 p=0.003 state=none level=-30.5
+[ 730873] CRYWIN n=1427 p=0.002 state=none level=-31.1
+[ 731385] CRYWIN n=1428 p=0.002 state=none level=-31.9
+[ 731897] CRYWIN n=1429 p=0.001 state=none level=-32.4
+[ 732409] CRYWIN n=1430 p=0.002 state=none level=-32.8
+[ 732919] CRYWIN n=1431 p=0.002 state=none level=-33.4
+[ 733433] CRYWIN n=1432 p=0.003 state=none level=-35.3
+[ 733945] CRYWIN n=1433 p=0.005 state=none level=-37.9
+[ 734458] CRYWIN n=1434 p=0.004 state=none level=-39.8
+[ 734741] EVT id=9-19 t_ms=734741 type=cry_end value=1.00
+[ 734970] CRYWIN n=1435 p=0.008 state=none level=-42.2
+[ 735479] CRYWIN n=1436 p=0.006 state=none level=-45.2
+[ 735994] CRYWIN n=1437 p=0.007 state=none level=-48.0
+[ 736506] CRYWIN n=1438 p=0.011 state=none level=-52.3
+[ 737018] CRYWIN n=1439 p=0.014 state=none level=-67.0
+[ 737530] CRYWIN n=1440 p=0.028 state=none level=-66.8
+[ 738039] CRYWIN n=1441 p=0.062 state=none level=-66.9
+[ 738554] CRYWIN n=1442 p=0.020 state=none level=-66.9
+[ 739066] CRYWIN n=1443 p=0.029 state=none level=-60.4
+[ 739578] CRYWIN n=1444 p=0.044 state=none level=-66.1
+[ 740091] CRYWIN n=1445 p=0.032 state=none level=-66.7
+[ 740599] CRYWIN n=1446 p=0.023 state=none level=-66.5
+[ 741115] CRYWIN n=1447 p=0.026 state=none level=-66.6
+[ 741627] CRYWIN n=1448 p=0.022 state=none level=-66.9
+[ 742139] CRYWIN n=1449 p=0.021 state=none level=-65.1
+[ 742651] CRYWIN n=1450 p=0.019 state=none level=-66.4
+[ 743160] CRYWIN n=1451 p=0.019 state=none level=-49.4
+[ 743675] CRYWIN n=1452 p=0.016 state=none level=-45.1
+[ 744187] CRYWIN n=1453 p=0.017 state=none level=-61.4
+[ 744699] CRYWIN n=1454 p=0.013 state=none level=-60.5
+[ 745212] CRYWIN n=1455 p=0.010 state=none level=-44.0
+[ 745720] CRYWIN n=1456 p=0.036 state=none level=-42.6
+[ 746236] CRYWIN n=1457 p=0.053 state=none level=-43.9
+[ 746748] CRYWIN n=1458 p=0.107 state=none level=-47.5
+[ 747259] CRYWIN n=1459 p=0.097 state=none level=-46.1
+[ 747772] CRYWIN n=1460 p=0.197 state=none level=-41.0
+[ 748281] CRYWIN n=1461 p=0.084 state=none level=-42.4
+[ 748796] CRYWIN n=1462 p=0.104 state=none level=-39.6
+[ 749308] CRYWIN n=1463 p=0.071 state=none level=-40.9
+[ 749819] CRYWIN n=1464 p=0.084 state=none level=-35.9
+[ 750333] CRYWIN n=1465 p=0.079 state=none level=-42.5
+[ 750841] CRYWIN n=1466 p=0.019 state=none level=-46.2
+[ 751357] CRYWIN n=1467 p=0.048 state=none level=-60.6
+[ 751869] CRYWIN n=1468 p=0.046 state=none level=-60.6
+[ 752379] CRYWIN n=1469 p=0.080 state=none level=-61.5
+[ 752893] CRYWIN n=1470 p=0.030 state=none level=-63.5
+[ 753405] CRYWIN n=1471 p=0.040 state=none level=-63.4
+[ 753917] CRYWIN n=1472 p=0.030 state=none level=-61.0
+[ 754429] CRYWIN n=1473 p=0.051 state=none level=-45.5
+[ 754939] CRYWIN n=1474 p=0.076 state=none level=-62.9
+[ 755453] CRYWIN n=1475 p=0.035 state=none level=-63.5
+[ 755966] CRYWIN n=1476 p=0.047 state=none level=-64.6
+[ 756478] CRYWIN n=1477 p=0.026 state=none level=-63.4
+[ 756990] CRYWIN n=1478 p=0.027 state=none level=-65.2
+[ 757499] CRYWIN n=1479 p=0.040 state=none level=-45.3
+[ 758014] CRYWIN n=1480 p=0.776 state=possible level=-34.9
+[ 758526] CRYWIN n=1481 p=0.525 state=none level=-37.1
+[ 759038] CRYWIN n=1482 p=0.812 state=possible level=-35.9
+[ 759550] CRYWIN n=1483 p=0.624 state=possible level=-41.4
+[ 760059] CRYWIN n=1484 p=0.704 state=crying level=-34.3
+[ 760061] CRYEVT id=9-20 t_ms=760061 type=cry_start value=0.70
+[ 760574] CRYWIN n=1485 p=0.790 state=crying level=-41.5
+[ 761087] CRYWIN n=1486 p=0.620 state=crying level=-44.9
+[ 761599] CRYWIN n=1487 p=0.453 state=crying level=-38.4
+[ 762111] CRYWIN n=1488 p=0.093 state=crying level=-41.8
+[ 762619] CRYWIN n=1489 p=0.075 state=crying level=-35.1
+[ 763135] CRYWIN n=1490 p=0.173 state=none level=-35.5
+[ 763647] CRYWIN n=1491 p=0.364 state=none level=-37.4
+[ 764159] CRYWIN n=1492 p=0.388 state=none level=-40.5
+[ 764671] CRYWIN n=1493 p=0.342 state=none level=-37.5
+[ 765180] CRYWIN n=1494 p=0.140 state=none level=-37.4
+[ 765695] CRYWIN n=1495 p=0.327 state=none level=-36.7
+[ 766208] CRYWIN n=1496 p=0.416 state=none level=-59.1
+[ 766719] CRYWIN n=1497 p=0.861 state=possible level=-61.6
+[ 767232] CRYWIN n=1498 p=0.479 state=none level=-62.9
+[ 767745] CRYWIN n=1499 p=0.030 state=none level=-62.9
+[ 768256] CRYWIN n=1500 p=0.019 state=none level=-60.3
+[ 768768] CRYWIN n=1501 p=0.022 state=none level=-60.1
+[ 769279] CRYWIN n=1502 p=0.032 state=none level=-62.0
+[ 769792] CRYWIN n=1503 p=0.030 state=none level=-63.9
+[ 770301] CRYWIN n=1504 p=0.019 state=none level=-64.3
+[ 770816] CRYWIN n=1505 p=0.024 state=none level=-64.1
+[ 771328] CRYWIN n=1506 p=0.033 state=none level=-64.7
+[ 771839] CRYWIN n=1507 p=0.028 state=none level=-65.8
+[ 772353] CRYWIN n=1508 p=0.055 state=none level=-42.1
+[ 772861] CRYWIN n=1509 p=0.104 state=none level=-36.2
+[ 773141] EVT id=9-21 t_ms=773141 type=cry_end value=0.86
+[ 773377] CRYWIN n=1510 p=0.079 state=none level=-36.4
+[ 773889] CRYWIN n=1511 p=0.032 state=none level=-36.1
+[ 774399] CRYWIN n=1512 p=0.007 state=none level=-35.3
+[ 774913] CRYWIN n=1513 p=0.011 state=none level=-36.6
+[ 775425] CRYWIN n=1514 p=0.012 state=none level=-34.8
+[ 775937] CRYWIN n=1515 p=0.042 state=none level=-35.7
+[ 776449] CRYWIN n=1516 p=0.026 state=none level=-36.2
+[ 776959] CRYWIN n=1517 p=0.028 state=none level=-34.6
+[ 777474] CRYWIN n=1518 p=0.017 state=none level=-35.5
+[ 777986] CRYWIN n=1519 p=0.023 state=none level=-35.5
+[ 778498] CRYWIN n=1520 p=0.021 state=none level=-34.8
+[ 779010] CRYWIN n=1521 p=0.022 state=none level=-35.5
+[ 779519] CRYWIN n=1522 p=0.056 state=none level=-41.5
+[ 780034] CRYWIN n=1523 p=0.009 state=none level=-60.0
+[ 780546] CRYWIN n=1524 p=0.053 state=none level=-61.8
+[ 781058] CRYWIN n=1525 p=0.031 state=none level=-65.3
+[ 781570] CRYWIN n=1526 p=0.017 state=none level=-65.5
+[ 782079] CRYWIN n=1527 p=0.028 state=none level=-61.6
+[ 782595] CRYWIN n=1528 p=0.028 state=none level=-62.8
+[ 783107] CRYWIN n=1529 p=0.020 state=none level=-63.6
+[ 783619] CRYWIN n=1530 p=0.018 state=none level=-62.0
+[ 784131] CRYWIN n=1531 p=0.029 state=none level=-62.0
+[ 784639] CRYWIN n=1532 p=0.040 state=none level=-63.0
+[ 785155] CRYWIN n=1533 p=0.042 state=none level=-62.2
+[ 785667] CRYWIN n=1534 p=0.036 state=none level=-61.9
+[ 786179] CRYWIN n=1535 p=0.037 state=none level=-62.7
+[ 786691] CRYWIN n=1536 p=0.029 state=none level=-40.8
+[ 787200] CRYWIN n=1537 p=0.026 state=none level=-41.4
+[ 787715] CRYWIN n=1538 p=0.119 state=none level=-33.9
+[ 788228] CRYWIN n=1539 p=0.072 state=none level=-40.0
+[ 788739] CRYWIN n=1540 p=0.095 state=none level=-33.3
+[ 789252] CRYWIN n=1541 p=0.875 state=possible level=-37.4
+[ 789760] CRYWIN n=1542 p=0.964 state=possible level=-47.3
+[ 790276] CRYWIN n=1543 p=0.819 state=possible level=-39.8
+[ 790788] CRYWIN n=1544 p=0.778 state=crying level=-62.0
+[ 790801] CRYEVT id=9-22 t_ms=790801 type=cry_start value=0.78
+[ 791299] CRYWIN n=1545 p=0.021 state=crying level=-62.3
+[ 791812] CRYWIN n=1546 p=0.040 state=crying level=-61.5
+[ 792321] CRYWIN n=1547 p=0.024 state=crying level=-61.6
+[ 792836] CRYWIN n=1548 p=0.020 state=none level=-63.0
+[ 793349] CRYWIN n=1549 p=0.021 state=none level=-61.6
+[ 793859] CRYWIN n=1550 p=0.022 state=none level=-61.8
+[ 794373] CRYWIN n=1551 p=0.017 state=none level=-63.6
+[ 794881] CRYWIN n=1552 p=0.015 state=none level=-62.1
+[ 795397] CRYWIN n=1553 p=0.019 state=none level=-62.2
+[ 795909] CRYWIN n=1554 p=0.022 state=none level=-60.6
+[ 796419] CRYWIN n=1555 p=0.031 state=none level=-62.9
+[ 796933] CRYWIN n=1556 p=0.031 state=none level=-63.0
+[ 797445] CRYWIN n=1557 p=0.029 state=none level=-64.0
+[ 797957] CRYWIN n=1558 p=0.031 state=none level=-46.6
+[ 798470] CRYWIN n=1559 p=0.855 state=possible level=-40.8
+[ 798979] CRYWIN n=1560 p=0.939 state=possible level=-41.0
+[ 799494] CRYWIN n=1561 p=0.827 state=possible level=-44.0
+[ 800006] CRYWIN n=1562 p=0.817 state=crying level=-39.7
+[ 800518] CRYWIN n=1563 p=0.759 state=crying level=-38.0
+[ 801030] CRYWIN n=1564 p=0.590 state=crying level=-39.9
+[ 801539] CRYWIN n=1565 p=0.607 state=crying level=-39.5
+[ 802054] CRYWIN n=1566 p=0.779 state=crying level=-39.9
+[ 802566] CRYWIN n=1567 p=0.829 state=crying level=-57.6
+[ 803078] CRYWIN n=1568 p=0.879 state=crying level=-47.2
+[ 803590] CRYWIN n=1569 p=0.952 state=crying level=-37.2
+[ 804099] CRYWIN n=1570 p=0.941 state=crying level=-38.6
+[ 804615] CRYWIN n=1571 p=0.827 state=crying level=-64.4
+[ 805127] CRYWIN n=1572 p=0.938 state=crying level=-66.3
+[ 805639] CRYWIN n=1573 p=0.276 state=crying level=-64.6
+[ 806151] CRYWIN n=1574 p=0.023 state=crying level=-65.3
+[ 806660] CRYWIN n=1575 p=0.035 state=crying level=-61.3
+[ 807175] CRYWIN n=1576 p=0.047 state=none level=-64.8
+[ 807687] CRYWIN n=1577 p=0.037 state=none level=-66.0
+[ 808199] CRYWIN n=1578 p=0.025 state=none level=-65.4
+[ 808711] CRYWIN n=1579 p=0.033 state=none level=-64.6
+[ 809220] CRYWIN n=1580 p=0.026 state=none level=-64.9
+[ 809736] CRYWIN n=1581 p=0.026 state=none level=-63.7
+[ 810248] CRYWIN n=1582 p=0.032 state=none level=-61.3
+[ 810759] CRYWIN n=1583 p=0.022 state=none level=-65.8
+[ 811272] CRYWIN n=1584 p=0.031 state=none level=-41.0
+[ 811780] CRYWIN n=1585 p=0.163 state=none level=-35.1
+[ 812296] CRYWIN n=1586 p=0.768 state=possible level=-34.8
+[ 812808] CRYWIN n=1587 p=0.897 state=possible level=-38.5
+[ 813319] CRYWIN n=1588 p=0.831 state=possible level=-43.6
+[ 813832] CRYWIN n=1589 p=0.896 state=crying level=-41.6
+[ 814341] CRYWIN n=1590 p=0.997 state=crying level=-39.4
+[ 814857] CRYWIN n=1591 p=0.979 state=crying level=-41.5
+[ 815369] CRYWIN n=1592 p=0.972 state=crying level=-46.1
+[ 815879] CRYWIN n=1593 p=0.869 state=crying level=-37.2
+[ 816393] CRYWIN n=1594 p=0.846 state=crying level=-40.4
+[ 816901] CRYWIN n=1595 p=0.881 state=crying level=-39.6
+[ 817417] CRYWIN n=1596 p=0.988 state=crying level=-40.7
+[ 817929] CRYWIN n=1597 p=0.987 state=crying level=-67.3
+[ 818439] CRYWIN n=1598 p=0.692 state=crying level=-66.7
+[ 818953] CRYWIN n=1599 p=0.099 state=crying level=-62.3
+[ 819465] CRYWIN n=1600 p=0.023 state=crying level=-66.0
+[ 819977] CRYWIN n=1601 p=0.022 state=crying level=-65.7
+[ 820490] CRYWIN n=1602 p=0.016 state=none level=-58.8
+[ 820999] CRYWIN n=1603 p=0.021 state=none level=-56.0
+[ 821514] CRYWIN n=1604 p=0.024 state=none level=-60.3
+[ 822026] CRYWIN n=1605 p=0.029 state=none level=-57.8
+[ 822538] CRYWIN n=1606 p=0.013 state=none level=-67.0
+[ 823050] CRYWIN n=1607 p=0.016 state=none level=-66.9
+[ 823559] CRYWIN n=1608 p=0.015 state=none level=-67.1
+[ 824074] CRYWIN n=1609 p=0.024 state=none level=-65.0
+[ 824586] CRYWIN n=1610 p=0.025 state=none level=-42.3
+[ 825098] CRYWIN n=1611 p=0.011 state=none level=-38.5
+[ 825611] CRYWIN n=1612 p=0.874 state=possible level=-35.4
+[ 826119] CRYWIN n=1613 p=0.650 state=possible level=-36.2
+[ 826635] CRYWIN n=1614 p=0.732 state=possible level=-34.7
+[ 827147] CRYWIN n=1615 p=0.933 state=crying level=-32.5
+[ 827659] CRYWIN n=1616 p=0.991 state=crying level=-35.9
+[ 828171] CRYWIN n=1617 p=0.982 state=crying level=-63.8
+[ 828680] CRYWIN n=1618 p=0.923 state=crying level=-64.9
+[ 829195] CRYWIN n=1619 p=0.728 state=crying level=-65.7
+[ 829707] CRYWIN n=1620 p=0.052 state=crying level=-53.3
+[ 830219] CRYWIN n=1621 p=0.075 state=crying level=-35.6
+[ 830732] CRYWIN n=1622 p=0.886 state=crying level=-36.1
+[ 831240] CRYWIN n=1623 p=0.986 state=crying level=-32.1
+[ 831756] CRYWIN n=1624 p=0.971 state=crying level=-45.5
+[ 832268] CRYWIN n=1625 p=0.903 state=crying level=-62.4
+[ 832779] CRYWIN n=1626 p=0.548 state=crying level=-66.6
+[ 833292] CRYWIN n=1627 p=0.019 state=crying level=-66.6
+[ 833801] CRYWIN n=1628 p=0.015 state=crying level=-66.6
+[ 834316] CRYWIN n=1629 p=0.019 state=none level=-66.4
+[ 834828] CRYWIN n=1630 p=0.021 state=none level=-67.1
+[ 835339] CRYWIN n=1631 p=0.023 state=none level=-66.6
+[ 835852] CRYWIN n=1632 p=0.021 state=none level=-66.3
+[ 836361] CRYWIN n=1633 p=0.020 state=none level=-66.9
+[ 836877] CRYWIN n=1634 p=0.017 state=none level=-66.8
+[ 837389] CRYWIN n=1635 p=0.018 state=none level=-66.2
+[ 837899] CRYWIN n=1636 p=0.017 state=none level=-66.8
+[ 838413] CRYWIN n=1637 p=0.018 state=none level=-66.3
+[ 838925] CRYWIN n=1638 p=0.641 state=possible level=-43.1
+[ 839437] CRYWIN n=1639 p=0.767 state=possible level=-36.1
+[ 839949] CRYWIN n=1640 p=0.757 state=possible level=-38.1
+[ 840459] CRYWIN n=1641 p=0.944 state=crying level=-33.9
+[ 840973] CRYWIN n=1642 p=0.948 state=crying level=-34.7
+[ 841486] CRYWIN n=1643 p=0.949 state=crying level=-41.0
+[ 841998] CRYWIN n=1644 p=0.952 state=crying level=-36.2
+[ 842510] CRYWIN n=1645 p=0.894 state=crying level=-38.4
+[ 843019] CRYWIN n=1646 p=0.612 state=crying level=-39.8
+[ 843534] CRYWIN n=1647 p=0.621 state=crying level=-39.3
+[ 844046] CRYWIN n=1648 p=0.113 state=crying level=-50.1
+[ 844558] CRYWIN n=1649 p=0.019 state=crying level=-51.5
+[ 845070] CRYWIN n=1650 p=0.049 state=crying level=-53.6
+[ 845579] CRYWIN n=1651 p=0.045 state=none level=-63.6
+[ 846094] CRYWIN n=1652 p=0.157 state=none level=-59.7
+[ 846606] CRYWIN n=1653 p=0.260 state=none level=-57.2
+[ 847118] CRYWIN n=1654 p=0.020 state=none level=-61.7
+[ 847631] CRYWIN n=1655 p=0.014 state=none level=-66.5
+[ 848139] CRYWIN n=1656 p=0.016 state=none level=-63.5
+[ 848655] CRYWIN n=1657 p=0.016 state=none level=-66.7
+[ 849167] CRYWIN n=1658 p=0.018 state=none level=-67.0
+[ 849679] CRYWIN n=1659 p=0.015 state=none level=-66.8
+[ 850191] CRYWIN n=1660 p=0.020 state=none level=-67.0
+[ 850700] CRYWIN n=1661 p=0.018 state=none level=-67.1
+[ 851215] CRYWIN n=1662 p=0.021 state=none level=-66.8
+[ 851727] CRYWIN n=1663 p=0.020 state=none level=-67.1
+[ 852239] CRYWIN n=1664 p=0.376 state=none level=-32.5
+[ 852752] CRYWIN n=1665 p=0.563 state=none level=-36.3
+[ 853260] CRYWIN n=1666 p=0.878 state=possible level=-52.2
+[ 853776] CRYWIN n=1667 p=0.905 state=possible level=-58.2
+[ 854288] CRYWIN n=1668 p=0.499 state=none level=-37.5
+[ 854799] CRYWIN n=1669 p=0.931 state=possible level=-34.7
+[ 855312] CRYWIN n=1670 p=0.963 state=crying level=-32.9
+[ 855821] CRYWIN n=1671 p=0.941 state=crying level=-33.3
+[ 856336] CRYWIN n=1672 p=0.934 state=crying level=-38.3
+[ 856848] CRYWIN n=1673 p=0.982 state=crying level=-32.6
+[ 857359] CRYWIN n=1674 p=0.825 state=crying level=-35.1
+[ 857873] CRYWIN n=1675 p=0.846 state=crying level=-39.3
+[ 858381] CRYWIN n=1676 p=0.904 state=crying level=-38.0
+[ 858897] CRYWIN n=1677 p=0.778 state=crying level=-59.8
+[ 859409] CRYWIN n=1678 p=0.606 state=crying level=-66.2
+[ 859919] CRYWIN n=1679 p=0.586 state=crying level=-65.1
+[ 860433] CRYWIN n=1680 p=0.052 state=crying level=-64.4
+[ 860945] CRYWIN n=1681 p=0.028 state=crying level=-65.9
+[ 861457] CRYWIN n=1682 p=0.035 state=none level=-64.2
+[ 861970] CRYWIN n=1683 p=0.026 state=none level=-65.8
+[ 862479] CRYWIN n=1684 p=0.021 state=none level=-66.8
+[ 862994] CRYWIN n=1685 p=0.035 state=none level=-63.1
+[ 863506] CRYWIN n=1686 p=0.041 state=none level=-63.9
+[ 864018] CRYWIN n=1687 p=0.040 state=none level=-65.0
+[ 864530] CRYWIN n=1688 p=0.025 state=none level=-66.4
+[ 865039] CRYWIN n=1689 p=0.020 state=none level=-59.1
+[ 865554] CRYWIN n=1690 p=0.045 state=none level=-61.8
+[ 866066] CRYWIN n=1691 p=0.102 state=none level=-57.0
+[ 866578] CRYWIN n=1692 p=0.126 state=none level=-56.5
+[ 867090] CRYWIN n=1693 p=0.233 state=none level=-44.2
+[ 867599] CRYWIN n=1694 p=0.974 state=possible level=-33.4
+[ 868114] CRYWIN n=1695 p=0.815 state=possible level=-34.6
+[ 868627] CRYWIN n=1696 p=0.462 state=none level=-36.8
+[ 869139] CRYWIN n=1697 p=0.817 state=possible level=-53.1
+[ 869651] CRYWIN n=1698 p=0.802 state=crying level=-55.3
+[ 870159] CRYWIN n=1699 p=0.943 state=crying level=-47.5
+[ 870675] CRYWIN n=1700 p=0.201 state=crying level=-45.1
+[ 871187] CRYWIN n=1701 p=0.199 state=crying level=-51.3
+[ 871699] CRYWIN n=1702 p=0.142 state=crying level=-47.7
+[ 872211] CRYWIN n=1703 p=0.424 state=none level=-49.4
+[ 872720] CRYWIN n=1704 p=0.138 state=none level=-60.8
+[ 873235] CRYWIN n=1705 p=0.090 state=none level=-60.8
+[ 873747] CRYWIN n=1706 p=0.050 state=none level=-60.7
+[ 874259] CRYWIN n=1707 p=0.086 state=none level=-58.6
+[ 874772] CRYWIN n=1708 p=0.185 state=none level=-57.0
+[ 875280] CRYWIN n=1709 p=0.202 state=none level=-58.8
+[ 875796] CRYWIN n=1710 p=0.253 state=none level=-58.3
+[ 876308] CRYWIN n=1711 p=0.432 state=none level=-59.5
+[ 876819] CRYWIN n=1712 p=0.372 state=none level=-60.0
+[ 877332] CRYWIN n=1713 p=0.397 state=none level=-58.4
+[ 877841] CRYWIN n=1714 p=0.390 state=none level=-58.2
+[ 878357] CRYWIN n=1715 p=0.315 state=none level=-62.1
+[ 878868] CRYWIN n=1716 p=0.289 state=none level=-43.0
+[ 879379] CRYWIN n=1717 p=0.320 state=none level=-32.4
+[ 879893] CRYWIN n=1718 p=0.539 state=none level=-33.8
+[ 880401] CRYWIN n=1719 p=0.508 state=none level=-34.2
+[ 880917] CRYWIN n=1720 p=0.819 state=possible level=-34.0
+[ 881429] CRYWIN n=1721 p=0.599 state=none level=-35.0
+[ 881939] CRYWIN n=1722 p=0.251 state=none level=-35.1
+[ 882221] EVT id=9-23 t_ms=882221 type=cry_end value=1.00
+[ 882454] CRYWIN n=1723 p=0.239 state=none level=-33.4
+[ 882966] CRYWIN n=1724 p=0.653 state=possible level=-31.7
+[ 883477] CRYWIN n=1725 p=0.780 state=possible level=-34.2
+[ 883989] CRYWIN n=1726 p=0.794 state=possible level=-31.7
+[ 884499] CRYWIN n=1727 p=0.813 state=crying level=-33.6
+[ 884501] CRYEVT id=9-24 t_ms=884501 type=cry_start value=0.81
+[ 885014] CRYWIN n=1728 p=0.957 state=crying level=-49.4
+[ 885526] CRYWIN n=1729 p=0.983 state=crying level=-31.3
+[ 886038] CRYWIN n=1730 p=0.977 state=crying level=-36.8
+[ 886550] CRYWIN n=1731 p=0.925 state=crying level=-59.8
+[ 887059] CRYWIN n=1732 p=0.950 state=crying level=-58.7
+[ 887575] CRYWIN n=1733 p=0.146 state=crying level=-61.0
+[ 888086] CRYWIN n=1734 p=0.257 state=crying level=-58.1
+[ 888598] CRYWIN n=1735 p=0.219 state=crying level=-57.5
+[ 889112] CRYWIN n=1736 p=0.136 state=none level=-55.8
+[ 889619] CRYWIN n=1737 p=0.051 state=none level=-55.6
+[ 890135] CRYWIN n=1738 p=0.077 state=none level=-55.6
+[ 890647] CRYWIN n=1739 p=0.088 state=none level=-59.8
+[ 891159] CRYWIN n=1740 p=0.089 state=none level=-60.4
+[ 891671] CRYWIN n=1741 p=0.111 state=none level=-59.8
+[ 892179] CRYWIN n=1742 p=0.104 state=none level=-50.6
+[ 892695] CRYWIN n=1743 p=0.101 state=none level=-38.3
+[ 893208] CRYWIN n=1744 p=0.020 state=none level=-35.2
+[ 893719] CRYWIN n=1745 p=0.015 state=none level=-35.7
+[ 894231] CRYWIN n=1746 p=0.018 state=none level=-36.0
+[ 894740] CRYWIN n=1747 p=0.035 state=none level=-36.0
+[ 895255] CRYWIN n=1748 p=0.053 state=none level=-36.8
+[ 895768] CRYWIN n=1749 p=0.042 state=none level=-36.6
+[ 896279] CRYWIN n=1750 p=0.020 state=none level=-38.6
+[ 896792] CRYWIN n=1751 p=0.024 state=none level=-41.8
+[ 897306] CRYWIN n=1752 p=0.021 state=none level=-42.0
+[ 897816] CRYWIN n=1753 p=0.118 state=none level=-46.3
+[ 898329] CRYWIN n=1754 p=0.042 state=none level=-37.5
+[ 898839] CRYWIN n=1755 p=0.041 state=none level=-36.4
+[ 899121] EVT id=9-25 t_ms=899121 type=cry_end value=0.98
+[ 899353] CRYWIN n=1756 p=0.040 state=none level=-35.6
+[ 899861] CRYWIN n=1757 p=0.020 state=none level=-35.3
+[ 900376] CRYWIN n=1758 p=0.057 state=none level=-38.8
+[ 900889] CRYWIN n=1759 p=0.034 state=none level=-66.7
+[ 901399] CRYWIN n=1760 p=0.129 state=none level=-67.1
+[ 901913] CRYWIN n=1761 p=0.019 state=none level=-65.8
+[ 902421] CRYWIN n=1762 p=0.022 state=none level=-61.6
+[ 902937] CRYWIN n=1763 p=0.026 state=none level=-56.3
+[ 903449] CRYWIN n=1764 p=0.017 state=none level=-60.5
+[ 903959] CRYWIN n=1765 p=0.012 state=none level=-66.4
+[ 904473] CRYWIN n=1766 p=0.011 state=none level=-64.7
+[ 904985] CRYWIN n=1767 p=0.022 state=none level=-64.4
+[ 905497] CRYWIN n=1768 p=0.029 state=none level=-64.9
+[ 906010] CRYWIN n=1769 p=0.029 state=none level=-63.8
+[ 906519] CRYWIN n=1770 p=0.032 state=none level=-64.5
+[ 907034] CRYWIN n=1771 p=0.048 state=none level=-61.7
+[ 907546] CRYWIN n=1772 p=0.033 state=none level=-49.6
+[ 908058] CRYWIN n=1773 p=0.929 state=possible level=-32.8
+[ 908570] CRYWIN n=1774 p=0.949 state=possible level=-33.6
+[ 909079] CRYWIN n=1775 p=0.979 state=possible level=-33.8
+[ 909594] CRYWIN n=1776 p=0.987 state=crying level=-33.7
+[ 909601] CRYEVT id=9-26 t_ms=909601 type=cry_start value=0.99
+[ 910106] CRYWIN n=1777 p=0.992 state=crying level=-32.9
+[ 910618] CRYWIN n=1778 p=0.968 state=crying level=-36.8
+[ 911131] CRYWIN n=1779 p=0.860 state=crying level=-32.1
+[ 911639] CRYWIN n=1780 p=0.841 state=crying level=-45.3
+[ 912155] CRYWIN n=1781 p=0.725 state=crying level=-32.9
+[ 912667] CRYWIN n=1782 p=0.822 state=crying level=-34.3
+[ 913179] CRYWIN n=1783 p=0.886 state=crying level=-35.7
+[ 913691] CRYWIN n=1784 p=0.814 state=crying level=-35.2
+[ 914200] CRYWIN n=1785 p=0.978 state=crying level=-63.1
+[ 914715] CRYWIN n=1786 p=0.685 state=crying level=-63.5
+[ 915227] CRYWIN n=1787 p=0.361 state=crying level=-63.2
+[ 915739] CRYWIN n=1788 p=0.019 state=crying level=-64.5
+[ 916252] CRYWIN n=1789 p=0.018 state=crying level=-64.1
+[ 916760] CRYWIN n=1790 p=0.017 state=none level=-62.8
+[ 917276] CRYWIN n=1791 p=0.020 state=none level=-64.1
+[ 917789] CRYWIN n=1792 p=0.019 state=none level=-63.8
+[ 918300] CRYWIN n=1793 p=0.021 state=none level=-65.5
+[ 918812] CRYWIN n=1794 p=0.016 state=none level=-65.1
+[ 919321] CRYWIN n=1795 p=0.023 state=none level=-59.7
+[ 919836] CRYWIN n=1796 p=0.023 state=none level=-60.7
+[ 920348] CRYWIN n=1797 p=0.958 state=possible level=-36.2
+[ 920859] CRYWIN n=1798 p=0.943 state=possible level=-36.5
+[ 921372] CRYWIN n=1799 p=0.935 state=possible level=-38.1
+[ 921881] CRYWIN n=1800 p=0.932 state=crying level=-39.1
+[ 922397] CRYWIN n=1801 p=0.863 state=crying level=-42.0
+[ 922909] CRYWIN n=1802 p=0.864 state=crying level=-36.3
+[ 923420] CRYWIN n=1803 p=0.958 state=crying level=-36.5
+[ 923933] CRYWIN n=1804 p=0.978 state=crying level=-45.6
+[ 924441] CRYWIN n=1805 p=0.970 state=crying level=-42.1
+[ 924957] CRYWIN n=1806 p=0.993 state=crying level=-35.6
+[ 925469] CRYWIN n=1807 p=0.982 state=crying level=-34.6
+[ 925979] CRYWIN n=1808 p=0.981 state=crying level=-41.0
+[ 926493] CRYWIN n=1809 p=0.984 state=crying level=-40.8
+[ 927006] CRYWIN n=1810 p=0.807 state=crying level=-44.2
+[ 927519] CRYWIN n=1811 p=0.888 state=crying level=-37.3
+[ 928030] CRYWIN n=1812 p=0.983 state=crying level=-36.2
+[ 928539] CRYWIN n=1813 p=0.957 state=crying level=-54.0
+[ 929054] CRYWIN n=1814 p=0.868 state=crying level=-56.8
+[ 929566] CRYWIN n=1815 p=0.600 state=crying level=-60.7
+[ 930078] CRYWIN n=1816 p=0.025 state=crying level=-62.5
+[ 930590] CRYWIN n=1817 p=0.020 state=crying level=-62.4
+[ 931099] CRYWIN n=1818 p=0.018 state=crying level=-62.8
+[ 931614] CRYWIN n=1819 p=0.016 state=none level=-60.8
+[ 932126] CRYWIN n=1820 p=0.017 state=none level=-58.8
+[ 932638] CRYWIN n=1821 p=0.028 state=none level=-57.1
+[ 933151] CRYWIN n=1822 p=0.158 state=none level=-57.1
+[ 933659] CRYWIN n=1823 p=0.452 state=none level=-59.5
+[ 934175] CRYWIN n=1824 p=0.434 state=none level=-59.9
+[ 934687] CRYWIN n=1825 p=0.607 state=possible level=-42.1
+[ 935199] CRYWIN n=1826 p=0.247 state=none level=-32.8
+[ 935711] CRYWIN n=1827 p=0.163 state=none level=-38.0
+[ 936220] CRYWIN n=1828 p=0.784 state=possible level=-33.8
+[ 936735] CRYWIN n=1829 p=0.923 state=possible level=-38.4
+[ 937247] CRYWIN n=1830 p=0.968 state=crying level=-31.1
+[ 937759] CRYWIN n=1831 p=0.967 state=crying level=-32.0
+[ 938272] CRYWIN n=1832 p=0.954 state=crying level=-33.5
+[ 938780] CRYWIN n=1833 p=0.962 state=crying level=-45.7
+[ 939296] CRYWIN n=1834 p=0.955 state=crying level=-50.9
+[ 939808] CRYWIN n=1835 p=0.984 state=crying level=-48.5
+[ 940319] CRYWIN n=1836 p=0.988 state=crying level=-34.3
+[ 940832] CRYWIN n=1837 p=0.978 state=crying level=-36.6
+[ 941341] CRYWIN n=1838 p=0.979 state=crying level=-30.9
+[ 941856] CRYWIN n=1839 p=0.967 state=crying level=-32.2
+[ 942368] CRYWIN n=1840 p=0.925 state=crying level=-37.5
+[ 942879] CRYWIN n=1841 p=0.844 state=crying level=-56.7
+[ 943393] CRYWIN n=1842 p=0.777 state=crying level=-64.2
+[ 943901] CRYWIN n=1843 p=0.969 state=crying level=-61.8
+[ 944417] CRYWIN n=1844 p=0.683 state=crying level=-60.5
+[ 944931] CRYWIN n=1845 p=0.564 state=crying level=-62.3
+[ 945439] CRYWIN n=1846 p=0.636 state=crying level=-62.5
+[ 945953] CRYWIN n=1847 p=0.248 state=crying level=-63.1
+[ 946465] CRYWIN n=1848 p=0.171 state=crying level=-65.2
+[ 946977] CRYWIN n=1849 p=0.158 state=crying level=-64.8
+[ 947489] CRYWIN n=1850 p=0.039 state=none level=-66.3
+[ 947999] CRYWIN n=1851 p=0.035 state=none level=-63.8
+[ 948514] CRYWIN n=1852 p=0.040 state=none level=-64.7
+[ 949026] CRYWIN n=1853 p=0.030 state=none level=-65.7
+[ 949538] CRYWIN n=1854 p=0.036 state=none level=-44.2
+[ 950050] CRYWIN n=1855 p=0.019 state=none level=-48.2
+[ 950560] CRYWIN n=1856 p=0.030 state=none level=-42.2
+[ 951074] CRYWIN n=1857 p=0.097 state=none level=-39.4
+[ 951586] CRYWIN n=1858 p=0.320 state=none level=-42.8
+[ 952098] CRYWIN n=1859 p=0.124 state=none level=-49.5
+[ 952613] CRYWIN n=1860 p=0.061 state=none level=-40.2
+[ 953119] CRYWIN n=1861 p=0.085 state=none level=-43.4
+[ 953635] CRYWIN n=1862 p=0.027 state=none level=-40.1
+[ 954147] CRYWIN n=1863 p=0.028 state=none level=-44.5
+[ 954659] CRYWIN n=1864 p=0.023 state=none level=-42.4
+[ 955171] CRYWIN n=1865 p=0.011 state=none level=-40.1
+[ 955679] CRYWIN n=1866 p=0.202 state=none level=-33.8
+[ 956195] CRYWIN n=1867 p=0.338 state=none level=-34.7
+[ 956707] CRYWIN n=1868 p=0.282 state=none level=-33.3
+[ 957219] CRYWIN n=1869 p=0.815 state=possible level=-36.9
+[ 957501] EVT id=9-27 t_ms=957501 type=cry_end value=0.99
+[ 957731] CRYWIN n=1870 p=0.681 state=possible level=-61.7
+[ 958240] CRYWIN n=1871 p=0.602 state=possible level=-62.3
+[ 958755] CRYWIN n=1872 p=0.082 state=none level=-63.7
+[ 959267] CRYWIN n=1873 p=0.044 state=none level=-64.6
+[ 959779] CRYWIN n=1874 p=0.032 state=none level=-65.1
+[ 960292] CRYWIN n=1875 p=0.029 state=none level=-64.9
+[ 960800] CRYWIN n=1876 p=0.022 state=none level=-65.6
+[ 961316] CRYWIN n=1877 p=0.025 state=none level=-61.0
+[ 961828] CRYWIN n=1878 p=0.033 state=none level=-63.7
+[ 962339] CRYWIN n=1879 p=0.060 state=none level=-61.7
+[ 962852] CRYWIN n=1880 p=0.060 state=none level=-61.6
+[ 963361] CRYWIN n=1881 p=0.116 state=none level=-60.1
+[ 963876] CRYWIN n=1882 p=0.274 state=none level=-58.3
+[ 964388] CRYWIN n=1883 p=0.109 state=none level=-58.0
+[ 964899] CRYWIN n=1884 p=0.068 state=none level=-64.3
+[ 965413] CRYWIN n=1885 p=0.171 state=none level=-62.4
+[ 965921] CRYWIN n=1886 p=0.160 state=none level=-64.1
+[ 966437] CRYWIN n=1887 p=0.172 state=none level=-62.7
+[ 966949] CRYWIN n=1888 p=0.412 state=none level=-62.8
+[ 967459] CRYWIN n=1889 p=0.384 state=none level=-59.8
+[ 967973] CRYWIN n=1890 p=0.451 state=none level=-58.8
+[ 968485] CRYWIN n=1891 p=0.444 state=none level=-58.6
+[ 968997] CRYWIN n=1892 p=0.271 state=none level=-62.6
+[ 969509] CRYWIN n=1893 p=0.369 state=none level=-60.8
+[ 970019] CRYWIN n=1894 p=0.422 state=none level=-58.6
+[ 970534] CRYWIN n=1895 p=0.280 state=none level=-60.4
+[ 971046] CRYWIN n=1896 p=0.263 state=none level=-63.2
+[ 971558] CRYWIN n=1897 p=0.157 state=none level=-62.1
+[ 972070] CRYWIN n=1898 p=0.304 state=none level=-60.9
+[ 972579] CRYWIN n=1899 p=0.885 state=possible level=-58.2
+[ 973094] CRYWIN n=1900 p=0.720 state=possible level=-58.5
+[ 973606] CRYWIN n=1901 p=0.490 state=none level=-59.0
+[ 974118] CRYWIN n=1902 p=0.380 state=none level=-59.7
+[ 974630] CRYWIN n=1903 p=0.272 state=none level=-58.4
+[ 975139] CRYWIN n=1904 p=0.376 state=none level=-56.8
+[ 975654] CRYWIN n=1905 p=0.392 state=none level=-57.2
+[ 976167] CRYWIN n=1906 p=0.284 state=none level=-57.9
+[ 976679] CRYWIN n=1907 p=0.261 state=none level=-60.6
+[ 977191] CRYWIN n=1908 p=0.367 state=none level=-61.8
+[ 977699] CRYWIN n=1909 p=0.221 state=none level=-63.5
+[ 978215] CRYWIN n=1910 p=0.149 state=none level=-62.3
+[ 978727] CRYWIN n=1911 p=0.065 state=none level=-59.5
+[ 979239] CRYWIN n=1912 p=0.218 state=none level=-60.0
+[ 979751] CRYWIN n=1913 p=0.318 state=none level=-60.0
+[ 980260] CRYWIN n=1914 p=0.234 state=none level=-60.6
+[ 980775] CRYWIN n=1915 p=0.128 state=none level=-61.4
+[ 981288] CRYWIN n=1916 p=0.066 state=none level=-63.4
+[ 981799] CRYWIN n=1917 p=0.082 state=none level=-59.6
+[ 982312] CRYWIN n=1918 p=0.087 state=none level=-62.8
+[ 982825] CRYWIN n=1919 p=0.053 state=none level=-63.0
+[ 983336] CRYWIN n=1920 p=0.062 state=none level=-58.1
+[ 983848] CRYWIN n=1921 p=0.040 state=none level=-61.9
+[ 984359] CRYWIN n=1922 p=0.073 state=none level=-66.7
+[ 984872] CRYWIN n=1923 p=0.105 state=none level=-56.4
+[ 985381] CRYWIN n=1924 p=0.085 state=none level=-58.2
+[ 985896] CRYWIN n=1925 p=0.119 state=none level=-64.1
+[ 986408] CRYWIN n=1926 p=0.087 state=none level=-66.0
+[ 986919] CRYWIN n=1927 p=0.074 state=none level=-65.6
+[ 987433] CRYWIN n=1928 p=0.027 state=none level=-64.6
+[ 987946] CRYWIN n=1929 p=0.091 state=none level=-61.4
+[ 988457] CRYWIN n=1930 p=0.052 state=none level=-62.4
+[ 988969] CRYWIN n=1931 p=0.060 state=none level=-35.2
+[ 989479] CRYWIN n=1932 p=0.023 state=none level=-34.5
+[ 989993] CRYWIN n=1933 p=0.003 state=none level=-34.7
+[ 990505] CRYWIN n=1934 p=0.007 state=none level=-36.6
+[ 991017] CRYWIN n=1935 p=0.011 state=none level=-36.6
+[ 991529] CRYWIN n=1936 p=0.021 state=none level=-37.2
+[ 992039] CRYWIN n=1937 p=0.020 state=none level=-36.3
+[ 992554] CRYWIN n=1938 p=0.040 state=none level=-36.6
+[ 993066] CRYWIN n=1939 p=0.020 state=none level=-36.8
+[ 993578] CRYWIN n=1940 p=0.033 state=none level=-36.0
+[ 994090] CRYWIN n=1941 p=0.033 state=none level=-36.9
+[ 994599] CRYWIN n=1942 p=0.022 state=none level=-36.1
+[ 995114] CRYWIN n=1943 p=0.045 state=none level=-36.8
+[ 995626] CRYWIN n=1944 p=0.035 state=none level=-35.8
+[ 996138] CRYWIN n=1945 p=0.040 state=none level=-36.7
+[ 996650] CRYWIN n=1946 p=0.034 state=none level=-36.3
+[ 997159] CRYWIN n=1947 p=0.011 state=none level=-59.0
+[ 997675] CRYWIN n=1948 p=0.041 state=none level=-61.5
+[ 998187] CRYWIN n=1949 p=0.049 state=none level=-61.7
+[ 998699] CRYWIN n=1950 p=0.055 state=none level=-60.9
+[ 999211] CRYWIN n=1951 p=0.050 state=none level=-64.2
+[ 999719] CRYWIN n=1952 p=0.112 state=none level=-58.7
+[1000235] CRYWIN n=1953 p=0.095 state=none level=-59.4
+[1000747] CRYWIN n=1954 p=0.067 state=none level=-53.9
+[1001259] CRYWIN n=1955 p=0.057 state=none level=-60.1
+[1001771] CRYWIN n=1956 p=0.022 state=none level=-66.1
+[1002280] CRYWIN n=1957 p=0.099 state=none level=-58.2
+[1002796] CRYWIN n=1958 p=0.133 state=none level=-58.4
+[1003308] CRYWIN n=1959 p=0.107 state=none level=-55.5
+[1003819] CRYWIN n=1960 p=0.038 state=none level=-41.3
+[1004332] CRYWIN n=1961 p=0.939 state=possible level=-32.7
+[1004840] CRYWIN n=1962 p=0.914 state=possible level=-33.6
+[1005356] CRYWIN n=1963 p=0.967 state=possible level=-33.5
+[1005868] CRYWIN n=1964 p=0.979 state=crying level=-33.3
+[1005881] CRYEVT id=9-28 t_ms=1005881 type=cry_start value=0.98
+[1006379] CRYWIN n=1965 p=0.984 state=crying level=-30.8
+[1006892] CRYWIN n=1966 p=0.980 state=crying level=-33.8
+[1007401] CRYWIN n=1967 p=0.772 state=crying level=-32.2
+[1007918] CRYWIN n=1968 p=0.367 state=crying level=-37.5
+[1008429] CRYWIN n=1969 p=0.478 state=crying level=-60.1
+[1008939] CRYWIN n=1970 p=0.531 state=crying level=-62.9
+[1009453] CRYWIN n=1971 p=0.747 state=crying level=-59.5
+[1009961] CRYWIN n=1972 p=0.105 state=crying level=-61.8
+[1010477] CRYWIN n=1973 p=0.074 state=crying level=-61.4
+[1010989] CRYWIN n=1974 p=0.093 state=crying level=-57.5
+[1011499] CRYWIN n=1975 p=0.075 state=none level=-58.1
+[1012013] CRYWIN n=1976 p=0.058 state=none level=-58.3
+[1012525] CRYWIN n=1977 p=0.128 state=none level=-55.5
+[1013037] CRYWIN n=1978 p=0.142 state=none level=-60.2
+[1013549] CRYWIN n=1979 p=0.158 state=none level=-61.5
+[1014059] CRYWIN n=1980 p=0.200 state=none level=-63.1
+[1014574] CRYWIN n=1981 p=0.150 state=none level=-63.1
+[1015086] CRYWIN n=1982 p=0.076 state=none level=-40.3
+[1015598] CRYWIN n=1983 p=0.355 state=none level=-33.1
+[1016110] CRYWIN n=1984 p=0.627 state=possible level=-31.5
+[1016619] CRYWIN n=1985 p=0.808 state=possible level=-48.1
+[1017134] CRYWIN n=1986 p=0.531 state=none level=-37.4
+[1017646] CRYWIN n=1987 p=0.525 state=none level=-35.9
+[1018158] CRYWIN n=1988 p=0.019 state=none level=-47.5
+[1018670] CRYWIN n=1989 p=0.032 state=none level=-34.9
+[1019179] CRYWIN n=1990 p=0.102 state=none level=-56.8
+[1019695] CRYWIN n=1991 p=0.026 state=none level=-64.5
+[1020207] CRYWIN n=1992 p=0.031 state=none level=-60.9
+[1020719] CRYWIN n=1993 p=0.054 state=none level=-65.4
+[1021231] CRYWIN n=1994 p=0.044 state=none level=-64.7
+[1021501] EVT id=9-29 t_ms=1021501 type=cry_end value=0.98
+[1021740] CRYWIN n=1995 p=0.056 state=none level=-65.9
+[1022255] CRYWIN n=1996 p=0.049 state=none level=-64.4
+[1022767] CRYWIN n=1997 p=0.037 state=none level=-63.9
+[1023279] CRYWIN n=1998 p=0.031 state=none level=-61.8
+[1023794] CRYWIN n=1999 p=0.032 state=none level=-62.2
+[1024300] CRYWIN n=2000 p=0.039 state=none level=-64.0
+[1024816] CRYWIN n=2001 p=0.041 state=none level=-63.2
+[1025328] CRYWIN n=2002 p=0.045 state=none level=-60.5
+[1025839] CRYWIN n=2003 p=0.036 state=none level=-43.5
+[1026352] CRYWIN n=2004 p=0.326 state=none level=-38.2
+[1026860] CRYWIN n=2005 p=0.918 state=possible level=-37.9
+[1027376] CRYWIN n=2006 p=0.927 state=possible level=-32.6
+[1027888] CRYWIN n=2007 p=0.986 state=possible level=-38.7
+[1028399] CRYWIN n=2008 p=0.956 state=crying level=-37.9
+[1028401] CRYEVT id=9-30 t_ms=1028401 type=cry_start value=0.96
+[1028912] CRYWIN n=2009 p=0.995 state=crying level=-38.3
+[1029421] CRYWIN n=2010 p=0.963 state=crying level=-42.2
+[1029937] CRYWIN n=2011 p=0.985 state=crying level=-35.9
+[1030449] CRYWIN n=2012 p=0.994 state=crying level=-51.8
+[1030959] CRYWIN n=2013 p=0.962 state=crying level=-63.0
+[1031473] CRYWIN n=2014 p=0.898 state=crying level=-63.5
+[1031981] CRYWIN n=2015 p=0.035 state=crying level=-55.7
+[1032497] CRYWIN n=2016 p=0.070 state=crying level=-57.7
+[1033009] CRYWIN n=2017 p=0.051 state=crying level=-62.2
+[1033519] CRYWIN n=2018 p=0.037 state=none level=-63.0
+[1034033] CRYWIN n=2019 p=0.086 state=none level=-60.2
+[1034545] CRYWIN n=2020 p=0.057 state=none level=-60.0
+[1035057] CRYWIN n=2021 p=0.059 state=none level=-64.1
+[1035570] CRYWIN n=2022 p=0.054 state=none level=-62.9
+[1036079] CRYWIN n=2023 p=0.067 state=none level=-63.8
+[1036594] CRYWIN n=2024 p=0.033 state=none level=-63.5
+[1037106] CRYWIN n=2025 p=0.044 state=none level=-61.5
+[1037618] CRYWIN n=2026 p=0.040 state=none level=-61.3
+[1038130] CRYWIN n=2027 p=0.044 state=none level=-61.3
+[1038639] CRYWIN n=2028 p=0.084 state=none level=-60.6
+[1039154] CRYWIN n=2029 p=0.071 state=none level=-42.5
+[1039666] CRYWIN n=2030 p=0.480 state=none level=-44.8
+[1040178] CRYWIN n=2031 p=0.212 state=none level=-43.1
+[1040691] CRYWIN n=2032 p=0.060 state=none level=-50.0
+[1041199] CRYWIN n=2033 p=0.010 state=none level=-54.5
+[1041715] CRYWIN n=2034 p=0.014 state=none level=-44.0
+[1042227] CRYWIN n=2035 p=0.024 state=none level=-46.8
+[1042740] CRYWIN n=2036 p=0.044 state=none level=-43.0
+[1043251] CRYWIN n=2037 p=0.022 state=none level=-43.9
+[1043521] EVT id=9-31 t_ms=1043521 type=cry_end value=0.99
+[1043760] CRYWIN n=2038 p=0.022 state=none level=-43.7
+[1044275] CRYWIN n=2039 p=0.035 state=none level=-57.2
+[1044787] CRYWIN n=2040 p=0.142 state=none level=-60.6
+[1045299] CRYWIN n=2041 p=0.035 state=none level=-62.0
+[1045812] CRYWIN n=2042 p=0.021 state=none level=-64.6
+[1046320] CRYWIN n=2043 p=0.027 state=none level=-65.0
+[1046836] CRYWIN n=2044 p=0.020 state=none level=-65.2
+[1047348] CRYWIN n=2045 p=0.019 state=none level=-65.7
+[1047859] CRYWIN n=2046 p=0.020 state=none level=-66.4
+[1048372] CRYWIN n=2047 p=0.017 state=none level=-62.9
+[1048881] CRYWIN n=2048 p=0.017 state=none level=-56.7
+[1049396] CRYWIN n=2049 p=0.022 state=none level=-55.3
+[1049908] CRYWIN n=2050 p=0.022 state=none level=-57.9
+[1050419] CRYWIN n=2051 p=0.024 state=none level=-66.5
+[1050932] CRYWIN n=2052 p=0.021 state=none level=-64.9
+[1051441] CRYWIN n=2053 p=0.427 state=none level=-38.5
+[1051957] CRYWIN n=2054 p=0.859 state=possible level=-33.6
+[1052469] CRYWIN n=2055 p=0.980 state=possible level=-36.5
+[1052979] CRYWIN n=2056 p=0.968 state=possible level=-32.5
+[1053493] CRYWIN n=2057 p=0.990 state=crying level=-37.5
+[1053501] CRYEVT id=9-32 t_ms=1053501 type=cry_start value=0.99
+[1054005] CRYWIN n=2058 p=0.986 state=crying level=-32.7
+[1054517] CRYWIN n=2059 p=0.971 state=crying level=-36.6
+[1055029] CRYWIN n=2060 p=0.918 state=crying level=-33.4
+[1055539] CRYWIN n=2061 p=0.958 state=crying level=-46.9
+[1056053] CRYWIN n=2062 p=0.925 state=crying level=-43.5
+[1056565] CRYWIN n=2063 p=0.918 state=crying level=-40.1
+[1057078] CRYWIN n=2064 p=0.970 state=crying level=-47.1
+[1057590] CRYWIN n=2065 p=0.945 state=crying level=-65.6
+[1058099] CRYWIN n=2066 p=0.356 state=crying level=-66.2
+[1058614] CRYWIN n=2067 p=0.022 state=crying level=-65.5
+[1059126] CRYWIN n=2068 p=0.027 state=crying level=-65.1
+[1059638] CRYWIN n=2069 p=0.022 state=none level=-58.1
+[1060150] CRYWIN n=2070 p=0.034 state=none level=-60.5
+[1060659] CRYWIN n=2071 p=0.028 state=none level=-64.4
+[1061174] CRYWIN n=2072 p=0.022 state=none level=-63.6
+[1061686] CRYWIN n=2073 p=0.035 state=none level=-58.0
+[1062198] CRYWIN n=2074 p=0.030 state=none level=-55.0
+[1062711] CRYWIN n=2075 p=0.027 state=none level=-59.8
+[1063220] CRYWIN n=2076 p=0.024 state=none level=-61.2
+[1063735] CRYWIN n=2077 p=0.048 state=none level=-62.7
+[1064247] CRYWIN n=2078 p=0.179 state=none level=-50.7
+[1064759] CRYWIN n=2079 p=0.239 state=none level=-45.6
+[1065271] CRYWIN n=2080 p=0.065 state=none level=-42.6
+[1065780] CRYWIN n=2081 p=0.048 state=none level=-40.6
+[1066295] CRYWIN n=2082 p=0.049 state=none level=-40.5
+[1066807] CRYWIN n=2083 p=0.075 state=none level=-40.3
+[1067319] CRYWIN n=2084 p=0.055 state=none level=-40.4
+[1067832] CRYWIN n=2085 p=0.032 state=none level=-40.2
+[1068340] CRYWIN n=2086 p=0.044 state=none level=-41.4
+[1068856] CRYWIN n=2087 p=0.057 state=none level=-43.1
+[1069368] CRYWIN n=2088 p=0.193 state=none level=-43.2
+[1069658] EVT id=9-33 t_ms=1069641 type=cry_end value=0.99
+[1069879] CRYWIN n=2089 p=0.094 state=none level=-42.0
+[1070392] CRYWIN n=2090 p=0.019 state=none level=-44.9
+[1070901] CRYWIN n=2091 p=0.022 state=none level=-56.4
+[1071416] CRYWIN n=2092 p=0.007 state=none level=-63.6
+[1071928] CRYWIN n=2093 p=0.029 state=none level=-63.7
+[1072439] CRYWIN n=2094 p=0.019 state=none level=-64.2
+[1072953] CRYWIN n=2095 p=0.024 state=none level=-65.2
+[1073461] CRYWIN n=2096 p=0.025 state=none level=-63.6
+[1073977] CRYWIN n=2097 p=0.022 state=none level=-64.8
+[1074489] CRYWIN n=2098 p=0.024 state=none level=-61.3
+[1074999] CRYWIN n=2099 p=0.028 state=none level=-65.5
+[1075513] CRYWIN n=2100 p=0.020 state=none level=-65.7
+[1076025] CRYWIN n=2101 p=0.016 state=none level=-65.1
+[1076537] CRYWIN n=2102 p=0.022 state=none level=-62.8
+[1077049] CRYWIN n=2103 p=0.024 state=none level=-65.1
+[1077559] CRYWIN n=2104 p=0.019 state=none level=-65.3
+[1078074] CRYWIN n=2105 p=0.018 state=none level=-40.1
+[1078586] CRYWIN n=2106 p=0.019 state=none level=-35.0
+[1079098] CRYWIN n=2107 p=0.041 state=none level=-35.2
+[1079610] CRYWIN n=2108 p=0.052 state=none level=-38.3
+[1080119] CRYWIN n=2109 p=0.028 state=none level=-36.9
+[1080634] CRYWIN n=2110 p=0.023 state=none level=-36.8
+[1081146] CRYWIN n=2111 p=0.015 state=none level=-36.0
+[1081659] CRYWIN n=2112 p=0.009 state=none level=-39.5
+[1082170] CRYWIN n=2113 p=0.045 state=none level=-55.5
+[1082679] CRYWIN n=2114 p=0.025 state=none level=-62.6
+[1083194] CRYWIN n=2115 p=0.039 state=none level=-64.7
+[1083707] CRYWIN n=2116 p=0.026 state=none level=-59.4
+[1084219] CRYWIN n=2117 p=0.037 state=none level=-62.5
+[1084731] CRYWIN n=2118 p=0.030 state=none level=-60.0
+[1085239] CRYWIN n=2119 p=0.024 state=none level=-58.9
+[1085755] CRYWIN n=2120 p=0.031 state=none level=-63.2
+[1086267] CRYWIN n=2121 p=0.033 state=none level=-62.2
+[1086779] CRYWIN n=2122 p=0.027 state=none level=-60.3
+[1087291] CRYWIN n=2123 p=0.028 state=none level=-60.5
+[1087800] CRYWIN n=2124 p=0.018 state=none level=-60.4
+[1088315] CRYWIN n=2125 p=0.013 state=none level=-60.7
+[1088827] CRYWIN n=2126 p=0.018 state=none level=-64.7
+[1089339] CRYWIN n=2127 p=0.020 state=none level=-64.6
+[1089852] CRYWIN n=2128 p=0.021 state=none level=-63.3
+[1090360] CRYWIN n=2129 p=0.224 state=none level=-37.8
+[1090876] CRYWIN n=2130 p=0.678 state=possible level=-33.0
+[1091388] CRYWIN n=2131 p=0.623 state=possible level=-35.7
+[1091899] CRYWIN n=2132 p=0.927 state=possible level=-33.2
+[1092412] CRYWIN n=2133 p=0.978 state=crying level=-36.5
+[1092421] CRYEVT id=9-34 t_ms=1092421 type=cry_start value=0.98
+[1092921] CRYWIN n=2134 p=0.961 state=crying level=-33.3
+[1093440] CRYWIN n=2135 p=0.966 state=crying level=-43.2
+[1093948] CRYWIN n=2136 p=0.957 state=crying level=-33.1
+[1094459] CRYWIN n=2137 p=0.988 state=crying level=-42.6
+[1094973] CRYWIN n=2138 p=0.977 state=crying level=-36.8
+[1095481] CRYWIN n=2139 p=0.982 state=crying level=-48.9
+[1095997] CRYWIN n=2140 p=0.944 state=crying level=-37.6
+[1096509] CRYWIN n=2141 p=0.957 state=crying level=-38.5
+[1097019] CRYWIN n=2142 p=0.974 state=crying level=-43.5
+[1097533] CRYWIN n=2143 p=0.975 state=crying level=-44.9
+[1098045] CRYWIN n=2144 p=0.962 state=crying level=-39.7
+[1098557] CRYWIN n=2145 p=0.856 state=crying level=-65.8
+[1099069] CRYWIN n=2146 p=0.657 state=crying level=-63.2
+[1099579] CRYWIN n=2147 p=0.557 state=crying level=-62.5
+[1100094] CRYWIN n=2148 p=0.037 state=crying level=-62.4
+[1100606] CRYWIN n=2149 p=0.024 state=crying level=-63.5
+[1101118] CRYWIN n=2150 p=0.022 state=none level=-64.3
+[1101630] CRYWIN n=2151 p=0.027 state=none level=-64.0
+[1102139] CRYWIN n=2152 p=0.033 state=none level=-64.9
+[1102654] CRYWIN n=2153 p=0.029 state=none level=-63.9
+[1103166] CRYWIN n=2154 p=0.032 state=none level=-63.1
+[1103678] CRYWIN n=2155 p=0.027 state=none level=-63.1
+[1104190] CRYWIN n=2156 p=0.022 state=none level=-64.8
+[1104699] CRYWIN n=2157 p=0.029 state=none level=-42.1
+[1105215] CRYWIN n=2158 p=0.035 state=none level=-38.1
+[1105727] CRYWIN n=2159 p=0.069 state=none level=-44.9
+[1106239] CRYWIN n=2160 p=0.103 state=none level=-37.4
+[1106751] CRYWIN n=2161 p=0.042 state=none level=-36.9
+[1107259] CRYWIN n=2162 p=0.075 state=none level=-35.1
+[1107775] CRYWIN n=2163 p=0.443 state=none level=-33.4
+[1108287] CRYWIN n=2164 p=0.891 state=possible level=-36.3
+[1108799] CRYWIN n=2165 p=0.952 state=possible level=-44.5
+[1109311] CRYWIN n=2166 p=0.931 state=possible level=-35.8
+[1109820] CRYWIN n=2167 p=0.870 state=crying level=-34.1
+[1110336] CRYWIN n=2168 p=0.642 state=crying level=-36.2
+[1110848] CRYWIN n=2169 p=0.560 state=crying level=-39.1
+[1111359] CRYWIN n=2170 p=0.864 state=crying level=-33.4
+[1111872] CRYWIN n=2171 p=0.876 state=crying level=-37.8
+[1112380] CRYWIN n=2172 p=0.492 state=crying level=-58.7
+[1112896] CRYWIN n=2173 p=0.749 state=crying level=-53.8
+[1113408] CRYWIN n=2174 p=0.089 state=crying level=-57.1
+[1113919] CRYWIN n=2175 p=0.096 state=crying level=-53.6
+[1114432] CRYWIN n=2176 p=0.077 state=crying level=-56.9
+[1114941] CRYWIN n=2177 p=0.051 state=none level=-54.8
+[1115456] CRYWIN n=2178 p=0.047 state=none level=-55.9
+[1115969] CRYWIN n=2179 p=0.027 state=none level=-57.6
+[1116479] CRYWIN n=2180 p=0.039 state=none level=-61.6
+[1116993] CRYWIN n=2181 p=0.040 state=none level=-63.4
+[1117501] CRYWIN n=2182 p=0.030 state=none level=-65.6
+[1118017] CRYWIN n=2183 p=0.021 state=none level=-64.6
+[1118529] CRYWIN n=2184 p=0.044 state=none level=-57.9
+[1119039] CRYWIN n=2185 p=0.240 state=none level=-37.5
+[1119553] CRYWIN n=2186 p=0.245 state=none level=-40.7
+[1120065] CRYWIN n=2187 p=0.454 state=none level=-47.2
+[1120577] CRYWIN n=2188 p=0.796 state=possible level=-33.0
+[1121090] CRYWIN n=2189 p=0.976 state=possible level=-33.5
+[1121599] CRYWIN n=2190 p=0.864 state=possible level=-35.3
+[1122114] CRYWIN n=2191 p=0.815 state=crying level=-42.1
+[1122626] CRYWIN n=2192 p=0.477 state=crying level=-41.3
+[1123138] CRYWIN n=2193 p=0.728 state=crying level=-41.7
+[1123650] CRYWIN n=2194 p=0.780 state=crying level=-65.7
+[1124159] CRYWIN n=2195 p=0.801 state=crying level=-65.7
+[1124674] CRYWIN n=2196 p=0.028 state=crying level=-61.8
+[1125186] CRYWIN n=2197 p=0.032 state=crying level=-51.2
+[1125698] CRYWIN n=2198 p=0.022 state=crying level=-60.3
+[1126210] CRYWIN n=2199 p=0.024 state=none level=-58.7
+[1126719] CRYWIN n=2200 p=0.027 state=none level=-63.7
+[1127235] CRYWIN n=2201 p=0.030 state=none level=-65.6
+[1127748] CRYWIN n=2202 p=0.021 state=none level=-65.5
+[1128259] CRYWIN n=2203 p=0.027 state=none level=-62.9
+[1128771] CRYWIN n=2204 p=0.033 state=none level=-63.6
+[1129280] CRYWIN n=2205 p=0.035 state=none level=-63.6
+[1129795] CRYWIN n=2206 p=0.236 state=none level=-33.6
+[1130307] CRYWIN n=2207 p=0.142 state=none level=-31.7
+[1130819] CRYWIN n=2208 p=0.822 state=possible level=-36.1
+[1131331] CRYWIN n=2209 p=0.746 state=possible level=-31.1
+[1131840] CRYWIN n=2210 p=0.880 state=possible level=-36.9
+[1132356] CRYWIN n=2211 p=0.414 state=none level=-34.7
+[1132868] CRYWIN n=2212 p=0.537 state=none level=-36.3
+[1133379] CRYWIN n=2213 p=0.982 state=crying level=-36.3
+[1133892] CRYWIN n=2214 p=0.855 state=crying level=-33.8
+[1134400] CRYWIN n=2215 p=0.986 state=crying level=-38.1
+[1134916] CRYWIN n=2216 p=0.933 state=crying level=-32.7
+[1135428] CRYWIN n=2217 p=0.883 state=crying level=-38.3
+[1135939] CRYWIN n=2218 p=0.860 state=crying level=-32.9
+[1136452] CRYWIN n=2219 p=0.836 state=crying level=-36.0
+[1136961] CRYWIN n=2220 p=0.956 state=crying level=-38.3
+[1137477] CRYWIN n=2221 p=0.753 state=crying level=-34.2
+[1137989] CRYWIN n=2222 p=0.933 state=crying level=-52.6
+[1138499] CRYWIN n=2223 p=0.721 state=crying level=-62.8
+[1139013] CRYWIN n=2224 p=0.570 state=crying level=-64.6
+[1139521] CRYWIN n=2225 p=0.016 state=crying level=-65.0
+[1140037] CRYWIN n=2226 p=0.016 state=crying level=-64.8
+[1140549] CRYWIN n=2227 p=0.019 state=none level=-65.2
+[1141059] CRYWIN n=2228 p=0.033 state=none level=-64.6
+[1141573] CRYWIN n=2229 p=0.037 state=none level=-64.5
+[1142085] CRYWIN n=2230 p=0.031 state=none level=-61.9
+[1142597] CRYWIN n=2231 p=0.030 state=none level=-61.4
+[1143110] CRYWIN n=2232 p=0.031 state=none level=-64.7
+[1143619] CRYWIN n=2233 p=0.025 state=none level=-64.3
+[1144134] CRYWIN n=2234 p=0.038 state=none level=-43.4
+[1144646] CRYWIN n=2235 p=0.033 state=none level=-36.7
+[1145158] CRYWIN n=2236 p=0.028 state=none level=-36.9
+[1145670] CRYWIN n=2237 p=0.015 state=none level=-47.5
+[1146179] CRYWIN n=2238 p=0.010 state=none level=-57.7
+[1146694] CRYWIN n=2239 p=0.025 state=none level=-35.6
+[1147206] CRYWIN n=2240 p=0.053 state=none level=-34.6
+[1147718] CRYWIN n=2241 p=0.025 state=none level=-36.6
+[1148231] CRYWIN n=2242 p=0.024 state=none level=-51.8
+[1148739] CRYWIN n=2243 p=0.028 state=none level=-36.2
+[1149255] CRYWIN n=2244 p=0.147 state=none level=-35.8
+[1149767] CRYWIN n=2245 p=0.031 state=none level=-40.1
+[1150279] CRYWIN n=2246 p=0.011 state=none level=-35.7
+[1150561] EVT id=9-35 t_ms=1150561 type=cry_end value=0.99
+[1150791] CRYWIN n=2247 p=0.031 state=none level=-45.4
+[1151300] CRYWIN n=2248 p=0.035 state=none level=-44.5
+[1151815] CRYWIN n=2249 p=0.037 state=none level=-38.8
+[1152327] CRYWIN n=2250 p=0.028 state=none level=-38.9
+[1152839] CRYWIN n=2251 p=0.021 state=none level=-61.3
+[1153352] CRYWIN n=2252 p=0.019 state=none level=-62.7
+[1153860] CRYWIN n=2253 p=0.055 state=none level=-60.7
+[1154376] CRYWIN n=2254 p=0.091 state=none level=-62.3
+[1154888] CRYWIN n=2255 p=0.079 state=none level=-62.0
+[1155399] CRYWIN n=2256 p=0.080 state=none level=-62.2
+[1155912] CRYWIN n=2257 p=0.099 state=none level=-65.2
+[1156421] CRYWIN n=2258 p=0.044 state=none level=-65.0
+[1156936] CRYWIN n=2259 p=0.041 state=none level=-65.7
+[1157448] CRYWIN n=2260 p=0.031 state=none level=-65.8
+[1157959] CRYWIN n=2261 p=0.028 state=none level=-65.9
+[1158472] CRYWIN n=2262 p=0.022 state=none level=-66.0
+[1158981] CRYWIN n=2263 p=0.026 state=none level=-64.2
+[1159497] CRYWIN n=2264 p=0.051 state=none level=-58.4
+[1160009] CRYWIN n=2265 p=0.023 state=none level=-37.7
+[1160519] CRYWIN n=2266 p=0.035 state=none level=-39.6
+[1161033] CRYWIN n=2267 p=0.030 state=none level=-59.4
+[1161545] CRYWIN n=2268 p=0.012 state=none level=-57.3
+[1162057] CRYWIN n=2269 p=0.026 state=none level=-55.6
+[1162569] CRYWIN n=2270 p=0.026 state=none level=-55.6
+[1163079] CRYWIN n=2271 p=0.035 state=none level=-57.6
+[1163593] CRYWIN n=2272 p=0.032 state=none level=-61.4
+[1164106] CRYWIN n=2273 p=0.018 state=none level=-64.1
+[1164618] CRYWIN n=2274 p=0.040 state=none level=-61.1
+[1165130] CRYWIN n=2275 p=0.113 state=none level=-61.4
+[1165639] CRYWIN n=2276 p=0.043 state=none level=-65.6
+[1166154] CRYWIN n=2277 p=0.031 state=none level=-66.0
+[1166666] CRYWIN n=2278 p=0.020 state=none level=-65.5
+[1167178] CRYWIN n=2279 p=0.019 state=none level=-66.0
+[1167690] CRYWIN n=2280 p=0.019 state=none level=-65.9
+[1168199] CRYWIN n=2281 p=0.020 state=none level=-65.0
+[1168714] CRYWIN n=2282 p=0.038 state=none level=-61.4
+[1169226] CRYWIN n=2283 p=0.026 state=none level=-61.8
+[1169738] CRYWIN n=2284 p=0.037 state=none level=-59.9
+[1170251] CRYWIN n=2285 p=0.029 state=none level=-36.6
+[1170759] CRYWIN n=2286 p=0.026 state=none level=-33.7
+[1171275] CRYWIN n=2287 p=0.010 state=none level=-34.6
+[1171787] CRYWIN n=2288 p=0.011 state=none level=-34.6
+[1172299] CRYWIN n=2289 p=0.007 state=none level=-34.6
+[1172811] CRYWIN n=2290 p=0.008 state=none level=-35.5
+[1173320] CRYWIN n=2291 p=0.007 state=none level=-35.2
+[1173835] CRYWIN n=2292 p=0.004 state=none level=-34.7
+[1174347] CRYWIN n=2293 p=0.002 state=none level=-35.7
+[1174859] CRYWIN n=2294 p=0.003 state=none level=-35.8
+[1175372] CRYWIN n=2295 p=0.026 state=none level=-41.3
+[1175880] CRYWIN n=2296 p=0.006 state=none level=-65.1
+[1176396] CRYWIN n=2297 p=0.006 state=none level=-66.6
+[1176908] CRYWIN n=2298 p=0.015 state=none level=-62.5
+[1177419] CRYWIN n=2299 p=0.026 state=none level=-64.6
+[1177932] CRYWIN n=2300 p=0.021 state=none level=-65.0
+[1178441] CRYWIN n=2301 p=0.020 state=none level=-65.6
+[1178956] CRYWIN n=2302 p=0.019 state=none level=-63.5
+[1179468] CRYWIN n=2303 p=0.028 state=none level=-63.6
+[1179979] CRYWIN n=2304 p=0.024 state=none level=-61.7
+[1180493] CRYWIN n=2305 p=0.019 state=none level=-63.0
+[1181001] CRYWIN n=2306 p=0.029 state=none level=-66.2
+[1181517] CRYWIN n=2307 p=0.021 state=none level=-65.9
+[1182029] CRYWIN n=2308 p=0.014 state=none level=-65.9
+[1182539] CRYWIN n=2309 p=0.018 state=none level=-66.8
+[1183053] CRYWIN n=2310 p=0.018 state=none level=-66.7
+[1183565] CRYWIN n=2311 p=0.020 state=none level=-64.9
+[1184077] CRYWIN n=2312 p=0.024 state=none level=-66.1
+[1184589] CRYWIN n=2313 p=0.023 state=none level=-66.5
+[1185099] CRYWIN n=2314 p=0.021 state=none level=-66.1
+[1185614] CRYWIN n=2315 p=0.020 state=none level=-64.9
+[1186126] CRYWIN n=2316 p=0.021 state=none level=-66.0
+[1186638] CRYWIN n=2317 p=0.022 state=none level=-65.8
+[1187150] CRYWIN n=2318 p=0.044 state=none level=-62.7
+[1187659] CRYWIN n=2319 p=0.062 state=none level=-61.1
+[1188174] CRYWIN n=2320 p=0.056 state=none level=-66.4
+[1188686] CRYWIN n=2321 p=0.061 state=none level=-66.3
+[1189198] CRYWIN n=2322 p=0.026 state=none level=-66.4
+[1189710] CRYWIN n=2323 p=0.020 state=none level=-66.9
+[1190219] CRYWIN n=2324 p=0.021 state=none level=-66.8
+[1190734] CRYWIN n=2325 p=0.019 state=none level=-66.9
+[1191247] CRYWIN n=2326 p=0.020 state=none level=-66.1
+[1191759] CRYWIN n=2327 p=0.017 state=none level=-66.7
+[1192271] CRYWIN n=2328 p=0.024 state=none level=-65.5
+[1192779] CRYWIN n=2329 p=0.033 state=none level=-65.6
+[1193295] CRYWIN n=2330 p=0.030 state=none level=-62.9
+[1193807] CRYWIN n=2331 p=0.030 state=none level=-64.2
+[1194319] CRYWIN n=2332 p=0.071 state=none level=-51.1
+[1194831] CRYWIN n=2333 p=0.862 state=possible level=-34.2
+[1195340] CRYWIN n=2334 p=0.988 state=possible level=-33.7
+[1195855] CRYWIN n=2335 p=0.945 state=possible level=-35.5
+[1196368] CRYWIN n=2336 p=0.805 state=crying level=-35.8
+[1196381] CRYEVT id=9-36 t_ms=1196381 type=cry_start value=0.81
+[1196879] CRYWIN n=2337 p=0.899 state=crying level=-35.4
+[1197392] CRYWIN n=2338 p=0.895 state=crying level=-35.1
+[1197900] CRYWIN n=2339 p=0.856 state=crying level=-39.4
+[1198416] CRYWIN n=2340 p=0.971 state=crying level=-47.1
+[1198928] CRYWIN n=2341 p=0.889 state=crying level=-64.3
+[1199439] CRYWIN n=2342 p=0.770 state=crying level=-66.3
+[1199952] CRYWIN n=2343 p=0.138 state=crying level=-60.3
+[1200461] CRYWIN n=2344 p=0.036 state=crying level=-62.3
+[1200976] CRYWIN n=2345 p=0.024 state=crying level=-62.0
+[1201488] CRYWIN n=2346 p=0.033 state=none level=-65.2
+[1201999] CRYWIN n=2347 p=0.028 state=none level=-63.0
+[1202513] CRYWIN n=2348 p=0.021 state=none level=-60.1
+[1203021] CRYWIN n=2349 p=0.032 state=none level=-63.6
+[1203537] CRYWIN n=2350 p=0.035 state=none level=-62.4
+[1204049] CRYWIN n=2351 p=0.026 state=none level=-62.2
+[1204559] CRYWIN n=2352 p=0.018 state=none level=-58.5
+[1205073] CRYWIN n=2353 p=0.019 state=none level=-60.3
+[1205585] CRYWIN n=2354 p=0.018 state=none level=-55.1
+[1206097] CRYWIN n=2355 p=0.028 state=none level=-39.5
+[1206609] CRYWIN n=2356 p=0.033 state=none level=-49.5
+[1207119] CRYWIN n=2357 p=0.078 state=none level=-35.9
+[1207634] CRYWIN n=2358 p=0.886 state=possible level=-35.1
+[1208146] CRYWIN n=2359 p=0.920 state=possible level=-35.9
+[1208658] CRYWIN n=2360 p=0.916 state=possible level=-56.2
+[1209170] CRYWIN n=2361 p=0.855 state=crying level=-38.4
+[1209679] CRYWIN n=2362 p=0.675 state=crying level=-35.6
+[1210194] CRYWIN n=2363 p=0.857 state=crying level=-36.3
+[1210706] CRYWIN n=2364 p=0.974 state=crying level=-37.2
+[1211218] CRYWIN n=2365 p=0.969 state=crying level=-59.2
+[1211730] CRYWIN n=2366 p=0.945 state=crying level=-38.4
+[1212239] CRYWIN n=2367 p=0.962 state=crying level=-33.7
+[1212755] CRYWIN n=2368 p=0.764 state=crying level=-35.7
+[1213267] CRYWIN n=2369 p=0.948 state=crying level=-49.0
+[1213779] CRYWIN n=2370 p=0.987 state=crying level=-43.3
+[1214291] CRYWIN n=2371 p=0.989 state=crying level=-64.0
+[1214799] CRYWIN n=2372 p=0.501 state=crying level=-67.5
+[1215315] CRYWIN n=2373 p=0.395 state=crying level=-64.1
+[1215827] CRYWIN n=2374 p=0.032 state=crying level=-62.7
+[1216339] CRYWIN n=2375 p=0.030 state=none level=-67.1
+[1216851] CRYWIN n=2376 p=0.027 state=none level=-58.5
+[1217360] CRYWIN n=2377 p=0.027 state=none level=-61.8
+[1217876] CRYWIN n=2378 p=0.029 state=none level=-65.7
+[1218388] CRYWIN n=2379 p=0.025 state=none level=-66.8
+[1218899] CRYWIN n=2380 p=0.031 state=none level=-66.1
+[1219412] CRYWIN n=2381 p=0.034 state=none level=-64.0
+[1219920] CRYWIN n=2382 p=0.036 state=none level=-66.1
+[1220436] CRYWIN n=2383 p=0.066 state=none level=-58.0
+[1220948] CRYWIN n=2384 p=0.511 state=none level=-31.6
+[1221459] CRYWIN n=2385 p=0.835 state=possible level=-37.1
+[1221972] CRYWIN n=2386 p=0.814 state=possible level=-31.2
+[1222481] CRYWIN n=2387 p=0.774 state=possible level=-40.1
+[1222996] CRYWIN n=2388 p=0.865 state=crying level=-33.4
+[1223509] CRYWIN n=2389 p=0.950 state=crying level=-60.9
+[1224019] CRYWIN n=2390 p=0.953 state=crying level=-38.2
+[1224533] CRYWIN n=2391 p=0.988 state=crying level=-56.1
+[1225041] CRYWIN n=2392 p=0.989 state=crying level=-34.5
+[1225557] CRYWIN n=2393 p=0.992 state=crying level=-56.3
+[1226069] CRYWIN n=2394 p=0.987 state=crying level=-42.6
+[1226579] CRYWIN n=2395 p=0.991 state=crying level=-39.2
+[1227093] CRYWIN n=2396 p=0.978 state=crying level=-34.0
+[1227605] CRYWIN n=2397 p=0.817 state=crying level=-40.0
+[1228117] CRYWIN n=2398 p=0.846 state=crying level=-37.9
+[1228630] CRYWIN n=2399 p=0.868 state=crying level=-66.8
+[1229139] CRYWIN n=2400 p=0.867 state=crying level=-64.9
+[1229654] CRYWIN n=2401 p=0.820 state=crying level=-65.9
+[1230166] CRYWIN n=2402 p=0.034 state=crying level=-66.1
+[1230678] CRYWIN n=2403 p=0.023 state=crying level=-66.6
+[1231190] CRYWIN n=2404 p=0.021 state=crying level=-65.9
+[1231699] CRYWIN n=2405 p=0.021 state=none level=-65.2
+[1232214] CRYWIN n=2406 p=0.018 state=none level=-65.6
+[1232728] CRYWIN n=2407 p=0.017 state=none level=-65.1
+[1233238] CRYWIN n=2408 p=0.019 state=none level=-64.3
+[1233750] CRYWIN n=2409 p=0.019 state=none level=-65.3
+[1234259] CRYWIN n=2410 p=0.016 state=none level=-65.6
+[1234775] CRYWIN n=2411 p=0.020 state=none level=-63.2
+[1235287] CRYWIN n=2412 p=0.032 state=none level=-58.3
+[1235799] CRYWIN n=2413 p=0.044 state=none level=-56.7
+[1236311] CRYWIN n=2414 p=0.033 state=none level=-52.8
+[1236820] CRYWIN n=2415 p=0.040 state=none level=-44.8
+[1237335] CRYWIN n=2416 p=0.032 state=none level=-44.2
+[1237847] CRYWIN n=2417 p=0.017 state=none level=-44.7
+[1238359] CRYWIN n=2418 p=0.014 state=none level=-43.2
+[1238871] CRYWIN n=2419 p=0.024 state=none level=-40.2
+[1239380] CRYWIN n=2420 p=0.175 state=none level=-39.4
+[1239896] CRYWIN n=2421 p=0.203 state=none level=-38.5
+[1240408] CRYWIN n=2422 p=0.152 state=none level=-38.1
+[1240919] CRYWIN n=2423 p=0.222 state=none level=-43.8
+[1241432] CRYWIN n=2424 p=0.009 state=none level=-64.4
+[1241701] EVT id=9-37 t_ms=1241701 type=cry_end value=0.99
+[1241940] CRYWIN n=2425 p=0.055 state=none level=-63.2
+[1242456] CRYWIN n=2426 p=0.019 state=none level=-62.9
+[1242968] CRYWIN n=2427 p=0.041 state=none level=-61.4
+[1243479] CRYWIN n=2428 p=0.110 state=none level=-56.0
+[1243992] CRYWIN n=2429 p=0.077 state=none level=-59.6
+[1244501] CRYWIN n=2430 p=0.128 state=none level=-60.8
+[1245017] CRYWIN n=2431 p=0.092 state=none level=-62.0
+[1245529] CRYWIN n=2432 p=0.032 state=none level=-60.7
+[1246039] CRYWIN n=2433 p=0.061 state=none level=-61.3
+[1246553] CRYWIN n=2434 p=0.114 state=none level=-65.9
+[1247061] CRYWIN n=2435 p=0.058 state=none level=-66.2
+[1247577] CRYWIN n=2436 p=0.038 state=none level=-65.0
+[1248089] CRYWIN n=2437 p=0.026 state=none level=-63.3
+[1248599] CRYWIN n=2438 p=0.030 state=none level=-61.1
+[1249113] CRYWIN n=2439 p=0.047 state=none level=-50.4
+[1249625] CRYWIN n=2440 p=0.042 state=none level=-38.3
+[1250138] CRYWIN n=2441 p=0.073 state=none level=-37.4
+[1250650] CRYWIN n=2442 p=0.063 state=none level=-42.8
+[1251159] CRYWIN n=2443 p=0.044 state=none level=-35.9
+[1251674] CRYWIN n=2444 p=0.063 state=none level=-36.6
+[1252186] CRYWIN n=2445 p=0.057 state=none level=-40.2
+[1252698] CRYWIN n=2446 p=0.055 state=none level=-36.9
+[1253210] CRYWIN n=2447 p=0.037 state=none level=-42.1
+[1253719] CRYWIN n=2448 p=0.046 state=none level=-39.7
+[1254234] CRYWIN n=2449 p=0.040 state=none level=-39.5
+[1254746] CRYWIN n=2450 p=0.031 state=none level=-42.5
+[1255258] CRYWIN n=2451 p=0.039 state=none level=-39.9
+[1255771] CRYWIN n=2452 p=0.048 state=none level=-39.8
+[1256279] CRYWIN n=2453 p=0.080 state=none level=-36.2
+[1256795] CRYWIN n=2454 p=0.068 state=none level=-36.8
+[1257307] CRYWIN n=2455 p=0.034 state=none level=-39.1
+[1257819] CRYWIN n=2456 p=0.039 state=none level=-57.4
+[1258331] CRYWIN n=2457 p=0.071 state=none level=-59.2
+[1258840] CRYWIN n=2458 p=0.052 state=none level=-63.3
+[1259355] CRYWIN n=2459 p=0.027 state=none level=-60.1
+[1259867] CRYWIN n=2460 p=0.031 state=none level=-59.8
+[1260379] CRYWIN n=2461 p=0.026 state=none level=-60.7
+[1260892] CRYWIN n=2462 p=0.029 state=none level=-60.5
+[1261400] CRYWIN n=2463 p=0.023 state=none level=-61.0
+[1261916] CRYWIN n=2464 p=0.018 state=none level=-60.9
+[1262428] CRYWIN n=2465 p=0.023 state=none level=-62.5
+[1262939] CRYWIN n=2466 p=0.022 state=none level=-60.1
+[1263452] CRYWIN n=2467 p=0.028 state=none level=-62.4
+[1263961] CRYWIN n=2468 p=0.029 state=none level=-62.1
+[1264476] CRYWIN n=2469 p=0.062 state=none level=-37.8
+[1264988] CRYWIN n=2470 p=0.674 state=possible level=-30.8
+[1265499] CRYWIN n=2471 p=0.647 state=possible level=-30.6
+[1266013] CRYWIN n=2472 p=0.887 state=possible level=-32.1
+[1266521] CRYWIN n=2473 p=0.771 state=crying level=-31.7
+[1266541] CRYEVT id=9-38 t_ms=1266541 type=cry_start value=0.77
+[1267037] CRYWIN n=2474 p=0.447 state=crying level=-41.4
+[1267549] CRYWIN n=2475 p=0.818 state=crying level=-47.7
+[1268059] CRYWIN n=2476 p=0.881 state=crying level=-42.2
+[1268573] CRYWIN n=2477 p=0.990 state=crying level=-37.3
+[1269085] CRYWIN n=2478 p=0.970 state=crying level=-31.0
+[1269597] CRYWIN n=2479 p=0.610 state=crying level=-34.8
+[1270109] CRYWIN n=2480 p=0.534 state=crying level=-34.0
+[1270619] CRYWIN n=2481 p=0.446 state=crying level=-32.6
+[1271133] CRYWIN n=2482 p=0.585 state=crying level=-37.0
+[1271646] CRYWIN n=2483 p=0.882 state=crying level=-48.3
+[1272158] CRYWIN n=2484 p=0.987 state=crying level=-63.3
+[1272670] CRYWIN n=2485 p=0.903 state=crying level=-65.3
+[1273179] CRYWIN n=2486 p=0.619 state=crying level=-63.0
+[1273694] CRYWIN n=2487 p=0.028 state=crying level=-62.3
+[1274206] CRYWIN n=2488 p=0.032 state=crying level=-61.6
+[1274718] CRYWIN n=2489 p=0.029 state=crying level=-56.8
+[1275230] CRYWIN n=2490 p=0.043 state=none level=-57.8
+[1275739] CRYWIN n=2491 p=0.033 state=none level=-56.1
+[1276254] CRYWIN n=2492 p=0.016 state=none level=-55.0
+[1276767] CRYWIN n=2493 p=0.015 state=none level=-65.0
+[1277278] CRYWIN n=2494 p=0.027 state=none level=-63.6
+[1277791] CRYWIN n=2495 p=0.046 state=none level=-58.8
+[1278299] CRYWIN n=2496 p=0.405 state=none level=-34.5
+[1278815] CRYWIN n=2497 p=0.530 state=none level=-35.1
+[1279327] CRYWIN n=2498 p=0.647 state=possible level=-34.9
+[1279839] CRYWIN n=2499 p=0.487 state=none level=-32.6
+[1280351] CRYWIN n=2500 p=0.530 state=none level=-36.5
+[1280860] CRYWIN n=2501 p=0.169 state=none level=-66.4
+[1281375] CRYWIN n=2502 p=0.102 state=none level=-33.7
+[1281887] CRYWIN n=2503 p=0.189 state=none level=-34.1
+[1282399] CRYWIN n=2504 p=0.156 state=none level=-38.3
+[1282912] CRYWIN n=2505 p=0.288 state=none level=-61.1
+[1283420] CRYWIN n=2506 p=0.674 state=possible level=-63.1
+[1283936] CRYWIN n=2507 p=0.161 state=none level=-64.1
+[1284448] CRYWIN n=2508 p=0.685 state=possible level=-33.5
+[1284959] CRYWIN n=2509 p=0.432 state=none level=-36.2
+[1285241] EVT id=9-39 t_ms=1285241 type=cry_end value=0.99
+[1285472] CRYWIN n=2510 p=0.287 state=none level=-34.5
+[1285981] CRYWIN n=2511 p=0.297 state=none level=-31.8
+[1286496] CRYWIN n=2512 p=0.189 state=none level=-51.2
+[1287008] CRYWIN n=2513 p=0.228 state=none level=-65.2
+[1287519] CRYWIN n=2514 p=0.048 state=none level=-65.2
+[1288033] CRYWIN n=2515 p=0.038 state=none level=-65.0
+[1288541] CRYWIN n=2516 p=0.049 state=none level=-64.8
+[1289057] CRYWIN n=2517 p=0.057 state=none level=-65.5
+[1289569] CRYWIN n=2518 p=0.045 state=none level=-66.0
+[1290079] CRYWIN n=2519 p=0.090 state=none level=-63.4
+[1290593] CRYWIN n=2520 p=0.089 state=none level=-62.3
+[1291105] CRYWIN n=2521 p=0.086 state=none level=-66.1
+[1291617] CRYWIN n=2522 p=0.084 state=none level=-65.8
+[1292129] CRYWIN n=2523 p=0.033 state=none level=-66.0
+[1292639] CRYWIN n=2524 p=0.026 state=none level=-65.9
+[1293154] CRYWIN n=2525 p=0.038 state=none level=-63.9
+[1293666] CRYWIN n=2526 p=0.044 state=none level=-64.6
+[1294178] CRYWIN n=2527 p=0.041 state=none level=-61.8
+[1294690] CRYWIN n=2528 p=0.040 state=none level=-66.1
+[1295199] CRYWIN n=2529 p=0.033 state=none level=-66.0
+[1295714] CRYWIN n=2530 p=0.033 state=none level=-67.0
+[1296226] CRYWIN n=2531 p=0.019 state=none level=-67.1
+[1296738] CRYWIN n=2532 p=0.018 state=none level=-67.1
+[1297250] CRYWIN n=2533 p=0.017 state=none level=-66.2
+[1297759] CRYWIN n=2534 p=0.020 state=none level=-65.6
+[1298274] CRYWIN n=2535 p=0.022 state=none level=-62.0
+[1298787] CRYWIN n=2536 p=0.049 state=none level=-60.0
+[1299299] CRYWIN n=2537 p=0.032 state=none level=-64.4
+[1299811] CRYWIN n=2538 p=0.021 state=none level=-55.2
+[1300319] CRYWIN n=2539 p=0.024 state=none level=-65.8
+[1300835] CRYWIN n=2540 p=0.022 state=none level=-66.0
+[1301347] CRYWIN n=2541 p=0.018 state=none level=-66.2
+[1301859] CRYWIN n=2542 p=0.034 state=none level=-62.1
+[1302371] CRYWIN n=2543 p=0.041 state=none level=-62.4
+[1302880] CRYWIN n=2544 p=0.036 state=none level=-61.7
+[1303395] CRYWIN n=2545 p=0.022 state=none level=-64.6
+[1303908] CRYWIN n=2546 p=0.026 state=none level=-64.8
+[1304419] CRYWIN n=2547 p=0.031 state=none level=-65.7
+[1304932] CRYWIN n=2548 p=0.024 state=none level=-65.4
+[1305440] CRYWIN n=2549 p=0.023 state=none level=-66.1
+[1305956] CRYWIN n=2550 p=0.019 state=none level=-65.5
+[1306468] CRYWIN n=2551 p=0.016 state=none level=-65.0
+[1306979] CRYWIN n=2552 p=0.016 state=none level=-65.5
+[1307492] CRYWIN n=2553 p=0.019 state=none level=-63.1
+[1308001] CRYWIN n=2554 p=0.024 state=none level=-62.8
+[1308516] CRYWIN n=2555 p=0.036 state=none level=-61.8
+[1309028] CRYWIN n=2556 p=0.061 state=none level=-65.0
+[1309539] CRYWIN n=2557 p=0.060 state=none level=-61.4
+[1310053] CRYWIN n=2558 p=0.070 state=none level=-63.0
+[1310561] CRYWIN n=2559 p=0.066 state=none level=-60.9
+[1311077] CRYWIN n=2560 p=0.067 state=none level=-61.5
+[1311225] > crywin off
+[1312273] > stats
+[1312273] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[1312274] audio         32006    27221      0     32005     31994     32017         12
+[1312274] imu           20000    43563      0     19999     19627     20371        376
+[1312274] alarm         20000    43563      0     19999     19374     20626        631
+[1312274] env         1000000      870      0    999999    982815   1017184      17188
+[1312274] telemetry   5000000      173      0   5000088   4975601   5019397      29000
+[1312274] cry_frame  n=128 of 25520  median 823  p95 888  max 1621 us
+[1312275] cry_window n=128 of 1702  median 16966  p95 17007  max 17407 us
+[1312275] cry_lag    n=128 of 1702  median 17348  p95 17389  max 17788 us
+[1312276] audio_wake n=128 of 27222  median 5  p95 6  max 6 us
+[1312277] audio buffer: fewest free blocks 33 of 34 (32 ms each)
+[1312277] audio blocks 41000  LOST 0  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[1315306] > mute 0
+[1315306] sound on (0)
+[1315306] EVT id=9-40 t_ms=1315306 type=mute value=0.00

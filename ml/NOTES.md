@@ -48,5 +48,5 @@ The model must not be changed after the test. A changed model needs new test dat
 To build everything again: `sh run.sh 40000 "m s l mlp lr" 14`, `train.py select`, `make_final.py`, `export_c.py`, `tests/test_c_vs_python.py`, `fit_baselines.py`, `evaluate_test.py`.
 
 ## Limits
-- The scorer passes its tests on synthetic logs in the board's print format. No real board log was scored yet.
+- Board playback was run once (2026-12-23, `results/playback_metrics.json`): TP 29, FN 1, FP 6, TN 24. Loud and close, one phone, one room.
 - Nobody listened to the clips. The donateacry clips are the clear ones, which makes the test easier than real life.

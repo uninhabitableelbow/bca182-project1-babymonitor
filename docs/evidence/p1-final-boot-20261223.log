@@ -1,0 +1,88 @@
+# PC time 2026-12-23 21:35:08
+boot: uart ok (clock: HSE)
+boot: bsp ok
+boot: rtc ok
+boot: app_init
+boot: queues ok
+boot: tasks created
+[      0] Baby monitor p1-1.0, reset cause: reset pin / ST-LINK
+[      0] Classroom prototype. Not a medical or safety device.
+[     16] cry classifier: trained model from ml/export, state 23568 B
+[     16] RTC (LSE): 2026-12-23 13:34:29 UTC
+[     81] ES8388 codec: configured (microphone gain 24 dB)
+[    230] AP3216C: ready
+[    270] AHT10/AHT2x: AHT2x
+[    482] ICM20608 at 0x68, WHO_AM_I 0xAF
+[    626] LCD: id 040404 - page on
+[    906] flash: JEDEC EF4017, 8192 KB, log mounted; boot 9, 0 events waiting
+[    906] EVT id=9-1 t_ms=906 type=boot value=2.00
+[   1516] console ready - type 'help'
+[   1926] RW007 firmware version: RW007_2.1.0-a7a0d089-57
+[   1927] Wi-Fi module: RW007 RW007_2.1.0-a7a0d089-57
+[   1927] Wi-Fi: joining the configured network
+[   3255] Wi-Fi: network found, ch 11, rssi -74, security 0x00400004
+[   7527] Wi-Fi: joined, DHCP address received
+[   7669] MQTT: connected as babymon-01, commands subscribed
+[   7669] EVT id=9-2 t_ms=7669 type=net_up value=0.00
+[  23674] > status
+[  23674] Baby monitor p1-1.0  up 23 s  boot 9  last reset: reset pin / ST-LINK
+[  23674] state NORMAL  alarm=none  muted=0  faults=0x00  injected=0x00
+[  23674] cry none  p=0.039  windows=46
+[  23674] model: trained model from ml/export
+[  23674] mic ok  level -61.0 dBFS  floor -64.3 dBFS  L/R corr -0.97
+[  23674] AHT ok 31.37 C 77.6 %RH | AP3216C ok 8.8 lux prox 0 | IMU ok tilt 0.0 deg moved 0
+[  23675] clock 2026-12-23 13:34:53 UTC (LSE, set)
+[  23675] flash ok  events waiting 0  lost 0
+[  23675] network: online  ip 192.168.1.27  rssi -70
+[  23675] mqtt: connects 1  sent 6  errors 0  commands 0  rejected 0
+[  26668] > tasks
+[  26669] task         prio state    stack_free    cpu%
+[  26669] console        22 run          2624 B   0.00
+[  26669] IDLE            0 ready         428 B  71.65
+[  26669] alarm          38 blocked      2260 B   0.28
+[  26669] net            18 blocked      2628 B   0.13
+[  26669] imu            45 blocked      1744 B  17.24
+[  26670] env            26 blocked      1696 B   1.68
+[  26670] tcpip          40 blocked      1528 B   0.04
+[  26670] audio          47 blocked      1136 B   1.22
+[  26670] cry            30 blocked      2280 B   5.15
+[  26670] logger         20 blocked      1968 B   2.31
+[  26670] wifi_xfer      40 susp         1784 B   0.26
+[  26670] wifi_handle    32 blocked      1748 B   0.03
+[  26670] Tmr Svc         2 blocked       888 B   0.00
+[  26670] (cpu% since the previous 'tasks'; the first time: since the start)
+[  28705] > stats
+[  28705] period      nominal    count   late   mean_us    min_us    max_us  worst_lat
+[  28705] audio         32006      895      0     32005     31997     32013          8
+[  28705] imu           20000     1410      0     19999     19637     20361        365
+[  28705] alarm         20000     1434      0     19999     13522     26478       6483
+[  28705] env         1000000       27      0    999599    989221   1006686       6690
+[  28705] telemetry   5000000        4      0   4998454   4982847   5009763      16000
+[  28706] cry_frame  n=128 of 838  median 823  p95 4275  max 4276 us
+[  28706] cry_window n=55 of 55  median 16966  p95 16973  max 17738 us
+[  28706] cry_lag    n=55 of 55  median 17347  p95 17356  max 18117 us
+[  28707] audio_wake n=128 of 896  median 5  p95 6  max 7 us
+[  28707] audio buffer: fewest free blocks 33 of 34 (32 ms each)
+[  28707] audio blocks 896  LOST 0  restarts 0 | read errors: imu 0 (restarts 0) als 0 aht 0 | log lines dropped 0
+[  31725] > audio 5
+[  31975] LEVEL  -62.7 dBFS (raw  -58.2, floor  -63.6) corr -0.96 clip 0 ok |########
+[  32225] LEVEL  -63.1 dBFS (raw  -59.9, floor  -63.6) corr -0.96 clip 0 ok |########
+[  32475] LEVEL  -62.6 dBFS (raw  -56.9, floor  -63.6) corr -0.96 clip 0 ok |########
+[  32726] LEVEL  -62.9 dBFS (raw  -60.1, floor  -63.6) corr -0.96 clip 0 ok |########
+[  32976] LEVEL  -62.7 dBFS (raw  -55.9, floor  -63.6) corr -0.96 clip 0 ok |########
+[  33226] LEVEL  -62.1 dBFS (raw  -59.1, floor  -63.6) corr -0.96 clip 0 ok |########
+[  33476] LEVEL  -62.2 dBFS (raw  -61.3, floor  -63.6) corr -0.96 clip 0 ok |########
+[  33726] LEVEL  -62.7 dBFS (raw  -56.1, floor  -63.6) corr -0.96 clip 0 ok |########
+[  33976] LEVEL  -61.9 dBFS (raw  -58.3, floor  -63.6) corr -0.96 clip 0 ok |#########
+[  34226] LEVEL  -60.1 dBFS (raw  -57.0, floor  -63.6) corr -0.97 clip 0 ok |#########
+[  34476] LEVEL  -60.5 dBFS (raw  -58.9, floor  -63.5) corr -0.97 clip 0 ok |#########
+[  34726] LEVEL  -62.3 dBFS (raw  -61.8, floor  -63.5) corr -0.96 clip 0 ok |########
+[  34976] LEVEL  -63.2 dBFS (raw  -62.9, floor  -63.5) corr -0.96 clip 0 ok |########
+[  35226] LEVEL  -63.9 dBFS (raw  -62.8, floor  -63.6) corr -0.96 clip 0 ok |########
+[  35476] LEVEL  -64.5 dBFS (raw  -60.5, floor  -63.8) corr -0.96 clip 0 ok |#######
+[  35726] LEVEL  -64.4 dBFS (raw  -59.7, floor  -64.1) corr -0.95 clip 0 ok |#######
+[  35976] LEVEL  -64.6 dBFS (raw  -59.8, floor  -64.3) corr -0.96 clip 0 ok |#######
+[  36226] LEVEL  -64.3 dBFS (raw  -61.4, floor  -64.3) corr -0.96 clip 0 ok |#######
+[  36476] LEVEL  -62.9 dBFS (raw  -57.7, floor  -64.3) corr -0.96 clip 0 ok |########
+[  36726] LEVEL  -63.2 dBFS (raw  -61.9, floor  -64.3) corr -0.96 clip 0 ok |########
+

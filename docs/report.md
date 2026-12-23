@@ -122,7 +122,16 @@ It found most cries but it also gave false alarms. On validation the precision w
 **Limits.** Nobody listened to the clips to check the labels. The donateacry clips are the clear ones, which makes the test easier. The noise was simulated.
 
 ### Test with the real board and played sounds
-30 cry and 30 other clips are ready. **NOT DONE YET.**
+30 cry and 30 other clips from the test set were played once from a phone beside the board, in a fixed mixed order. The model was already frozen. All 60 were scored.
+
+| | Said cry | Said no cry |
+|---|---|---|
+| **Cry** | 29 | 1 |
+| **Other sound** | 6 | 24 |
+
+Precision 0.83, recall 0.97, F1 0.89. The median time from the start of a cry clip to the detection was 3.2 s and the longest 8.3 s. The false alarms were a phone alarm, child speech, a cat, singing, laughter and music. When cries came close together the board joined them into one longer alarm. The clips were loud and close, so a cry far from the board may be harder to find. Precision here cannot be compared with the PC test because half of the played clips were cries.
+
+Results per clip: `ml/results/playback_trials.csv`. Board log: `docs/evidence/p1-playback-20261223.log`.
 
 ## 8. Test results
 ### On the real board
@@ -132,7 +141,8 @@ It found most cries but it also gave false alarms. On validation the precision w
 | Start to MQTT connection | about 6 s |
 | Task timing (stats after the restart tests) | 0 late periods for audio, imu, alarm and env |
 | Worst start delay seen | imu (20 ms) 0.37 ms, alarm (20 ms) 6.5 ms, env (1 s) 6.7 ms |
-| Cry detector time | median 17.0 ms, longest 17.0 ms in 12 results (earlier model weights, same size) |
+| Cry detector time | median 17.0 ms, longest 17.4 ms in the last 128 results (final model) |
+| 14.5 minutes with played sounds | 0 lost sound blocks, 0 late periods, 0 sensor read errors |
 | Free FreeRTOS heap | 6,392 B lowest |
 | Smallest free stack of our tasks | 1,136 B (audio) |
 | Faults: imu, light, AHT, microphone, flash | each one reported, then cleared after the fault ended |
@@ -157,12 +167,10 @@ Logs: `docs/evidence/`.
 ### Not done yet
 | Test | State |
 |---|---|
-| 60 played clips on the board | NOT DONE YET |
 | 10 alert trials with capture-to-notification time | NOT DONE YET (one alarm was tried, see above) |
 | Controlled change of each sensor | NOT DONE YET |
 | Keys and all light patterns | NOT DONE YET |
 | Long run | NOT DONE YET |
-| Newest app and final cry model on the devices | NOT DONE YET |
 | Check against a reference thermometer | NOT DONE YET; the sensor is near warm parts of the board |
 
 ## 9. Limits and safety

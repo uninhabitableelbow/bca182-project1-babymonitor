@@ -8,8 +8,8 @@ An RT-Spark board (STM32F407) reads room conditions and listens for crying. It s
 |---|---|---|
 | Board firmware (STM32Cube HAL, FreeRTOS, PlatformIO) | `firmware/` | Runs on the board. Sensors, microphone, Wi-Fi and alerts work. An audio stall after a restart was fixed and retested on the board. |
 | Server (Mosquitto, FastAPI, SQLite) | `backend/` | Works with the real board |
-| Android app | `mobile/` | One real test alarm reached a phone. The newest build is tested on the PC only. |
-| Cry detector | `ml/` | Trained. Final test on the PC: 91 of 105 cries found (recall 0.87), 58 of 1,043 other clips flagged by mistake (precision 0.61). **Not tested on the board yet.** |
+| Android app | `mobile/` | One real test alarm reached a phone. The newest build is installed on the phone. Its alerts are not tested there yet. |
+| Cry detector | `ml/` | Trained. Final test on the PC: 91 of 105 cries found (recall 0.87), 58 of 1,043 other clips flagged by mistake (precision 0.61). Played to the real board from a phone: 29 of 30 cries found, 6 of 30 other sounds flagged by mistake. |
 
-Still to do: 40+ test sounds, 10 timed alert trials, long run. The report draft is in `docs/report.md`.
+Still to do: 10 timed alert trials, long run. The report draft is in `docs/report.md`.
 Setup steps are in each folder's `NOTES.md`. Board logs are in `docs/evidence/`. Passwords and keys are kept outside this repository.

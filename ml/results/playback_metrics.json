@@ -1,0 +1,63 @@
+{
+ "log": "p1-playback-20261223.log",
+ "alignment": "start marker in level, match 0.92; end marker found, drift -0.0023 %",
+ "trials_planned": 60,
+ "trials_scored": 60,
+ "trials_not_scored": 0,
+ "complete": true,
+ "TP": 29,
+ "FN": 1,
+ "FP": 6,
+ "TN": 24,
+ "precision": 0.8285714285714286,
+ "recall": 0.9666666666666667,
+ "f1": 0.8923076923076924,
+ "accuracy": 0.8833333333333333,
+ "median_detect_ms": 3241,
+ "max_detect_ms": 8267,
+ "errors": [
+  [
+   "8",
+   "fsd_377125",
+   "alarm_phone",
+   "FP"
+  ],
+  [
+   "9",
+   "fsd_60164",
+   "child_speech",
+   "FP"
+  ],
+  [
+   "14",
+   "dac_3f61124d-d02c-47dd-a009-44e97e60c4ca-1430761203697-1.7-f-72-lo",
+   "cry",
+   "FN"
+  ],
+  [
+   "18",
+   "fsd_316916",
+   "cat",
+   "FP"
+  ],
+  [
+   "22",
+   "fsd_369190",
+   "singing",
+   "FP"
+  ],
+  [
+   "24",
+   "fsd_131403",
+   "laughter",
+   "FP"
+  ],
+  [
+   "34",
+   "fsd_20928",
+   "music",
+   "FP"
+  ]
+ ],
+ "not_scored": []
+}
